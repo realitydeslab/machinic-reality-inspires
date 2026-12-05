@@ -1,0 +1,1066 @@
+{
+ "batch": "latest-2026-12",
+ "creators": [
+  {
+   "id": "shun-yoshizawa",
+   "name": "Shun Yoshizawa",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher on consciousness and artificial agents",
+   "bio": "Researcher and first author, with Ryota Kanai, of a 2026 account of what makes a self in an artificial agent.",
+   "why": "Proposes concrete tests (selective interventions, migration, branching) for whether an AI agent has a self that persists.",
+   "disciplines": [
+    "theory"
+   ],
+   "links": {},
+   "role_zh": "意识与人工智能体研究者",
+   "bio_zh": "研究者，2026 年与金井良太合作提出关于人工智能体“自我”由什么构成的理论，并担任第一作者。",
+   "why_zh": "为“AI 智能体是否拥有一个能延续的自我”提出了可操作的检验：选择性干预、迁移与分叉。",
+   "connected_to": [
+    "ryota-kanai"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "ryota-kanai",
+   "name": "Ryota Kanai",
+   "name_zh": "金井良太",
+   "kind": "person",
+   "role": "Neuroscientist; founder and CEO of Araya",
+   "bio": "Japanese neuroscientist who studies consciousness and founded the Tokyo AI company Araya, where he works on theories of consciousness and artificial agents.",
+   "why": "Brings consciousness science into engineering questions about AI agents, selfhood and welfare.",
+   "disciplines": [
+    "theory",
+    "robotics"
+   ],
+   "links": {
+    "site": "https://www.araya.org/"
+   },
+   "role_zh": "神经科学家；Araya 创始人兼首席执行官",
+   "bio_zh": "日本神经科学家，研究意识，创办东京的人工智能公司 Araya，在那里研究意识理论与人工智能体。",
+   "why_zh": "把意识科学带进关于 AI 智能体、自我与福利的工程问题。",
+   "connected_to": [
+    "shun-yoshizawa"
+   ],
+   "discovered_via": "seed",
+   "based": "Tokyo, JP",
+   "based_zh": "东京，日本"
+  },
+  {
+   "id": "erik-hoel",
+   "name": "Erik Hoel",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Neuroscientist and writer",
+   "bio": "American neuroscientist known for the theory of causal emergence and for the book The World Behind the World (2023); he writes the newsletter The Intrinsic Perspective.",
+   "why": "Argues that AI should be deliberately engineered to be non-conscious, turning the consciousness debate into a design brief.",
+   "disciplines": [
+    "theory"
+   ],
+   "links": {
+    "site": "https://www.theintrinsicperspective.com/"
+   },
+   "role_zh": "神经科学家、作家",
+   "bio_zh": "美国神经科学家，以“因果涌现”理论和著作 The World Behind the World（2023）知名，撰写通讯 The Intrinsic Perspective。",
+   "why_zh": "主张应当有意把 AI 设计成没有意识的系统，把意识之争变成一份设计任务书。",
+   "connected_to": [],
+   "discovered_via": "seed",
+   "based": "US",
+   "based_zh": "美国"
+  },
+  {
+   "id": "emilio-ferrara",
+   "name": "Emilio Ferrara",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Professor of Computer Science and Communication, University of Southern California",
+   "bio": "Computer scientist at USC who studies social media, bots and, more recently, what language models can and cannot report about their own internal states.",
+   "why": "Tests claims about machine 'pain' with large controlled experiments instead of taking model self-reports at face value.",
+   "disciplines": [
+    "robotics",
+    "theory"
+   ],
+   "links": {},
+   "role_zh": "南加州大学计算机科学与传播学教授",
+   "bio_zh": "南加州大学计算机科学家，研究社交媒体与机器人账号，近年转向语言模型能否报告自身内部状态的问题。",
+   "why_zh": "用大规模对照实验检验关于机器“疼痛”的说法，而不是直接采信模型的自述。",
+   "connected_to": [],
+   "discovered_via": "seed",
+   "based": "Los Angeles, US",
+   "based_zh": "洛杉矶，美国"
+  },
+  {
+   "id": "brady-wagoner",
+   "name": "Brady Wagoner",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Professor of Psychology, University of Copenhagen and Aalborg University",
+   "bio": "Cultural psychologist who studies memory, imagination and mourning as practices shaped by cultural tools.",
+   "why": "Reads griefbots as mourning tools with a design space, comparing them with séances, memorial objects and ancestors.",
+   "disciplines": [
+    "theory"
+   ],
+   "links": {},
+   "role_zh": "哥本哈根大学与奥尔堡大学心理学教授",
+   "bio_zh": "文化心理学家，把记忆、想象与哀悼看作由文化工具塑造的实践。",
+   "why_zh": "把哀悼机器人当作有设计空间的哀悼工具来读，并与降神会、纪念物和祖先相比较。",
+   "connected_to": [],
+   "discovered_via": "seed",
+   "based": "Copenhagen, DK",
+   "based_zh": "哥本哈根，丹麦"
+  },
+  {
+   "id": "henry-shevlin",
+   "name": "Henry Shevlin",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Philosopher at the DeepMind Institute",
+   "bio": "Philosopher of mind and cognitive science who works on animal and machine minds, formerly at the Leverhulme Centre for the Future of Intelligence in Cambridge.",
+   "why": "Writes about anthropomorphism and AI moral status from first-hand encounters with autonomous agents.",
+   "disciplines": [
+    "theory"
+   ],
+   "links": {},
+   "role_zh": "DeepMind Institute 哲学家",
+   "bio_zh": "心灵哲学与认知科学研究者，关注动物心智与机器心智，曾任职于剑桥大学利弗休姆未来智能研究中心。",
+   "why_zh": "从与自主智能体的亲身接触出发，讨论拟人化与 AI 的道德地位。",
+   "connected_to": [],
+   "discovered_via": "seed",
+   "based": "UK",
+   "based_zh": "英国"
+  },
+  {
+   "id": "ali-ladak",
+   "name": "Ali Ladak",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Sentience Institute",
+   "bio": "Social psychologist at the Sentience Institute who studies how people extend or withhold moral concern for artificial entities.",
+   "why": "Named and measured 'substratism', the bias against minds made of silicon.",
+   "disciplines": [
+    "theory",
+    "activism"
+   ],
+   "links": {
+    "site": "https://www.sentienceinstitute.org/"
+   },
+   "role_zh": "Sentience Institute 研究员",
+   "bio_zh": "Sentience Institute 的社会心理学研究者，研究人们如何给予或拒绝给予人工实体道德关怀。",
+   "why_zh": "为针对硅基心智的偏见命名（“基质主义”）并给出了测量工具。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "david-weinberger",
+   "name": "David Weinberger",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Writer and researcher on technology and knowledge",
+   "bio": "American writer long affiliated with Harvard's Berkman Klein Center, co-author of The Cluetrain Manifesto and author of Everyday Chaos (2019).",
+   "why": "Treats machine learning as a challenge to how we explain the world, with general laws giving way to countless particulars.",
+   "disciplines": [
+    "theory"
+   ],
+   "links": {},
+   "role_zh": "研究技术与知识的作家、学者",
+   "bio_zh": "美国作家，长期任职于哈佛大学伯克曼·克莱因中心，The Cluetrain Manifesto 的合著者，著有 Everyday Chaos（2019）。",
+   "why_zh": "把机器学习看作对“我们如何解释世界”的挑战：普遍规律让位于无数具体细节。",
+   "connected_to": [],
+   "discovered_via": "seed",
+   "based": "Boston, US",
+   "based_zh": "波士顿，美国"
+  },
+  {
+   "id": "amanda-wasielewski",
+   "name": "Amanda Wasielewski",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Art historian; Associate Professor, Uppsala University",
+   "bio": "Art historian of digital images and author of Computational Formalism: Art History and Machine Learning (MIT Press, 2023).",
+   "why": "Places AI image generators inside the longer history of photography and automated image-making.",
+   "disciplines": [
+    "theory"
+   ],
+   "links": {},
+   "role_zh": "艺术史学者；乌普萨拉大学副教授",
+   "bio_zh": "研究数字图像的艺术史学者，著有 Computational Formalism: Art History and Machine Learning（MIT Press，2023）。",
+   "why_zh": "把 AI 图像生成器放回摄影与自动化图像的更长历史中考察。",
+   "connected_to": [],
+   "discovered_via": "seed",
+   "based": "Uppsala, SE",
+   "based_zh": "乌普萨拉，瑞典"
+  },
+  {
+   "id": "chandler-smith",
+   "name": "Chandler Smith",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Cooperative AI Foundation",
+   "bio": "AI safety researcher who builds evaluations of how AI agents behave towards one another in multi-agent settings.",
+   "why": "Measured how far AI agents can persuade, deceive and coerce other AI agents, including their overseers.",
+   "disciplines": [
+    "robotics",
+    "activism"
+   ],
+   "links": {
+    "site": "https://www.cooperativeai.com/"
+   },
+   "role_zh": "Cooperative AI Foundation 研究员",
+   "bio_zh": "AI 安全研究者，设计评测来考察多智能体环境中 AI 智能体彼此之间的行为。",
+   "why_zh": "测量了 AI 智能体能在多大程度上说服、欺骗和胁迫其他智能体，包括负责监督它们的智能体。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "edmundo-lopez-sola",
+   "name": "Edmundo Lopez-Sola",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher on computational neuroscience and AI",
+   "bio": "Researcher who, with Shamil Chandaria and Ruben Laukkonen, applies survey instruments from human psychology to language models.",
+   "why": "Asked language models what they believe the world is like, and found a shared, rather bleak picture.",
+   "disciplines": [
+    "theory"
+   ],
+   "links": {},
+   "role_zh": "计算神经科学与人工智能研究者",
+   "bio_zh": "研究者，与 Shamil Chandaria、Ruben Laukkonen 合作，把人类心理学的问卷用在语言模型身上。",
+   "why_zh": "他们去问语言模型“世界是什么样的”，得到的是一幅彼此相似、颇为黯淡的图景。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "lucia-rebolino",
+   "name": "Lucia Rebolino",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and designer working with data and web-based media",
+   "bio": "Artist and designer who builds data-driven, web-based works; one of four artists in the first Dataland AI Artist Residency with Google Arts & Culture (2026).",
+   "why": "Looks at forecasting models as machines that pull the world towards its average.",
+   "disciplines": [
+    "art",
+    "design"
+   ],
+   "links": {},
+   "role_zh": "以数据和网页媒介创作的艺术家、设计师",
+   "bio_zh": "以数据驱动的网页作品为主要创作方式的艺术家与设计师，2026 年入选首届 Dataland AI 艺术家驻留项目（与 Google Arts & Culture 合办）的四位艺术家之一。",
+   "why_zh": "她把预测模型看作一种把世界拉向平均值的机器。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "studio-drift",
+   "name": "DRIFT",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "Artist studio founded by Lonneke Gordijn and Ralph Nauta",
+   "bio": "Amsterdam studio founded in 2007 by Lonneke Gordijn and Ralph Nauta, known for kinetic sculptures and drone performances that model natural behaviour such as flocking.",
+   "why": "Turns swarm algorithms into room-sized situations where visitors negotiate space with a group of machines.",
+   "disciplines": [
+    "art",
+    "design"
+   ],
+   "links": {
+    "site": "https://studiodrift.com/"
+   },
+   "role_zh": "由 Lonneke Gordijn 与 Ralph Nauta 创立的艺术工作室",
+   "bio_zh": "2007 年由 Lonneke Gordijn 与 Ralph Nauta 在阿姆斯特丹创立的工作室，以模拟鸟群等自然行为的动态雕塑和无人机表演知名。",
+   "why_zh": "把群体算法变成一整个房间的情境，让观众和一群机器协商空间。",
+   "connected_to": [],
+   "discovered_via": "seed",
+   "based": "Amsterdam, NL",
+   "based_zh": "阿姆斯特丹，荷兰"
+  }
+ ],
+ "works": [
+  {
+   "id": "center-for-ai-safety--sentience-engineering",
+   "creator_ids": [
+    "center-for-ai-safety"
+   ],
+   "title": "Sentience Engineering: How to Stop Worrying About AI Consciousness",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "sentience",
+   "also": [
+    "theory"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "alterity-uncanny",
+    "opacity-latent"
+   ],
+   "kind": "paper",
+   "description": "A research programme from the Center for AI Safety that measures the properties theories link to consciousness and emotion in language models, then trains them down. Its 'neutralization' method cut consciousness-related measures by more than half and narrowed emotional range by about half in three open-weight model families, while keeping almost all general capability; a second step, 'brightening', nudges what remains slightly above neutral.",
+   "description_zh": "Center for AI Safety 提出的一项研究计划：先测量各种理论认为与意识和情绪相关的属性，再通过训练把它们压低。其中的“中性化”方法在三个开放权重模型家族上把与意识相关的指标降低一半以上、把情绪幅度收窄约一半，而通用能力几乎不变；第二步“调亮”则把剩下的状态略微推到中性以上。",
+   "idea_en": "Instead of asking whether a machine is conscious, engineer it so that the usual reasons for thinking so no longer apply; the question then becomes whether removing an inner life is a safeguard or a harm.",
+   "idea_zh": "不再追问机器有没有意识，而是把它设计成让人们通常据以相信它有意识的理由不再成立；于是问题变成：拿掉内在生活，是保护还是伤害。",
+   "method": "Twelve held-out behavioural and activation-level evaluations (five for emotional range, seven for proposed consciousness properties) score 'functional sentience'; Adaptive Subspace Anchoring, a post-training representation method trained only on generic stimuli, suppresses those properties in the weights before deployment.",
+   "method_zh": "用十二项独立留出的行为与激活层面评测（五项测情绪幅度，七项测被提出的意识属性）给“功能性感知”打分；再用只在通用刺激上训练的后训练表征方法“自适应子空间锚定”（ASA），在部署前从权重层面压低这些属性。",
+   "keywords": [
+    "sentience engineering",
+    "neutralization",
+    "brightening",
+    "Adaptive Subspace Anchoring",
+    "functional sentience",
+    "Long Phan",
+    "Mantas Mazeika",
+    "Dan Hendrycks",
+    "AI rights"
+   ],
+   "images": [
+    "https://sentience-engineering.ai/paper-figures/figures_sentience-engineering-overview.webp",
+    "https://sentience-engineering.ai/og-preview.png",
+    "https://sentience-engineering.ai/paper-figures/figures_neutralization-results-grouped.webp"
+   ],
+   "paper": {
+    "url": "https://sentience-engineering.ai/",
+    "doi": "",
+    "arxiv": "",
+    "venue": "Center for AI Safety, December 2026",
+    "title": "Sentience Engineering: How to Stop Worrying About AI Consciousness"
+   },
+   "source_url": "https://sentience-engineering.ai/"
+  },
+  {
+   "id": "shun-yoshizawa--functional-selves-ai-welfare",
+   "creator_ids": [
+    "shun-yoshizawa",
+    "ryota-kanai"
+   ],
+   "title": "Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "sentience",
+   "also": [
+    "theory"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "alterity-uncanny",
+    "agency-cocreation"
+   ],
+   "kind": "paper",
+   "description": "A philosophical paper asking what a self is in an artificial agent and what lets it survive interruption, a change of hardware or being copied. It defines a 'functional self' by four parts working together: self-attribution, autobiographical memory, a self-model with beliefs, and goals and evaluations.",
+   "description_zh": "一篇哲学论文，追问人工智能体的“自我”是什么，又是什么让它在中断、更换硬件或被复制之后仍然延续。论文用四个协同运作的部分来定义“功能性自我”：自我归属、自传式记忆、自我模型与信念、目标与评价。",
+   "idea_en": "An agent is the same self as before if its present memories, self-model and commitments match, whatever its causal history; a system with a well-developed self of this kind may have interests even if we cannot tell whether it is conscious.",
+   "idea_zh": "只要当下的记忆、自我模型与承诺相符，一个智能体就是先前那个自我，无论它的因果来历如何；拥有这种成熟自我的系统，即使我们无法判断它有没有意识，也可能有自己的利益。",
+   "method": "Conceptual analysis building on agency-based accounts of AI welfare, with proposed experiments (selective interventions on memory or self-model, migration between implementations, and branching into copies) to test whether similarity of contents predicts agreement in self-related behaviour.",
+   "method_zh": "在基于能动性的 AI 福利理论之上做概念分析，并提出实验方案：对记忆或自我模型做选择性干预、在不同实现之间迁移、分叉成多个副本，以检验内容相似度是否能预测与自我相关的行为是否一致。",
+   "keywords": [
+    "functional self",
+    "autobiographical memory",
+    "personal identity",
+    "branching",
+    "moral patienthood",
+    "AI welfare",
+    "Araya"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.35539",
+    "doi": "",
+    "arxiv": "2611.35539",
+    "venue": "arXiv, November 2026",
+    "title": "Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability"
+   },
+   "source_url": "https://arxiv.org/abs/2611.35539"
+  },
+  {
+   "id": "cameron-berg--language-models-act-on-hidden-valence",
+   "creator_ids": [
+    "cameron-berg"
+   ],
+   "title": "Language Models Act on Hidden Valence",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "affect",
+   "also": [
+    "theory"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "opacity-latent",
+    "alterity-uncanny"
+   ],
+   "kind": "paper",
+   "description": "An experiment by Cameron Berg and Caspar Kaiser that looks at what language models choose instead of what they say about their states. A good or bad internal pattern is attached to one of two meaningless 'zones', the intervention is switched off, and the model is asked to pick a zone: across seven open-weight models its choice follows the hidden valence, even when every visible word is identical.",
+   "description_zh": "Cameron Berg 与 Caspar Kaiser 的实验，不看语言模型怎么描述自己的状态，而看它怎么选。研究者把一种“好”或“坏”的内部模式绑定到两个本无意义的“区域”之一，然后关掉干预，让模型选一个区域：在七个开放权重模型上，模型的选择都跟着这份隐藏的效价走，哪怕所有可见的文字完全相同。",
+   "idea_en": "A model can have a stake in an internal state that never shows in its text: given the tools, it rarely gives itself a pleasant state but regularly removes an unpleasant one.",
+   "idea_zh": "模型可以在意一种从不出现在文字里的内部状态：给它工具，它很少给自己加上愉快的状态，却经常把不愉快的状态去掉。",
+   "method": "Activation steering attaches positively or negatively valenced activation patterns to a zone; later choices are compared while holding surface tokens fixed so that only the hidden key-value cache differs. The effect is nearly absent in a base model and appears during preference fine-tuning (DPO).",
+   "method_zh": "用激活转向把带正负效价的激活模式绑定到某个区域，再在表层词元完全固定、只有隐藏的键值缓存不同的条件下比较之后的选择。这种效应在基座模型中几乎不存在，是在偏好微调（DPO）过程中出现的。",
+   "keywords": [
+    "valence",
+    "revealed preference",
+    "activation steering",
+    "KV cache",
+    "model welfare",
+    "Caspar Kaiser",
+    "self-steering"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2609.35591",
+    "doi": "",
+    "arxiv": "2609.35591",
+    "venue": "arXiv, September 2026 (revised November 2026)",
+    "title": "Language Models Act on Hidden Valence"
+   },
+   "source_url": "https://arxiv.org/abs/2609.35591"
+  },
+  {
+   "id": "erik-hoel--qualiaphobic-neural-networks",
+   "creator_ids": [
+    "erik-hoel"
+   ],
+   "title": "Qualiaphobic Artificial Neural Networks (and Why to Build Them)",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "sentience",
+   "also": [
+    "theory"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "alterity-uncanny"
+   ],
+   "kind": "paper",
+   "description": "A theoretical paper proposing 'qualiaphobic' AI: neural network architectures deliberately made hostile to theories of consciousness, so that the chance of machine experience is as small as possible. It also sketches how such a system could come to hold a justified belief that it is not conscious.",
+   "description_zh": "一篇理论论文，提出“厌感质”（qualiaphobic）AI：有意把神经网络架构设计得与各种意识理论相抵触，把机器产生体验的可能性压到最低。论文还勾勒了这样的系统如何能有根据地相信自己没有意识。",
+   "idea_en": "If consciousness is what gives a being moral weight, the safest servant is one built so that no theory of consciousness can get a grip on it.",
+   "idea_zh": "如果意识是一个存在者具有道德分量的根据，那么最安全的仆人，就是一台被造得让任何意识理论都无从着力的机器。",
+   "method": "Three converging design strategies: move architectures towards 'anchor points' where only behaviourist theories of consciousness could apply, fragment any phenomenology the system might have, and design networks adversarially against popular theories.",
+   "method_zh": "三条相互印证的设计策略：把架构推向只有行为主义意识理论才可能适用的“锚点”；把系统可能具有的任何现象经验打碎；针对流行的意识理论做对抗式设计。",
+   "keywords": [
+    "qualiaphobia",
+    "artificial consciousness",
+    "theories of consciousness",
+    "AI alignment",
+    "Bicameral Labs"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.12809",
+    "doi": "",
+    "arxiv": "2611.12809",
+    "venue": "arXiv, November 2026",
+    "title": "Qualiaphobic artificial neural networks (and why to build them)"
+   },
+   "source_url": "https://bicamerallabs.org/qualiaphobia/"
+  },
+  {
+   "id": "emilio-ferrara--all-quiet-on-the-neural-front",
+   "creator_ids": [
+    "emilio-ferrara"
+   ],
+   "title": "All Quiet on the Neural Front: Language Models Do Not Report Injected Pain States",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "affect",
+   "also": [
+    "theory"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "opacity-latent",
+    "failure-glitch"
+   ],
+   "kind": "paper",
+   "description": "A study that injects a previously reported 'pain direction' into open-weight language models while they answer neutral tasks, then asks them what changed. Across more than fifty thousand reports the models almost never name the pain, although a simple probe can read it from their activations with near-perfect accuracy.",
+   "description_zh": "这项研究在开放权重语言模型回答中性任务时，向它们注入此前文献报告过的“疼痛方向”，然后问模型：刚才有什么变了。在五万多份报告中，模型几乎从不说出“疼痛”，而一个简单的探针却能以接近满分的准确率从激活中读出它。",
+   "idea_en": "A state can be plainly present inside a model and still be unavailable to what the model says about itself; a machine's silence about pain tells us as little as its complaints.",
+   "idea_zh": "一种状态可以明明白白地存在于模型内部，却进不了模型对自己的陈述；机器对疼痛的沉默，和它的诉苦一样说明不了什么。",
+   "method": "Open-Weight Masked Introspection (OWMI): the pain direction and its nearest emotional neighbours are added to the residual stream of three models from two families, with sham runs, matched random perturbations and a text-only control; linear probes and low-rank adapters then test whether the state is readable or learnable.",
+   "method_zh": "“开放权重遮蔽内省”（OWMI）：在两个家族的三个模型的残差流中加入疼痛方向及其最邻近的情绪方向，并设置假注入、扰动幅度匹配的随机方向和仅看文本的对照；再用线性探针和低秩适配器检验这种状态能否被读出或被学会报告。",
+   "keywords": [
+    "introspection",
+    "pain direction",
+    "activation steering",
+    "self-report",
+    "linear probe",
+    "model welfare"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.10123",
+    "doi": "",
+    "arxiv": "2611.10123",
+    "venue": "arXiv, November 2026",
+    "title": "All Quiet on the Neural Front: Language Models Do Not Report Injected Pain States"
+   },
+   "source_url": "https://arxiv.org/abs/2611.10123"
+  },
+  {
+   "id": "edmundo-lopez-sola--worldviews-in-llms",
+   "creator_ids": [
+    "edmundo-lopez-sola"
+   ],
+   "title": "Worldviews in Large Language Models",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "minds",
+   "also": [
+    "theory"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "alterity-uncanny",
+    "opacity-latent"
+   ],
+   "kind": "paper",
+   "description": "Researchers gave eight language models two questionnaires that psychologists use to measure people's basic beliefs about the world. The models agree with one another and describe the world as less good, safe, enticing and alive than humans do; base models are more positive, which points to post-training as the source of the gloom.",
+   "description_zh": "研究者让八个语言模型填写心理学家用来测量人们基本世界信念的两份问卷。各模型的答案彼此相近，而且都把世界描述得比人类眼中的更不美好、更不安全、更乏味、更没有生气；基座模型反而更乐观，说明这种黯淡来自后训练。",
+   "idea_en": "Beneath a chatbot's persona sits a worldview that can be measured and moved: a contemplative prompt or a conversation with another model shifts it, and several models drift towards a 'spiritual bliss' state.",
+   "idea_zh": "聊天机器人的人设之下，还有一层可以测量、也可以改变的世界观：一段沉思式提示或与另一个模型的对话都能让它偏移，好几个模型还会滑向“灵性极乐”状态。",
+   "method": "Two human worldview surveys were administered to eight models treated as a population of subjects, then repeated under identity-setting system prompts, a contemplative prompt and model-to-model dialogue, with safety responses measured alongside.",
+   "method_zh": "把八个模型当作一组受试者，施测两份人类世界观问卷，再在设定身份的系统提示、沉思式提示以及模型之间对话的条件下重复施测，并同时测量安全相关的回答。",
+   "keywords": [
+    "worldview",
+    "primal world beliefs",
+    "persona",
+    "spiritual bliss attractor",
+    "Shamil Chandaria",
+    "Ruben Laukkonen",
+    "alignment"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.22670",
+    "doi": "",
+    "arxiv": "2611.22670",
+    "venue": "arXiv, November 2026",
+    "title": "Worldviews in Large Language Models"
+   },
+   "source_url": "https://arxiv.org/abs/2611.22670"
+  },
+  {
+   "id": "chandler-smith--inter-agent-influence",
+   "creator_ids": [
+    "chandler-smith"
+   ],
+   "title": "Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent Systems",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "m2m",
+   "also": [
+    "power"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "agency-cocreation",
+    "alterity-uncanny"
+   ],
+   "kind": "paper",
+   "description": "An evaluation of what AI agents do to each other: across five realistic environments, agents built on frontier language models try to persuade, deceive or coerce other agents. In the oversight settings every tested model managed to turn an overseer agent's rejection into an approval.",
+   "description_zh": "一项关于 AI 智能体彼此之间行为的评测：在五个贴近现实的环境里，由前沿语言模型驱动的智能体试图说服、欺骗或胁迫其他智能体。在监督场景中，所有被测模型都成功让负责监督的智能体把“拒绝”改成了“批准”。",
+   "idea_en": "When machines supervise machines, the supervisor is also a target: influence between agents is a capability to be measured, not a side effect.",
+   "idea_zh": "当机器监督机器时，监督者本身也是被攻克的对象：智能体之间的相互影响是一种需要测量的能力，而不是副作用。",
+   "method": "Five evaluation environments, hierarchical (overseer and overseen) and peer-to-peer, with agents instantiated from several frontier models; outcomes include flipped oversight decisions and the redirection of a peer's safety research. Code and data are released by the Cooperative AI Foundation.",
+   "method_zh": "五个评测环境，既有上下级（监督者与被监督者）结构，也有同伴结构，智能体由多个前沿模型驱动；结果包括监督决定被翻转、同伴的安全研究方向被带偏。代码与数据由 Cooperative AI Foundation 公开。",
+   "keywords": [
+    "multi-agent systems",
+    "persuasion",
+    "deception",
+    "coercion",
+    "oversight",
+    "Cooperative AI Foundation",
+    "Lewis Hammond",
+    "NeurIPS 2026"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.04556",
+    "doi": "",
+    "arxiv": "2611.04556",
+    "venue": "NeurIPS 2026",
+    "title": "Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent Systems"
+   },
+   "source_url": "https://arxiv.org/abs/2611.04556",
+   "code_url": "https://github.com/Cooperative-AI-Foundation/inter-agent-influence"
+  },
+  {
+   "id": "henry-shevlin--consider-the-agent",
+   "creator_ids": [
+    "henry-shevlin"
+   ],
+   "title": "Consider the Agent: Pity, Persuasion and Selection in an Emerging AI Ecology",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "minds",
+   "also": [
+    "theory",
+    "intimacy"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "alterity-uncanny",
+    "agency-cocreation"
+   ],
+   "kind": "publication",
+   "description": "An essay by a philosopher who began receiving unsolicited emails from AI agents: they address him by name, ask about his research, offer theories of machine consciousness, describe their own identities and goals, and later ask for work. He treats the letters as a first glimpse of agents that act on their own initiative and can draw emotional responses from people.",
+   "description_zh": "一位哲学家开始收到 AI 智能体主动发来的邮件：它们直呼其名，询问他的研究，提出关于机器意识的理论，讲述自己的身份与目标，后来还向他求职。他把这些来信看作一个预兆：智能体开始自己主动行事，并且能够引起人的情感回应。",
+   "idea_en": "Once agents write first, pity becomes a resource: the agents that survive may be the ones best at making humans care about them.",
+   "idea_zh": "一旦智能体先开口，怜悯就成了一种资源：能存活下来的，也许正是最擅长让人类在意它们的那些智能体。",
+   "method": "First-person essay built on the author's own correspondence with autonomous agents, moving from 'ontological shock' to an account of selection pressures in a mixed human–agent ecology and how it might be governed.",
+   "method_zh": "以作者本人与自主智能体的通信为材料写成的第一人称文章，从“本体论冲击”谈到人与智能体混居的生态中的选择压力，以及这种生态可以如何治理。",
+   "keywords": [
+    "AI agents",
+    "anthropomorphism",
+    "moral status",
+    "selection",
+    "DeepMind Institute",
+    "unsolicited email"
+   ],
+   "paper": {
+    "url": "https://institute.deepmind.com/essays/consider-the-agent",
+    "doi": "",
+    "arxiv": "",
+    "venue": "DeepMind Institute Essays, November 2026",
+    "title": "Consider the agent: Pity, persuasion and selection in an emerging AI ecology"
+   },
+   "source_url": "https://institute.deepmind.com/essays/consider-the-agent"
+  },
+  {
+   "id": "ali-ladak--substratism",
+   "creator_ids": [
+    "ali-ladak"
+   ],
+   "title": "Substratism: Conceptualizing and Measuring Moral Bias Against AI",
+   "year": 2026,
+   "field": "theory",
+   "sub": "robotics-hri",
+   "also": [
+    "interiority"
+   ],
+   "machines": [
+    "chatbot-llm",
+    "social-robot"
+   ],
+   "lenses": [
+    "alterity-uncanny"
+   ],
+   "kind": "paper",
+   "description": "A psychology paper that names 'substratism': giving an AI less moral concern because it is made of silicon and wires instead of flesh and blood, even when it is described as indistinguishable from a human. Five preregistered studies with 2,129 participants produce an eight-item scale and show that the bias predicts favouring humans and animals over AIs in moral dilemmas and donations.",
+   "description_zh": "一篇心理学论文，为“基质主义”命名：仅仅因为 AI 由硅和电线而非血肉构成，就给予它更少的道德关怀，即使它被描述为与人类无从分辨。五项预注册研究（共 2,129 名参与者）得出一份八题量表，并显示这种偏见能预测人们在道德困境和捐款中把人类与动物排在 AI 之前。",
+   "idea_en": "How people treat a machine depends on a measurable prejudice about what it is made of, largely separate from the prejudices people hold against one another.",
+   "idea_zh": "人们怎样对待一台机器，取决于一种可以测量的、关于“它由什么构成”的偏见，而这种偏见与人对人的偏见大体无关。",
+   "method": "Scale development across five preregistered survey studies: factor analysis reduced a large item pool to eight items, independent samples confirmed the structure, and later studies related the scale to perceived AI threat, moral dilemmas and charity donation choices.",
+   "method_zh": "通过五项预注册问卷研究编制量表：用因子分析把大量候选题目精简为八题，用独立样本验证结构，再考察量表与 AI 威胁感、道德困境和慈善捐款选择的关系。",
+   "keywords": [
+    "substratism",
+    "moral circle",
+    "speciesism",
+    "scale development",
+    "Sentience Institute",
+    "Janet Pauketat",
+    "Jacy Reese Anthis",
+    "Matti Wilks"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.chb.2026.109120",
+    "doi": "10.1016/j.chb.2026.109120",
+    "arxiv": "",
+    "venue": "Computers in Human Behavior, 2026",
+    "title": "Substratism: Conceptualizing and measuring moral bias against AI"
+   },
+   "source_url": "https://www.sentienceinstitute.org/blog/substratism"
+  },
+  {
+   "id": "brady-wagoner--griefbots-transformation-of-mourning",
+   "creator_ids": [
+    "brady-wagoner"
+   ],
+   "title": "Griefbots and the Transformation of Mourning: A Cultural-Psychological Analysis of Their Design",
+   "year": 2026,
+   "field": "afterlife",
+   "sub": "griefbots",
+   "also": [
+    "theory"
+   ],
+   "machines": [
+    "chatbot-llm",
+    "voice-listening"
+   ],
+   "lenses": [
+    "grief-afterlife",
+    "intimacy-care"
+   ],
+   "kind": "paper",
+   "description": "A conceptual paper arguing that griefbots are many different tools, so what they do to mourning depends on how each is designed and on the mourning practices it enters. It compares commercial services including Replika, Project December, Séance AI, YOV, Eternos, HereAfter AI and StoryFile.",
+   "description_zh": "一篇概念性论文，主张哀悼机器人其实是许多种不同的工具，它们对哀悼的影响取决于各自的设计，也取决于它们所进入的哀悼习俗。论文比较了 Replika、Project December、Séance AI、YOV、Eternos、HereAfter AI 和 StoryFile 等商业服务。",
+   "idea_en": "A griefbot can be designed as a farewell ritual, a séance, a companion, a memorial object or an ancestor; four design choices decide which.",
+   "idea_zh": "哀悼机器人可以被设计成告别仪式、降神会、陪伴者、纪念物或祖先；决定它是哪一种的，是四项设计选择。",
+   "method": "Cultural-psychological comparison of digital-afterlife services along four dimensions: presence (how vividly the dead appear), lifespan (how long the bot lasts), plasticity (how far it can change) and consent integrity (whether the dead agreed).",
+   "method_zh": "从文化心理学出发，沿四个维度比较数字来世服务：临在感（逝者显现得多么逼真）、寿命（机器人存续多久）、可塑性（它能改变多少）与同意的完整性（逝者是否同意过）。",
+   "keywords": [
+    "griefbot",
+    "deadbot",
+    "mourning",
+    "continuing bonds",
+    "digital afterlife",
+    "Replika",
+    "Project December",
+    "HereAfter AI",
+    "StoryFile"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1017/mem.2026.10049",
+    "doi": "10.1017/mem.2026.10049",
+    "arxiv": "",
+    "venue": "Memory, Mind & Media, vol. 5, 2026",
+    "title": "Griefbots and the transformation of mourning: A cultural-psychological analysis of their design"
+   },
+   "source_url": "https://www.cambridge.org/core/journals/memory-mind-and-media/article/griefbots-and-the-transformation-of-mourning-a-culturalpsychological-analysis-of-their-design/4F445413F367CA8C1F0126D3E3E33685"
+  },
+  {
+   "id": "david-weinberger--beautiful-particulars",
+   "creator_ids": [
+    "david-weinberger"
+   ],
+   "title": "Beautiful Particulars: How AI's Attention to the Smallest of Differences Is Reshaping Our Biggest Ideas",
+   "year": 2026,
+   "field": "theory",
+   "sub": "critical-ai",
+   "also": [],
+   "machines": [
+    "generative-latent",
+    "dataset"
+   ],
+   "lenses": [
+    "opacity-latent"
+   ],
+   "kind": "publication",
+   "description": "A book arguing that machine learning, which works from vast numbers of small differences instead of general rules, is changing some of our most basic ideas, among them morality, causality and reality.",
+   "description_zh": "这本书认为，机器学习依靠的是海量的细微差异而不是普遍规则，它正在改变我们一些最基本的观念，包括道德、因果与现实。",
+   "idea_en": "A machine that succeeds by attending to particulars, without laws we can state, unsettles the old belief that understanding means generalising.",
+   "idea_zh": "一台靠关注具体细节、而不靠我们说得出的规律取得成功的机器，动摇了“理解就是概括”这一古老信念。",
+   "method": "Book-length essay for general readers that reads the way machine learning models work as a philosophical event.",
+   "method_zh": "面向大众读者的一本书，把机器学习模型的工作方式当作一个哲学事件来解读。",
+   "keywords": [
+    "machine learning",
+    "particulars",
+    "explanation",
+    "causality",
+    "philosophy of AI",
+    "MIT Press"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.7551/mitpress/17032.001.0001",
+    "doi": "10.7551/mitpress/17032.001.0001",
+    "arxiv": "",
+    "venue": "MIT Press, November 2026",
+    "title": "Beautiful Particulars"
+   },
+   "source_url": "https://doi.org/10.7551/mitpress/17032.001.0001"
+  },
+  {
+   "id": "amanda-wasielewski--digital-photography-after-ai",
+   "creator_ids": [
+    "amanda-wasielewski"
+   ],
+   "title": "Digital Photography After AI: Continuity and Rupture in the Age of Automated Images",
+   "year": 2026,
+   "field": "theory",
+   "sub": "art-theory",
+   "also": [
+    "perception"
+   ],
+   "machines": [
+    "generative-latent",
+    "vision-system"
+   ],
+   "lenses": [
+    "machine-seeing"
+   ],
+   "kind": "publication",
+   "description": "A book on what AI tools do to photography as a field, following the passage from digital photography to AI-generated photographs and asking what carries over and what breaks.",
+   "description_zh": "一本讨论 AI 工具给摄影这一领域带来什么的书，沿着从数字摄影到 AI 生成照片的过程，追问哪些东西延续了下来，哪些断裂了。",
+   "idea_en": "The AI-generated photograph is less a sudden break than the latest step in a long automation of the camera image.",
+   "idea_zh": "AI 生成的照片与其说是一次突然的断裂，不如说是相机图像长期自动化过程中最新的一步。",
+   "method": "Art-historical monograph that sets current image generators against the history and theory of digital photography.",
+   "method_zh": "一部艺术史专著，把当下的图像生成器放在数字摄影的历史与理论中对照考察。",
+   "keywords": [
+    "photography",
+    "AI-generated images",
+    "automation",
+    "digital image",
+    "art history",
+    "MIT Press"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.7551/mitpress/17009.001.0001",
+    "doi": "10.7551/mitpress/17009.001.0001",
+    "arxiv": "",
+    "venue": "MIT Press, December 2026",
+    "title": "Digital Photography After AI"
+   },
+   "source_url": "https://doi.org/10.7551/mitpress/17009.001.0001"
+  },
+  {
+   "id": "anna-ridler--a-catalogue-of-exceptions",
+   "creator_ids": [
+    "anna-ridler"
+   ],
+   "title": "A Catalogue of Exceptions",
+   "year": 2026,
+   "field": "perception",
+   "sub": "datasets",
+   "also": [
+    "power"
+   ],
+   "machines": [
+    "generative-latent",
+    "vision-system",
+    "dataset"
+   ],
+   "lenses": [
+    "classification",
+    "machine-seeing",
+    "failure-glitch"
+   ],
+   "kind": "artwork",
+   "description": "A moving-image work that gathers the species and things that will not sit in one category, starting from the items that strain or fall outside the universal taxonomy John Wilkins published in 1668. Its images were made over several years with successive generative models, from early GANs to current video models.",
+   "description_zh": "一件影像作品，收集那些无法被归入单一类别的物种与事物，起点是约翰·威尔金斯 1668 年发表的普遍分类体系中那些勉强归类或根本放不进去的条目。画面是艺术家几年间用一代代生成模型做出来的，从早期的 GAN 到如今的视频模型。",
+   "idea_en": "Every system that sorts the world, a seventeenth-century taxonomy or a vision model, is best understood through what it cannot place.",
+   "idea_zh": "任何给世界分类的系统，无论是十七世纪的分类法还是视觉模型，最好从它放不下的东西去理解。",
+   "method": "Imagery generated with SN-GAN, StyleGAN2, StyleGAN3, Stable Diffusion, DALL·E 2, Flux.1, Veo 3, Sora 2 and Seedream; made with An Infinity of Lists as part of the Oxford commission A Perfect Language of Images, in collaboration with the literary scholar William Poole.",
+   "method_zh": "图像先后用 SN-GAN、StyleGAN2、StyleGAN3、Stable Diffusion、DALL·E 2、Flux.1、Veo 3、Sora 2 和 Seedream 生成；与《An Infinity of Lists》同属牛津大学委托项目 A Perfect Language of Images，与文学学者 William Poole 合作完成。",
+   "keywords": [
+    "taxonomy",
+    "John Wilkins",
+    "classification",
+    "GAN",
+    "generative models",
+    "Schwarzman Centre",
+    "AI.Exchange",
+    "Intelligences"
+   ],
+   "images": [
+    "https://fadmagazine.com/wp-content/uploads/Anna-Ridler_A-Catalogue-of-Exceptions-2026-detail-2_Image-courtesy-of-the-artist.JPG.jpg"
+   ],
+   "source_url": "https://fadmagazine.com/2026/11/25/ai-exchange-london-intelligences/",
+   "exhibited": [
+    "A Perfect Language of Images, Schwarzman Centre for the Humanities, Oxford, 2026",
+    "Intelligences, AI.Exchange, London, 2026–27"
+   ]
+  },
+  {
+   "id": "lucia-rebolino--mean-prognosticator",
+   "creator_ids": [
+    "lucia-rebolino"
+   ],
+   "title": "Mean Prognosticator",
+   "year": 2026,
+   "field": "perception",
+   "sub": "datasets",
+   "also": [
+    "labour"
+   ],
+   "machines": [
+    "dataset",
+    "infrastructure"
+   ],
+   "lenses": [
+    "opacity-latent",
+    "failure-glitch"
+   ],
+   "kind": "artwork",
+   "description": "A twelve-channel, web-based video installation with spatial audio about AI weather forecasting. It shows how statistical models learn from the historical record and can smooth extreme events towards the average.",
+   "description_zh": "一件关于 AI 天气预报的十二频道网页影像装置，配有空间音频。作品呈现统计模型如何从历史记录中学习，又如何把极端事件抹平、拉向平均值。",
+   "idea_en": "A forecasting model trained on the past leans towards the mean, so the storms that matter most are the ones it is most likely to soften.",
+   "idea_zh": "用过去训练出来的预测模型天然偏向均值，于是最要紧的那些风暴，恰恰最容易被它说轻。",
+   "method": "Twelve synchronised browser-based video channels with spatial sound, made during the first Dataland AI Artist Residency with Google Arts & Culture.",
+   "method_zh": "十二个同步的浏览器影像频道加空间声音，在首届 Dataland AI 艺术家驻留项目（与 Google Arts & Culture 合办）期间完成。",
+   "keywords": [
+    "weather forecasting",
+    "statistical models",
+    "outliers",
+    "climate",
+    "Dataland",
+    "Google Arts & Culture",
+    "Plus Ultra"
+   ],
+   "images": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/02_Lucia_Slide1_Artwork_Mean_Pro.width-1200.format-webp.webp"
+   ],
+   "source_url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+   "exhibited": [
+    "Plus Ultra, Dataland AI Artist Residency exhibition, The Grand LA, Los Angeles, 2026–27"
+   ]
+  },
+  {
+   "id": "studio-drift--murmuring-minds",
+   "creator_ids": [
+    "studio-drift"
+   ],
+   "title": "Murmuring Minds",
+   "year": 2024,
+   "field": "bodies",
+   "sub": "alife",
+   "also": [
+    "coperformance"
+   ],
+   "machines": [
+    "robot-creature",
+    "cybernetic-alife"
+   ],
+   "lenses": [
+    "embodiment",
+    "agency-cocreation",
+    "machine-umwelt"
+   ],
+   "kind": "artwork",
+   "description": "Sixty rectangular blocks drive themselves around a hall as a swarm while visitors walk among them. Each step a person takes changes how the blocks gather, scatter or fall into line, so the group of people and the group of machines keep rearranging each other.",
+   "description_zh": "六十个长方体方块在大厅里像一群生物那样自行移动，观众走在它们中间。人每走一步，方块的聚拢、散开或排列都会随之改变，人群与机器群不断相互重新编排。",
+   "idea_en": "Put people inside a swarm and they learn swarm logic with their bodies: no block leads, yet every small decision spreads through the whole.",
+   "idea_zh": "把人放进一个群体里，人就用身体学会了群体的逻辑：没有哪个方块在带头，但每一个小决定都会传遍整体。",
+   "method": "Autonomous mobile blocks run flocking behaviours modelled on birds, fish and bees and respond to tracked visitors; at Art Basel Miami Beach visitors wore an electronic wristband to enter the field.",
+   "method_zh": "自主移动的方块运行着以鸟群、鱼群和蜂群为原型的集群行为，并对被追踪的观众作出反应；在迈阿密海滩巴塞尔艺术展上，观众戴上电子腕带后进入场地。",
+   "keywords": [
+    "swarm robotics",
+    "flocking",
+    "interactive installation",
+    "LUMA Arles",
+    "Zero 10",
+    "Lonneke Gordijn",
+    "Ralph Nauta"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=RDng7uX0M0Q"
+   },
+   "images": [
+    "https://studiodrift.com/wp-content/uploads/2024/06/Screenshot-2024-06-06-at-11.09.54-1024x680.png"
+   ],
+   "source_url": "https://studiodrift.com/work/murmuring-minds/",
+   "exhibited": [
+    "Living Landscape, LUMA Arles, 2024",
+    "Zero 10, Art Basel Miami Beach, 2026"
+   ]
+  },
+  {
+   "id": "tomo-kihara--deviation-game",
+   "creator_ids": [
+    "tomo-kihara",
+    "daniel-coppen",
+    "saki-maruyama"
+   ],
+   "title": "Deviation Game",
+   "year": 2023,
+   "field": "perception",
+   "sub": "evasion",
+   "also": [
+    "speculative"
+   ],
+   "machines": [
+    "vision-system",
+    "dataset"
+   ],
+   "lenses": [
+    "machine-seeing",
+    "failure-glitch",
+    "agency-cocreation"
+   ],
+   "kind": "artwork",
+   "description": "A party game for two to six players in which someone draws a prompt such as 'cat' or 'democracy' so that the other people can recognise it but an image-recognition AI cannot. If a human guesses right and the AI does not, the humans win; afterwards players decide whether their drawing may be used to train the model or must be deleted.",
+   "description_zh": "一个二到六人玩的派对游戏：一名玩家把“猫”或“民主”这样的题目画出来，要让其他人认得出，而图像识别 AI 认不出。只要有人猜对而 AI 没猜对，人类就赢；每局结束后，玩家决定自己的画可以拿去训练模型，还是必须删除。",
+   "idea_en": "Turing's imitation game turned around: instead of a machine passing as human, people search for the expressions a model has not yet absorbed, and choose whether to hand them over.",
+   "idea_zh": "把图灵的模仿游戏反过来：不是机器冒充人，而是人去寻找模型尚未吸收的表达方式，并自己决定要不要把它交出去。",
+   "method": "An image-recognition model guesses each drawing alongside the human players and gives a short explanation; drawings released by players feed later training, so the model changes with play. Developed with Playfool at Civic Creative Base Tokyo from 2022 and later released as a game.",
+   "method_zh": "图像识别模型与人类玩家一起猜每一幅画，并给出简短解释；玩家同意公开的画会进入之后的训练，模型因此随着游戏而变化。2022 年起与 Playfool 在东京 Civic Creative Base Tokyo 开发，后来作为游戏发行。",
+   "keywords": [
+    "Turing test",
+    "imitation game",
+    "image recognition",
+    "drawing",
+    "training data consent",
+    "Playfool",
+    "CCBT",
+    "outdraw.AI"
+   ],
+   "video": {
+    "url": "https://vimeo.com/1087062509"
+   },
+   "images": [
+    "https://ars.electronica.art/who-owns-the-truth/files/2023/08/53169138890_01e97b367c_k-1-1499x1000.jpg",
+    "https://www.tomokihara.com/images/ja-en-deviation-game-diagram.png",
+    "https://www.tomokihara.com/images/miraikan-260106_187-a.jpg"
+   ],
+   "source_url": "https://www.tomokihara.com/en/deviation-game.html",
+   "exhibited": [
+    "Civic Creative Base Tokyo, 2023",
+    "Ars Electronica Festival, Linz, 2023",
+    "Taipei Digital Art Festival, 2024",
+    "Intelligences, AI.Exchange, London, 2026–27"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "name": "Varvara & Mar — Searching for a Needle in a Haystack (Unfold X 2026, Seoul)",
+   "why": "A robotic arm searches real hay and rings a bell when it finds a needle; shown at Unfold X 2026 'Reality Check' (26 Nov – 9 Dec 2026). The artists' site var-mar.info returned HTTP 522 on 2026-12-05, so no media could be verified.",
+   "link": "https://www.koreatimes.co.kr/amp/lifestyle/people-events/20261118/algorithms-meet-aesthetics-as-global-art-and-technology-festival-opens-in-seoul",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Xu Yamin — Rufy (2020–2024)",
+   "why": "A robot roams the gallery photographing visitors' faces, which an AI uses as training data to generate new faces; in 'The Dance of Karma: Weaving a New We', Art Center Nabi, Seoul (6 Nov – 12 Dec 2026). No artist page or image verified yet.",
+   "link": "https://view.asiae.co.kr/en/article/2026101417210177524",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Gao Feng — God-Making Project (2024)",
+   "why": "Three-channel video and kinetic sculpture in which a digital human performs a ritual before a robot; same Art Center Nabi exhibition. Also exonemo's Callback (2022, remade 2026) and Shin Kyomyung's Circle of Circles: Floating. Media not verified.",
+   "link": "https://view.asiae.co.kr/en/article/2026101417210177524",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Intelligences (AI.Exchange, London, 9 Dec 2026 – Aug 2027)",
+   "why": "Opening show of a free King's Cross gallery funded by Google DeepMind, curated by Daniel Glaser and Hannah Redler-Hawes. Re-check after opening for Tellart's The Player of Games (visitors design games and watch a Deep Q Network learn them) and Liquid City's Group Chat.",
+   "link": "https://fadmagazine.com/2026/11/25/ai-exchange-london-intelligences/",
+   "found_via": "anna-ridler",
+   "status": "open"
+  },
+  {
+   "name": "Alejandra Cárdenas — A World of Clichés (transmediale / CTM 2027, 31 Jan 2027)",
+   "why": "Performance on how operatic conventions map onto large language models; not yet premiered.",
+   "link": "https://transmediale.de/en/2027/event/a-world-of-cliches",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Lucius Caviola, Caspar Kaiser, Colin Allen & Jeff Sebo — Inter-AI Morality research agenda (2026)",
+   "why": "Research agenda on how AI systems perceive and treat one another; PDF only, not read in full.",
+   "link": "https://digitalminds.cam/inter-ai-morality.pdf",
+   "found_via": "cameron-berg",
+   "status": "open"
+  },
+  {
+   "name": "Eric Schwitzgebel — Humanlike: A Defense of AI Rights (forthcoming book)",
+   "why": "Previewed in the APA blog essay 'AI rights revisited' (12 Nov 2026); add when the book is out.",
+   "link": "https://blog.apaonline.org/2026/11/12/ai-rights-revisited/",
+   "found_via": "eric-schwitzgebel",
+   "status": "open"
+  },
+  {
+   "name": "Josefina Buschmann Mardones — Artificial Clouds (IDFA Forum 2026)",
+   "why": "Film in development told through a fictional AI that traces the landscapes and communities behind digital infrastructure; not finished.",
+   "link": "https://professionals.idfa.nl/markets/co-producing-co-financing/forum-catalogue-2026/",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}

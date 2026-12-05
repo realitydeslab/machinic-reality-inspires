@@ -22,9 +22,11 @@ alex-rivera | Alex Rivera | 1 works
 alexander-matt-turner | Alexander Matt Turner | 1 works
 alexander-mordvintsev | Alexander Mordvintsev | 2 works
 alexandra-daisy-ginsberg | Alexandra Daisy Ginsberg | 1 works
+ali-ladak | Ali Ladak | 1 works
 alicia-framis | Alicia Framis | 1 works
 allison-koenecke | Allison Koenecke | 1 works
 alvin-lucier | Alvin Lucier | 1 works
+amanda-wasielewski | Amanda Wasielewski | 1 works
 amazon | Amazon | 1 works
 ameera-kawash | Ameera Kawash | 1 works
 amelia-winger-bearskin | Amelia Winger-Bearskin | 1 works
@@ -44,7 +46,7 @@ anicka-yi | Anicka Yi | 2 works
 anil-seth | Anil Seth | 1 works
 anna-hollis | Anna Hollis | 1 works
 anna-munster | Anna Munster | 1 works
-anna-ridler | Anna Ridler | 3 works
+anna-ridler | Anna Ridler | 4 works
 annie-dorsen | Annie Dorsen | 3 works
 anthropic | Anthropic | 18 works
 antigoni-tsagkaropoulou | Antigoni Tsagkaropoulou | 1 works
@@ -86,6 +88,7 @@ boris-starkov | Boris Starkov | 1 works
 boston-dynamics | Boston Dynamics | 3 works
 bot-and-dolly | Bot & Dolly | 1 works
 botao-amber-hu | Botao Amber Hu | 6 works
+brady-wagoner | Brady Wagoner | 1 works
 brian-house | Brian House | 1 works
 bruce-eesly | Bruce Eesly | 1 works
 bruce-lacey | Bruce Lacey | 1 works
@@ -93,7 +96,7 @@ bruno-moreschi | Bruno Moreschi | 2 works
 bureau-of-inverse-technology | Bureau of Inverse Technology (BIT) | 1 works
 byron-reeves | Byron Reeves | 1 works
 byung-chul-han | Byung-Chul Han | 2 works
-cameron-berg | Cameron Berg | 2 works
+cameron-berg | Cameron Berg | 3 works
 cantoni-crescenti | Rejane Cantoni & Leonardo Crescenti | 1 works
 cao-fei | Cao Fei | 4 works
 cap-able | Cap_able | 1 works
@@ -102,8 +105,9 @@ caroline-sinders | Caroline Sinders | 3 works
 catherine-dignazio | Catherine D'Ignazio | 2 works
 cathy-mengying-fang | Cathy Mengying Fang | 1 works
 catie-cuan | Catie Cuan | 1 works
-center-for-ai-safety | Center for AI Safety | 1 works
+center-for-ai-safety | Center for AI Safety | 2 works
 cesar-and-lois | Cesar & Lois (Cesar Baio, Lucy HG Solomon) | 1 works
+chandler-smith | Chandler Smith | 1 works
 change-the-ref | Change the Ref | 1 works
 chanwoo-lee | Chanwoo Lee | 1 works
 charlie-brooker | Charlie Brooker | 2 works
@@ -145,7 +149,7 @@ dan-chen | Dan Chen | 1 works
 dan-jurafsky | Dan Jurafsky | 1 works
 dan-xu | Dan Xu | 1 works
 dani-clode | Dani Clode | 1 works
-daniel-coppen | Daniel Coppen | 3 works
+daniel-coppen | Daniel Coppen | 4 works
 daniel-heiss-marc-schutze | Daniel Heiss & Marc Schütze | 1 works
 daniel-howe | Daniel Howe | 1 works
 daniel-roher | Daniel Roher | 1 works
@@ -159,6 +163,7 @@ david-harris-smith-frauke-zeller | David Harris Smith & Frauke Zeller | 1 works
 david-j-gunkel | David J. Gunkel | 1 works
 david-link | David Link | 1 works
 david-rokeby | David Rokeby | 3 works
+david-weinberger | David Weinberger | 1 works
 dawn-song | Dawn Song | 1 works
 deepbrain-ai | DeepBrain AI | 1 works
 dennis-hong | Dennis Hong | 1 works
@@ -175,6 +180,7 @@ dries-depoorter | Dries Depoorter | 4 works
 driessens-verstappen | Driessens & Verstappen | 1 works
 dunne-raby | Dunne & Raby (Anthony Dunne & Fiona Raby) | 3 works
 dylan-hadfield-menell | Dylan Hadfield-Menell | 1 works
+edmundo-lopez-sola | Edmundo Lopez-Sola | 1 works
 eduardo-kac | Eduardo Kac | 4 works
 eduardo-reck-miranda | Eduardo Reck Miranda | 1 works
 edward-b-kang | Edward B. Kang | 1 works
@@ -190,12 +196,14 @@ elisa-giardina-papa | Elisa Giardina Papa | 2 works
 emanuel-andel | Emanuel Andel | 1 works
 emanuele-arielli | Emanuele Arielli | 1 works
 emil-dam-seidel | Emil Dam Seidel | 1 works
+emilio-ferrara | Emilio Ferrara | 1 works
 emilio-vavarella | Emilio Vavarella | 2 works
 emily-m-bender | Emily M. Bender | 2 works
 emmanuel-ndefo | Emmanuel Ndefo | 1 works
 engineered-arts | Engineered Arts | 1 works
 eric-paulos | Eric Paulos | 1 works
 eric-schwitzgebel | Eric Schwitzgebel | 2 works
+erik-hoel | Erik Hoel | 1 works
 erin-robinson | Erin Robinson | 1 works
 eryk-salvaggio | Eryk Salvaggio | 2 works
 esther-hovers | Esther Hovers | 2 works
@@ -269,6 +277,7 @@ heather-dewey-hagborg | Heather Dewey-Hagborg | 3 works
 heather-knight | Heather Knight | 1 works
 helena-nikonole | Helena Nikonole | 2 works
 henri-poulain | Henri Poulain | 1 works
+henry-shevlin | Henry Shevlin | 1 works
 hirokazu-kore-eda | Hirokazu Kore-eda | 1 works
 hiroshi-ishiguro | Hiroshi Ishiguro | 10 works
 hisashi-ishihara | Hisashi Ishihara | 1 works
@@ -454,6 +463,7 @@ louis-philippe-demers | Louis-Philippe Demers | 5 works
 louise-crnkovic-friis | Louise Crnkovic-Friis | 1 works
 lu-yang | Lu Yang | 4 works
 luc-steels | Luc Steels | 1 works
+lucia-rebolino | Lucia Rebolino | 1 works
 luciana-parisi | Luciana Parisi | 1 works
 lucy-osler | Lucy Osler | 1 works
 lucy-suchman | Lucy Suchman | 1 works
@@ -683,9 +693,10 @@ ruha-benjamin | Ruha Benjamin | 1 works
 ryan-greenblatt | Ryan Greenblatt | 1 works
 ryan-white | Ryan White | 1 works
 ryat-yezbick | Ryat Yezbick | 1 works
+ryota-kanai | Ryota Kanai | 1 works
 saber-zerhoudi | Saber Zerhoudi | 1 works
 safiya-umoja-noble | Safiya Umoja Noble | 1 works
-saki-maruyama | Saki Maruyama | 2 works
+saki-maruyama | Saki Maruyama | 3 works
 sam-andy-zuchero | Sam and Andy Zuchero | 1 works
 sam-kriegman | Sam Kriegman | 1 works
 sam-lavigne | Sam Lavigne | 1 works
@@ -717,6 +728,7 @@ shinichi-furuya | Shinichi Furuya | 1 works
 shinseungback-kimyonghun | Shinseungback Kimyonghun | 6 works
 shoji-takeuchi | Shoji Takeuchi | 1 works
 shu-lea-cheang | Shu Lea Cheang | 2 works
+shun-yoshizawa | Shun Yoshizawa | 1 works
 shuya-abe | Shuya Abe | 1 works
 siddharth-suri | Siddharth Suri | 1 works
 silvia-ruzanka | Silvia Ruzanka | 1 works
@@ -758,6 +770,7 @@ steven-spielberg | Steven Spielberg | 1 works
 stop-autonomous-weapons | Future of Life Institute / Stop Autonomous Weapons | 1 works
 storyfile | StoryFile | 1 works
 stuart-russell | Stuart Russell | 2 works
+studio-drift | DRIFT | 1 works
 sun-yuan-peng-yu | Sun Yuan & Peng Yu | 2 works
 super-brain | Super Brain | 1 works
 superflux | Superflux | 5 works
@@ -798,7 +811,7 @@ tom-ziemke | Tom Ziemke | 1 works
 tomas-laurenzo | Tomás Laurenzo | 2 works
 tomas-van-houtryve | Tomas van Houtryve | 1 works
 tomasz-hollanek | Tomasz Hollanek | 1 works
-tomo-kihara | Tomo Kihara | 1 works
+tomo-kihara | Tomo Kihara | 2 works
 tore-knudsen | Tore Knudsen | 1 works
 trevor-paglen | Trevor Paglen | 13 works
 tyler-funk | Tyler Funk | 1 works

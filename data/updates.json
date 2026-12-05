@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12",
+  "date": "2026-12-05",
+  "en": "Early December 2026",
+  "zh": "2026 年 12 月上旬",
+  "desc_en": "New research on machine consciousness and welfare (engineering sentience out of models, hidden valence, injected pain, functional selves), agents that influence and write to each other and to us, a design analysis of griefbots, two MIT Press books, and artworks from AI.Exchange London, Dataland's first residency show and Art Basel Miami Beach.",
+  "desc_zh": "关于机器意识与福利的新研究（把感知从模型中“设计掉”、隐藏的效价、被注入的疼痛、功能性自我），彼此影响、也主动给人写信的智能体，对哀悼机器人的设计分析，两本 MIT Press 新书，以及来自伦敦 AI.Exchange、Dataland 首届驻留展和迈阿密海滩巴塞尔艺术展的作品。",
+  "batches": ["latest-2026-12"]
+ },
+ {
   "id": "2026-11b",
   "date": "2026-11-24",
   "en": "Late November 2026",

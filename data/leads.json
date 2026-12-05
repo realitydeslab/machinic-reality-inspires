@@ -421,6 +421,70 @@
   "note": "A radio segment rather than a work; Furby empathy is covered by sherry-turkle--alone-together and kelly-heaton--live-pelt."
  },
  {
+  "name": "Varvara & Mar — Searching for a Needle in a Haystack (Unfold X 2026, Seoul)",
+  "why": "A robotic arm searches real hay and rings a bell when it finds a needle; shown at Unfold X 2026 'Reality Check' (26 Nov – 9 Dec 2026). The artists' site var-mar.info returned HTTP 522 on 2026-12-05, so no media could be verified.",
+  "link": "https://www.koreatimes.co.kr/amp/lifestyle/people-events/20261118/algorithms-meet-aesthetics-as-global-art-and-technology-festival-opens-in-seoul",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Xu Yamin — Rufy (2020–2024)",
+  "why": "A robot roams the gallery photographing visitors' faces, which an AI uses as training data to generate new faces; in 'The Dance of Karma: Weaving a New We', Art Center Nabi, Seoul (6 Nov – 12 Dec 2026). No artist page or image verified yet.",
+  "link": "https://view.asiae.co.kr/en/article/2026101417210177524",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Gao Feng — God-Making Project (2024)",
+  "why": "Three-channel video and kinetic sculpture in which a digital human performs a ritual before a robot; same Art Center Nabi exhibition. Also exonemo's Callback (2022, remade 2026) and Shin Kyomyung's Circle of Circles: Floating. Media not verified.",
+  "link": "https://view.asiae.co.kr/en/article/2026101417210177524",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Intelligences (AI.Exchange, London, 9 Dec 2026 – Aug 2027)",
+  "why": "Opening show of a free King's Cross gallery funded by Google DeepMind, curated by Daniel Glaser and Hannah Redler-Hawes. Re-check after opening for Tellart's The Player of Games (visitors design games and watch a Deep Q Network learn them) and Liquid City's Group Chat.",
+  "link": "https://fadmagazine.com/2026/11/25/ai-exchange-london-intelligences/",
+  "found_via": "anna-ridler",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Alejandra Cárdenas — A World of Clichés (transmediale / CTM 2027, 31 Jan 2027)",
+  "why": "Performance on how operatic conventions map onto large language models; not yet premiered.",
+  "link": "https://transmediale.de/en/2027/event/a-world-of-cliches",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Lucius Caviola, Caspar Kaiser, Colin Allen & Jeff Sebo — Inter-AI Morality research agenda (2026)",
+  "why": "Research agenda on how AI systems perceive and treat one another; PDF only, not read in full.",
+  "link": "https://digitalminds.cam/inter-ai-morality.pdf",
+  "found_via": "cameron-berg",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Eric Schwitzgebel — Humanlike: A Defense of AI Rights (forthcoming book)",
+  "why": "Previewed in the APA blog essay 'AI rights revisited' (12 Nov 2026); add when the book is out.",
+  "link": "https://blog.apaonline.org/2026/11/12/ai-rights-revisited/",
+  "found_via": "eric-schwitzgebel",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Josefina Buschmann Mardones — Artificial Clouds (IDFA Forum 2026)",
+  "why": "Film in development told through a fictional AI that traces the landscapes and communities behind digital infrastructure; not finished.",
+  "link": "https://professionals.idfa.nl/markets/co-producing-co-financing/forum-catalogue-2026/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
   "name": "Sondra Perry — netherrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr 1.0.3 (2016)",
   "why": "Video juxtaposing the Windows 'blue screen of death', police violence and an avatar of the artist (The Kitchen, Resident Evil, 2016).",
   "link": "https://en.wikipedia.org/wiki/Sondra_Perry",
@@ -1320,7 +1384,7 @@
   "found_via": "seed",
   "status": "open",
   "batch": "recent-research-2026",
-  "note": "Re-checked 2026-11-24: announced publication date is 26 Nov 2026, two days after this check; the Polity page could not be fetched. Re-check in the next pass."
+  "note": "Re-checked 2026-12-05: retailers list 26 Nov 2026 as the publication date, but the Polity page would not load and no cover or publisher description could be verified. Add next pass."
  },
  {
   "name": "Jonathan Martineau & Jonathan Durand Folco, Algorithmic Capital: Resistance in the Age of Artificial Intelligence (Verso, 2026)",

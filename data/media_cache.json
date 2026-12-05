@@ -22932,5 +22932,167 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "img:https://sentience-engineering.ai/paper-figures/figures_sentience-engineering-overview.webp": {
+  "url": "https://sentience-engineering.ai/paper-figures/figures_sentience-engineering-overview.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://sentience-engineering.ai/og-preview.png": {
+  "url": "https://sentience-engineering.ai/og-preview.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://sentience-engineering.ai/paper-figures/figures_neutralization-results-grouped.webp": {
+  "url": "https://sentience-engineering.ai/paper-figures/figures_neutralization-results-grouped.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "arxiv:2611.35539": {
+  "arxiv": "2611.35539",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.35539"
+ },
+ "arxiv:2609.35591": {
+  "arxiv": "2609.35591",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Language Models Act on Hidden Valence",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2609.35591"
+ },
+ "arxiv:2611.12809": {
+  "arxiv": "2611.12809",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Qualiaphobic artificial neural networks (and why to build them)",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.12809"
+ },
+ "arxiv:2611.10123": {
+  "arxiv": "2611.10123",
+  "ok": true,
+  "type": "arxiv",
+  "title": "All Quiet on the Neural Front: Language Models Do Not Report Injected Pain States",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.10123"
+ },
+ "arxiv:2611.22670": {
+  "arxiv": "2611.22670",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Worldviews in Large Language Models",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.22670"
+ },
+ "arxiv:2611.04556": {
+  "arxiv": "2611.04556",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent Systems",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.04556"
+ },
+ "doi:10.1016/j.chb.2026.109120": {
+  "doi": "10.1016/j.chb.2026.109120",
+  "ok": true,
+  "type": "doi",
+  "title": "Substratism: Conceptualizing and measuring moral bias against AI",
+  "year": 2026,
+  "venue": "Computers in Human Behavior",
+  "url": "https://doi.org/10.1016/j.chb.2026.109120"
+ },
+ "doi:10.1017/mem.2026.10049": {
+  "doi": "10.1017/mem.2026.10049",
+  "ok": true,
+  "type": "doi",
+  "title": "Griefbots and the transformation of mourning: A cultural-psychological analysis of their design",
+  "year": 2026,
+  "venue": "Memory, Mind &amp; Media",
+  "url": "https://doi.org/10.1017/mem.2026.10049"
+ },
+ "doi:10.7551/mitpress/17032.001.0001": {
+  "doi": "10.7551/mitpress/17032.001.0001",
+  "ok": true,
+  "type": "doi",
+  "title": "Beautiful Particulars",
+  "year": 2026,
+  "venue": "",
+  "url": "https://doi.org/10.7551/mitpress/17032.001.0001"
+ },
+ "doi:10.7551/mitpress/17009.001.0001": {
+  "doi": "10.7551/mitpress/17009.001.0001",
+  "ok": true,
+  "type": "doi",
+  "title": "Digital Photography After AI",
+  "year": 2026,
+  "venue": "",
+  "url": "https://doi.org/10.7551/mitpress/17009.001.0001"
+ },
+ "img:https://fadmagazine.com/wp-content/uploads/Anna-Ridler_A-Catalogue-of-Exceptions-2026-detail-2_Image-courtesy-of-the-artist.JPG.jpg": {
+  "url": "https://fadmagazine.com/wp-content/uploads/Anna-Ridler_A-Catalogue-of-Exceptions-2026-detail-2_Image-courtesy-of-the-artist.JPG.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://storage.googleapis.com/gweb-uniblog-publish-prod/images/02_Lucia_Slide1_Artwork_Mean_Pro.width-1200.format-webp.webp": {
+  "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/02_Lucia_Slide1_Artwork_Mean_Pro.width-1200.format-webp.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "application/octet-stream"
+ },
+ "video:youtube:RDng7uX0M0Q": {
+  "url": "https://www.youtube.com/watch?v=RDng7uX0M0Q",
+  "ok": true,
+  "platform": "youtube",
+  "id": "RDng7uX0M0Q",
+  "title": "MURMURING MINDS - DRIFT at LUMA, Arles",
+  "author": "Studio DRIFT",
+  "thumbnail": "https://i.ytimg.com/vi/RDng7uX0M0Q/hqdefault.jpg"
+ },
+ "img:https://studiodrift.com/wp-content/uploads/2024/06/Screenshot-2024-06-06-at-11.09.54-1024x680.png": {
+  "url": "https://studiodrift.com/wp-content/uploads/2024/06/Screenshot-2024-06-06-at-11.09.54-1024x680.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:vimeo:1087062509": {
+  "url": "https://vimeo.com/1087062509",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "1087062509",
+  "embeddable": true,
+  "title": "Deviation Game Project Video",
+  "thumbnail": "https://i.vimeocdn.com/video/2018975089-4e993d70b9b88127732d2353997c658b4fa698ff12a2d2b20dc724b2c8483b97-d?f=webp&region=us"
+ },
+ "img:https://ars.electronica.art/who-owns-the-truth/files/2023/08/53169138890_01e97b367c_k-1-1499x1000.jpg": {
+  "url": "https://ars.electronica.art/who-owns-the-truth/files/2023/08/53169138890_01e97b367c_k-1-1499x1000.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://www.tomokihara.com/images/ja-en-deviation-game-diagram.png": {
+  "url": "https://www.tomokihara.com/images/ja-en-deviation-game-diagram.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://www.tomokihara.com/images/miraikan-260106_187-a.jpg": {
+  "url": "https://www.tomokihara.com/images/miraikan-260106_187-a.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:RDng7uX0M0Q": {
+  "url": "https://i.ytimg.com/vi/RDng7uX0M0Q/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }
