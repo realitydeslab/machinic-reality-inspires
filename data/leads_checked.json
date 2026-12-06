@@ -3385,6 +3385,18 @@
   "batch": "recent-research-2026"
  },
  {
+  "name": "Nick Couldry, Predatory AI: How We Can Resist Corporate Capture of the Human Mind (Polity, Nov 2026)",
+  "why": "Due 26 Nov 2026; add once published.",
+  "link": "https://www.sack.de/couldry-predatory-ai/9781509554690",
+  "found_via": "seed",
+  "status": "covered",
+  "batch": "recent-research-2026",
+  "work_ids": [
+   "nick-couldry--predatory-ai"
+  ],
+  "note": "Verified 2026-12-06 through Polity's book API (November 2026, 288 pp., cover on media.wiley.com)."
+ },
+ {
   "name": "Joon Sung Park et al., Generative Agent Simulations of 1,000 People (2024)",
   "why": "LLM agents built from two-hour interviews replicate 1,052 real people's survey answers about as well as the people replicate themselves; digital doubles of the living (afterlife/likeness). Paper-only, no good visual.",
   "link": "https://arxiv.org/abs/2411.10109",

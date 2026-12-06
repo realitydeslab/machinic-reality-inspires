@@ -23094,5 +23094,11 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "img:https://media.wiley.com/product_data/coverImage300/96/15095546/1509554696.jpg": {
+  "url": "https://media.wiley.com/product_data/coverImage300/96/15095546/1509554696.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

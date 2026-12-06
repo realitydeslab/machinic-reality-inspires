@@ -2,7 +2,7 @@
 
 > A catalog of the most salient artworks, robot art, performances, speculative design and research that reflect on AI and machines, read through machine phenomenology: machine perception, machine bodies, machine interiority, intimacy and care, memory and afterlives, labour and infrastructure, classification and power. Works that merely use AI to generate images are left out. Compiled by Reality Design Lab as idea material for artists, designers and researchers. Each work lists its core idea, how it works, and links to its paper, video and images.
 
-886 creators, 1168 works (Machine Perception (156), Machine Bodies & Behaviour (146), Machine Interiority (193), Intimacy, Care & Companionship (79), Memory, Death & Afterlives (88), Labour & Infrastructure (108), Classification, Power & Justice (100), Co-performance & Hybrid Bodies (136), Speculative & Critical Design (61), Theory & Foundations (101)), 333 with papers, 533 people, institutions & websites, updated 2026-12-05. Bilingual (English / Simplified Chinese).
+886 creators, 1169 works (Machine Perception (156), Machine Bodies & Behaviour (146), Machine Interiority (193), Intimacy, Care & Companionship (79), Memory, Death & Afterlives (88), Labour & Infrastructure (108), Classification, Power & Justice (100), Co-performance & Hybrid Bodies (136), Speculative & Critical Design (61), Theory & Foundations (102)), 334 with papers, 533 people, institutions & websites, updated 2026-12-06. Bilingual (English / Simplified Chinese).
 
 ## Full catalog
 

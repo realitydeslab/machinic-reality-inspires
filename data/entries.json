@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "taxonomy": {
   "fields": [
    {
@@ -12676,7 +12676,7 @@
    "bio_zh": "与 Ulises A. Mejias 合著《Data Grab》（芝加哥大学出版社，2024）；新书 Predatory AI 由 Polity 预告于 2026 年 11 月出版。",
    "why_zh": "他与 Mejias 提出的“数据殖民主义”框架，被许多批判性 AI 写作采用。",
    "discovered_via": "seed",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "amelie-knecht",
@@ -25413,6 +25413,58 @@
    "title_zh": "立场：AI 福利是胡扯",
    "disciplines": [
     "hci",
+    "theory"
+   ]
+  },
+  {
+   "id": "nick-couldry--predatory-ai",
+   "creator_ids": [
+    "nick-couldry"
+   ],
+   "title": "Predatory AI: How We Can Resist Corporate Capture of the Human Mind",
+   "year": 2026,
+   "field": "theory",
+   "sub": "critical-ai",
+   "also": [
+    "labour"
+   ],
+   "machines": [
+    "chatbot-llm",
+    "infrastructure"
+   ],
+   "lenses": [
+    "labour-extraction",
+    "agency-cocreation"
+   ],
+   "kind": "publication",
+   "description": "The second book of Couldry's trilogy Humanising the Future argues that society is signing the wrong social contract with AI: handing its cognitive resources, and the power to shape how people think, to corporate models whose terms it does not control. Chapters cover intelligence as a social process rather than a corporate asset, embodied reasoning, AI at work, in education and in art, and end with a proposal for a new social contract.",
+   "description_zh": "这是 Couldry 三部曲《让未来人性化》（Humanising the Future）的第二本。书中认为，社会正在与 AI 签下一份错误的社会契约：把自身的认知资源，以及塑造人们如何思考的权力，交给条款不由自己决定的企业模型。各章讨论智能是社会过程而非企业资产、具身的推理，以及 AI 在工作、教育和艺术中的作用，最后提出一份新的社会契约。",
+   "idea_en": "The question is not only what AI can do but on whose terms people hand over their reasoning to it; dependence on a product is a political arrangement, not a technical fact.",
+   "idea_zh": "问题不只是 AI 能做什么，还在于人们按谁定的条款把自己的推理交给它；对一件产品的依赖是一种政治安排，而不是技术事实。",
+   "method": "General-audience critical theory book drawing on social theory, philosophy of mind and media studies, with case chapters on work, education and the creative sector.",
+   "method_zh": "面向大众读者的批判理论著作，借助社会理论、心灵哲学与媒介研究，并以工作、教育和创意行业为案例分章讨论。",
+   "keywords": [
+    "predatory AI",
+    "social contract",
+    "Big Tech",
+    "cognitive dependence",
+    "Humanising the Future",
+    "Polity"
+   ],
+   "images": [
+    "https://media.wiley.com/product_data/coverImage300/96/15095546/1509554696.jpg"
+   ],
+   "paper": {
+    "url": "https://politybooks.com/bookdetail?book_slug=predatory-ai--9781509554690",
+    "doi": "",
+    "arxiv": "",
+    "venue": "Polity, November 2026",
+    "title": "Predatory AI: How We Can Resist Corporate Capture of the Human Mind"
+   },
+   "source_url": "https://politybooks.com/bookdetail?book_slug=predatory-ai--9781509554690",
+   "video": {},
+   "title_zh": "掠夺性 AI：我们如何抵抗企业对人类心智的俘获",
+   "disciplines": [
     "theory"
    ]
   },
@@ -96562,6 +96614,17 @@
   }
  ],
  "updates": [
+  {
+   "id": "2026-12b",
+   "date": "2026-12-06",
+   "en": "6 December 2026",
+   "zh": "2026 年 12 月 6 日",
+   "desc_en": "Nick Couldry's Predatory AI (Polity), on the social contract people are signing with corporate AI, added from the open leads once the publisher's page could be verified.",
+   "desc_zh": "补入 Nick Couldry 的新书《掠夺性 AI》（Polity），讨论人们正在与企业 AI 签订的社会契约；出版社页面核实后从待查线索中加入。",
+   "works": [
+    "nick-couldry--predatory-ai"
+   ]
+  },
   {
    "id": "2026-12",
    "date": "2026-12-05",

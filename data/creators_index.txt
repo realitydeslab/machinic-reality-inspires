@@ -577,7 +577,7 @@ nicholas-carlini | Nicholas Carlini | 1 works
 nicholas-negroponte | Nicholas Negroponte | 1 works
 nicholas-stedman | Nicholas Stedman | 1 works
 nick-bostrom | Nick Bostrom | 1 works
-nick-couldry | Nick Couldry | 1 works
+nick-couldry | Nick Couldry | 2 works
 nicolas-darrot | Nicolas Darrot | 1 works
 nicolas-diaz | Nicolás Díaz | 1 works
 nicolas-gourault | Nicolas Gourault | 4 works

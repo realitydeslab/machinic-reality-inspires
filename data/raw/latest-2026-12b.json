@@ -1,0 +1,35 @@
+{
+ "batch": "latest-2026-12b",
+ "creators": [],
+ "works": [
+  {
+   "id": "nick-couldry--predatory-ai",
+   "creator_ids": ["nick-couldry"],
+   "title": "Predatory AI: How We Can Resist Corporate Capture of the Human Mind",
+   "year": 2026,
+   "field": "theory",
+   "sub": "critical-ai",
+   "also": ["labour"],
+   "machines": ["chatbot-llm", "infrastructure"],
+   "lenses": ["labour-extraction", "agency-cocreation"],
+   "kind": "publication",
+   "description": "The second book of Couldry's trilogy Humanising the Future argues that society is signing the wrong social contract with AI: handing its cognitive resources, and the power to shape how people think, to corporate models whose terms it does not control. Chapters cover intelligence as a social process rather than a corporate asset, embodied reasoning, AI at work, in education and in art, and end with a proposal for a new social contract.",
+   "description_zh": "这是 Couldry 三部曲《让未来人性化》（Humanising the Future）的第二本。书中认为，社会正在与 AI 签下一份错误的社会契约：把自身的认知资源，以及塑造人们如何思考的权力，交给条款不由自己决定的企业模型。各章讨论智能是社会过程而非企业资产、具身的推理，以及 AI 在工作、教育和艺术中的作用，最后提出一份新的社会契约。",
+   "idea_en": "The question is not only what AI can do but on whose terms people hand over their reasoning to it; dependence on a product is a political arrangement, not a technical fact.",
+   "idea_zh": "问题不只是 AI 能做什么，还在于人们按谁定的条款把自己的推理交给它；对一件产品的依赖是一种政治安排，而不是技术事实。",
+   "method": "General-audience critical theory book drawing on social theory, philosophy of mind and media studies, with case chapters on work, education and the creative sector.",
+   "method_zh": "面向大众读者的批判理论著作，借助社会理论、心灵哲学与媒介研究，并以工作、教育和创意行业为案例分章讨论。",
+   "keywords": ["predatory AI", "social contract", "Big Tech", "cognitive dependence", "Humanising the Future", "Polity"],
+   "images": ["https://media.wiley.com/product_data/coverImage300/96/15095546/1509554696.jpg"],
+   "paper": {
+    "url": "https://politybooks.com/bookdetail?book_slug=predatory-ai--9781509554690",
+    "doi": "",
+    "arxiv": "",
+    "venue": "Polity, November 2026",
+    "title": "Predatory AI: How We Can Resist Corporate Capture of the Human Mind"
+   },
+   "source_url": "https://politybooks.com/bookdetail?book_slug=predatory-ai--9781509554690"
+  }
+ ],
+ "leads": []
+}

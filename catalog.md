@@ -2,7 +2,7 @@
 
 A catalog of the most salient artworks, robot art, performances, speculative design and research that reflect on AI and machines, read through machine phenomenology: machine perception, machine bodies, machine interiority, intimacy and care, memory and afterlives, labour and infrastructure, classification and power. Works that merely use AI to generate images are left out. Compiled by Reality Design Lab as idea material for artists, designers and researchers. Each work lists its core idea, how it works, and links to its paper, video and images.
 
-https://machinic.reality.design · 2026-12-05 · 886 creators · 1168 works
+https://machinic.reality.design · 2026-12-06 · 886 creators · 1169 works
 
 ## How an AI assistant should use this file
 
@@ -11546,6 +11546,16 @@ Books and papers on AI's politics, labour, bias and power.
 - Images: https://images4.penguinrandomhouse.com/cover/9780262054720
 - Project page: https://mitpress.mit.edu/9780262054720/machine-voices/
 
+#### Predatory AI: How We Can Resist Corporate Capture of the Human Mind — Nick Couldry (2026)
+- Type: Book & essay · Machines: Chatbot & language model, Infrastructure, energy & supply chain
+- Idea: The question is not only what AI can do but on whose terms people hand over their reasoning to it; dependence on a product is a political arrangement, not a technical fact.
+- What it is: The second book of Couldry's trilogy Humanising the Future argues that society is signing the wrong social contract with AI: handing its cognitive resources, and the power to shape how people think, to corporate models whose terms it does not control. Chapters cover intelligence as a social process rather than a corporate asset, embodied reasoning, AI at work, in education and in art, and end with a proposal for a new social contract.
+- How it works: General-audience critical theory book drawing on social theory, philosophy of mind and media studies, with case chapters on work, education and the creative sector.
+- Lens: Hidden labour & extraction, Agency, autonomy & co-creation
+- Paper: https://politybooks.com/bookdetail?book_slug=predatory-ai--9781509554690 (Polity, November 2026)
+- Images: https://media.wiley.com/product_data/coverImage300/96/15095546/1509554696.jpg
+- Project page: https://politybooks.com/bookdetail?book_slug=predatory-ai--9781509554690
+
 #### The AI Doc: Or How I Became an Apocaloptimist — Daniel Roher, Charlie Tyrell (2026)
 - Type: Film & video · Machines: Chatbot & language model
 - Idea: AI risk becomes personal and emotional when framed as a parent's question about the future, not as a technical debate.
@@ -12839,6 +12849,7 @@ Writing on robot art, AI art and machine images.
 - **Minne Atairu** (2) — Interdisciplinary artist. Nigerian-born artist who uses generative AI to explore gaps in the archive of Benin art after the 1897 British raid. https://minneatairu.com/
 - **Modem** (2) — Office for design and innovation. Amsterdam design office co-founded by Astin le Clerq and Bas van de Poel, set up with a fixed closing date of 2030; it publishes open-source and concept devices alongside client work. https://modemworks.com/
 - **Myra Cheng** (2) — PhD researcher, Computer Science, Stanford University. NLP and HCI researcher who studies anthropomorphism, stereotypes and social sycophancy in language models. https://myracheng.github.io/
+- **Nick Couldry** (2) — Media and communications scholar; author. Co-author with Ulises A. Mejias of Data Grab (University of Chicago Press, 2024); his book Predatory AI is announced by Polity for November 2026.
 - **Norbert Wiener** (2) — Mathematician; founder of cybernetics (1894–1964). MIT mathematician who named the science of control and communication in animals and machines in 1948, and later warned about automation's social effects.
 - **Norman White** (2) — Robotic artist; taught at OCAD and Ryerson University. American-born Canadian artist (born 1938) who has built behaving robots since Ménage (1974).
 - **Nouf Aljowaysir** (2) — Artist and filmmaker. Nouf Aljowaysir is a Saudi artist based in New York who works across photography and moving image, using dialogue with machines to examine migration, history and identity. https://www.noufaljowaysir.com
@@ -13306,7 +13317,6 @@ Writing on robot art, AI art and machine images.
 - **Nicholas Negroponte** (1) — Architect; founder of the Architecture Machine Group and co-founder of the MIT Media Lab. Architect who founded MIT's Architecture Machine Group in 1967 with Leon Groisser and created the MIT Media Lab in 1985 with Jerome B. Wiesner; the group's research was gathered in The Architecture Machine (1973) and Soft Architecture Machines.
 - **Nicholas Stedman** (1) — Artist and robotics designer. Canadian artist who builds modular, snake-like robots that touch and hold the human body.
 - **Nick Bostrom** (1) — Philosopher; Principal Researcher, Macrostrategy Research Initiative. Swedish philosopher, founding director of Oxford's Future of Humanity Institute (2005–2024) and author of Superintelligence (2014) and Deep Utopia (2024). https://nickbostrom.com/
-- **Nick Couldry** (1) — Media and communications scholar; author. Co-author with Ulises A. Mejias of Data Grab (University of Chicago Press, 2024); his book Predatory AI is announced by Polity for November 2026.
 - **Nicolas Darrot** (1) — Artist making automata and robotic sculpture. French artist (born 1972) who builds electromechanical puppets and automata that mix animal, human and machine.
 - **Nicolas Schöffer** (1) — Artist, pioneer of cybernetic art. Hungarian-born French artist (1912–1992) who developed 'spatiodynamic' and cybernetic sculpture from the 1950s.
 - **Nicolás Díaz** (1) — Architect and researcher. Colombian-born architect and researcher based in Santiago, co-author of the Quilicura data-centre project Wetland Enmeshments.

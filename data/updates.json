@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12b",
+  "date": "2026-12-06",
+  "en": "6 December 2026",
+  "zh": "2026 年 12 月 6 日",
+  "desc_en": "Nick Couldry's Predatory AI (Polity), on the social contract people are signing with corporate AI, added from the open leads once the publisher's page could be verified.",
+  "desc_zh": "补入 Nick Couldry 的新书《掠夺性 AI》（Polity），讨论人们正在与企业 AI 签订的社会契约；出版社页面核实后从待查线索中加入。",
+  "batches": ["latest-2026-12b"]
+ },
+ {
   "id": "2026-12",
   "date": "2026-12-05",
   "en": "Early December 2026",

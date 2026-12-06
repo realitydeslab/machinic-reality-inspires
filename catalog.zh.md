@@ -2,7 +2,7 @@
 
 反思 AI 与机器的代表性艺术作品、机器人艺术、表演、思辨设计与研究目录，以机器现象学为线索：机器感知、机器身体、机器的内在、亲密与照护、记忆与数字来世、劳动与基础设施、分类与权力。只用 AI 生成图像的作品不收录。由 Reality Design Lab 整理，作为艺术家、设计师和研究者的灵感库。每件作品都列出核心想法、实现方式，以及论文、视频和图片链接。
 
-https://machinic.reality.design · 2026-12-05 · 886 位创作者 · 1168 件作品
+https://machinic.reality.design · 2026-12-06 · 886 位创作者 · 1169 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -11546,6 +11546,16 @@ https://machinic.reality.design · 2026-12-05 · 886 位创作者 · 1168 件作
 - 图片: https://images4.penguinrandomhouse.com/cover/9780262054720
 - 项目主页: https://mitpress.mit.edu/9780262054720/machine-voices/
 
+#### 掠夺性 AI：我们如何抵抗企业对人类心智的俘获（Predatory AI: How We Can Resist Corporate Capture of the Human Mind） — Nick Couldry (2026)
+- 类型: 书与文章 · 机器: 聊天机器人与语言模型, 基础设施、能源与供应链
+- 核心想法: 问题不只是 AI 能做什么，还在于人们按谁定的条款把自己的推理交给它；对一件产品的依赖是一种政治安排，而不是技术事实。
+- 作品内容: 这是 Couldry 三部曲《让未来人性化》（Humanising the Future）的第二本。书中认为，社会正在与 AI 签下一份错误的社会契约：把自身的认知资源，以及塑造人们如何思考的权力，交给条款不由自己决定的企业模型。各章讨论智能是社会过程而非企业资产、具身的推理，以及 AI 在工作、教育和艺术中的作用，最后提出一份新的社会契约。
+- 实现方式: 面向大众读者的批判理论著作，借助社会理论、心灵哲学与媒介研究，并以工作、教育和创意行业为案例分章讨论。
+- 视角: 隐形劳动与攫取, 能动、自主与共创
+- 论文: https://politybooks.com/bookdetail?book_slug=predatory-ai--9781509554690 (Polity, November 2026)
+- 图片: https://media.wiley.com/product_data/coverImage300/96/15095546/1509554696.jpg
+- 项目主页: https://politybooks.com/bookdetail?book_slug=predatory-ai--9781509554690
+
 #### AI 纪录片：我如何成了末日乐观派（The AI Doc: Or How I Became an Apocaloptimist） — Daniel Roher, Charlie Tyrell (2026)
 - 类型: 电影与影像 · 机器: 聊天机器人与语言模型
 - 核心想法: 当 AI 风险被当作一位父亲关于未来的提问而非技术辩论时，它变得私人而动情。
@@ -12839,6 +12849,7 @@ https://machinic.reality.design · 2026-12-05 · 886 位创作者 · 1168 件作
 - **Minne Atairu** (2) — 跨学科艺术家. 生于尼日利亚的艺术家，用生成式 AI 探讨 1897 年英军洗劫之后贝宁艺术档案的空缺。 https://minneatairu.com/
 - **Modem** (2) — 设计与创新事务所. 由 Astin le Clerq 与 Bas van de Poel 联合创办的阿姆斯特丹设计事务所，成立时就定下 2030 年关闭；在客户项目之外发布开源设备和概念设备。 https://modemworks.com/
 - **Myra Cheng** (2) — 斯坦福大学计算机科学博士研究者. 自然语言处理与人机交互研究者，研究语言模型中的拟人化、刻板印象与社交谄媚。 https://myracheng.github.io/
+- **Nick Couldry** (2) — 媒介与传播学者、作者. 与 Ulises A. Mejias 合著《Data Grab》（芝加哥大学出版社，2024）；新书 Predatory AI 由 Polity 预告于 2026 年 11 月出版。
 - **Norbert Wiener** (2) — 数学家，控制论创始人（1894–1964）. 麻省理工学院数学家，1948 年为动物与机器中的控制与通信科学命名，之后持续警示自动化的社会后果。
 - **Norman White** (2) — 机器人艺术家；曾任教于安大略艺术设计学院与瑞尔森大学. 美裔加拿大艺术家（1938 年生），自 Ménage（1974）起制作有“行为”的机器人。
 - **Nouf Aljowaysir** (2) — 艺术家、电影人. Nouf Aljowaysir 是常驻纽约的沙特艺术家，以摄影和影像创作，借与机器的对话探讨迁徙、历史与身份。 https://www.noufaljowaysir.com
@@ -13306,7 +13317,6 @@ https://machinic.reality.design · 2026-12-05 · 886 位创作者 · 1168 件作
 - **Nicholas Negroponte** (1) — 建筑师；Architecture Machine Group 创办人、MIT 媒体实验室联合创办人. 建筑师，1967 年与 Leon Groisser 在 MIT 创办 Architecture Machine Group，1985 年与 Jerome B. Wiesner 创办 MIT 媒体实验室；该小组的研究汇集为 The Architecture Machine（1973）和 Soft Architecture Machines 两本书。
 - **Nicholas Stedman** (1) — 艺术家、机器人设计师. 加拿大艺术家，制作会触摸、缠绕人体的模块化蛇形机器人。
 - **Nick Bostrom** (1) — 哲学家；Macrostrategy Research Initiative 首席研究员. 瑞典哲学家，牛津大学人类未来研究所创始所长（2005–2024），著有《超级智能》（2014）和《Deep Utopia》（2024）。 https://nickbostrom.com/
-- **Nick Couldry** (1) — 媒介与传播学者、作者. 与 Ulises A. Mejias 合著《Data Grab》（芝加哥大学出版社，2024）；新书 Predatory AI 由 Polity 预告于 2026 年 11 月出版。
 - **Nicolas Darrot** (1) — 创作自动机与机器雕塑的艺术家. 法国艺术家（1972 年生），制作混合动物、人与机器的机电木偶与自动机。
 - **Nicolas Schöffer** (1) — 艺术家，控制论艺术先驱. 匈牙利裔法国艺术家（1912–1992），20 世纪 50 年代起发展“空间动力”与控制论雕塑。
 - **Nicolás Díaz** (1) — 建筑师、研究者. 生于哥伦比亚、常驻圣地亚哥的建筑师与研究者，基利库拉数据中心研究项目《Wetland Enmeshments》的共同作者。
