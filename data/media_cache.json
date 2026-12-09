@@ -23100,5 +23100,72 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "video:vimeo:352678068": {
+  "url": "https://vimeo.com/352678068",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "352678068",
+  "embeddable": true,
+  "title": "The Substitute, 2019 | Installation documentation, Cooper Hewitt",
+  "thumbnail": "https://i.vimeocdn.com/video/806341635-d4426a814f352856cd90bf188c998ffdc14513f985c369e562e6a843299025c8-d?f=webp&region=us"
+ },
+ "img:https://www.daisyginsberg.com/img/work/substitute-gallery-still-1.jpg": {
+  "url": "https://www.daisyginsberg.com/img/work/substitute-gallery-still-1.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://www.daisyginsberg.com/img/work/nmbe_thesubstitute__n__9859_photography_nelly_rodriguez.jpg": {
+  "url": "https://www.daisyginsberg.com/img/work/nmbe_thesubstitute__n__9859_photography_nelly_rodriguez.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.06544": {
+  "arxiv": "2612.06544",
+  "ok": true,
+  "type": "arxiv",
+  "error": "HTTPError: HTTP Error 429: Unknown Error",
+  "unverified": true
+ },
+ "img:https://arxiv.org/html/2612.09509v1/images/identity.jpg": {
+  "url": "https://arxiv.org/html/2612.09509v1/images/identity.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://arxiv.org/html/2612.09509v1/images/materials.jpg": {
+  "url": "https://arxiv.org/html/2612.09509v1/images/materials.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.09509": {
+  "arxiv": "2612.09509",
+  "ok": true,
+  "type": "arxiv",
+  "error": "HTTPError: HTTP Error 429: Unknown Error",
+  "unverified": true
+ },
+ "arxiv:2612.06139": {
+  "arxiv": "2612.06139",
+  "ok": true,
+  "type": "arxiv",
+  "error": "HTTPError: HTTP Error 429: Unknown Error",
+  "unverified": true
+ },
+ "img:https://arxiv.org/html/2612.11555v1/Figures/teaser-new-arxiv.jpeg": {
+  "url": "https://arxiv.org/html/2612.11555v1/Figures/teaser-new-arxiv.jpeg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.11555": {
+  "arxiv": "2612.11555",
+  "ok": true,
+  "type": "arxiv",
+  "error": "HTTPError: HTTP Error 429: Unknown Error",
+  "unverified": true
  }
 }

@@ -445,14 +445,6 @@
   "batch": "latest-2026-12"
  },
  {
-  "name": "Intelligences (AI.Exchange, London, 9 Dec 2026 – Aug 2027)",
-  "why": "Opening show of a free King's Cross gallery funded by Google DeepMind, curated by Daniel Glaser and Hannah Redler-Hawes. Re-check after opening for Tellart's The Player of Games (visitors design games and watch a Deep Q Network learn them) and Liquid City's Group Chat.",
-  "link": "https://fadmagazine.com/2026/11/25/ai-exchange-london-intelligences/",
-  "found_via": "anna-ridler",
-  "status": "open",
-  "batch": "latest-2026-12"
- },
- {
   "name": "Alejandra Cárdenas — A World of Clichés (transmediale / CTM 2027, 31 Jan 2027)",
   "why": "Performance on how operatic conventions map onto large language models; not yet premiered.",
   "link": "https://transmediale.de/en/2027/event/a-world-of-cliches",
@@ -474,7 +466,8 @@
   "link": "https://blog.apaonline.org/2026/11/12/ai-rights-revisited/",
   "found_via": "eric-schwitzgebel",
   "status": "open",
-  "batch": "latest-2026-12"
+  "batch": "latest-2026-12",
+  "note": "Checked 2026-12-09: retitled Humanlike: Seven Theses on AI Rights, reportedly Princeton UP 2027; no publisher page yet."
  },
  {
   "name": "Josefina Buschmann Mardones — Artificial Clouds (IDFA Forum 2026)",
@@ -483,6 +476,38 @@
   "found_via": "seed",
   "status": "open",
   "batch": "latest-2026-12"
+ },
+ {
+  "name": "Tellart — The Player of Games (AI.Exchange Intelligences, 2026)",
+  "why": "Visitors design games and watch a Deep Q-Network-style system learn them in real time; commissioned for AI.Exchange. No project page or media found yet.",
+  "link": "https://fadmagazine.com/2026/11/25/ai-exchange-london-intelligences/",
+  "found_via": "alexandra-daisy-ginsberg",
+  "status": "open",
+  "batch": "latest-2026-12c"
+ },
+ {
+  "name": "Liquid City — Group Chat (AI.Exchange Intelligences, 2026)",
+  "why": "Visitors join animated sprites with opposing views on AI in a virtual town square; commissioned for AI.Exchange. No project media verified yet.",
+  "link": "https://fadmagazine.com/2026/11/25/ai-exchange-london-intelligences/",
+  "found_via": "alexandra-daisy-ginsberg",
+  "status": "open",
+  "batch": "latest-2026-12c"
+ },
+ {
+  "name": "Shivam Shukla, The Curious Case of Character.Ai! Design Intent, Situated Use, and the Talking Machine (arXiv 2612.04575)",
+  "why": "HCI reading of Character.AI as a designed artifact, from founders' statements to the Setzer litigation; single-author essay, lower salience.",
+  "link": "https://arxiv.org/abs/2612.04575",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12c"
+ },
+ {
+  "name": "NeurIPS 2026 Creative AI Track (Sydney, 8–9 Dec 2026, theme 'Agency')",
+  "why": "Accepted artworks not public without login; check for a public list after the conference.",
+  "link": "https://neurips.cc/Conferences/2026/CallForCreativeAI",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12c"
  },
  {
   "name": "Sondra Perry — netherrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr 1.0.3 (2016)",

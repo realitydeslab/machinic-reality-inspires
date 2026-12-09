@@ -21,7 +21,7 @@ alex-hanna | Alex Hanna | 1 works
 alex-rivera | Alex Rivera | 1 works
 alexander-matt-turner | Alexander Matt Turner | 1 works
 alexander-mordvintsev | Alexander Mordvintsev | 2 works
-alexandra-daisy-ginsberg | Alexandra Daisy Ginsberg | 1 works
+alexandra-daisy-ginsberg | Alexandra Daisy Ginsberg | 2 works
 ali-ladak | Ali Ladak | 1 works
 alicia-framis | Alicia Framis | 1 works
 allison-koenecke | Allison Koenecke | 1 works
@@ -231,6 +231,7 @@ francois-pachet | François Pachet | 1 works
 frank-kolkman | Frank Kolkman | 1 works
 frank-lantz | Frank Lantz | 1 works
 frant-gwo | Frant Gwo | 1 works
+frederic-lemieux | Frederic Lemieux | 1 works
 frieder-weiss | Frieder Weiss | 1 works
 friedrich-kittler | Friedrich Kittler | 1 works
 fritz-heider | Fritz Heider | 1 works
@@ -277,6 +278,7 @@ heather-dewey-hagborg | Heather Dewey-Hagborg | 3 works
 heather-knight | Heather Knight | 1 works
 helena-nikonole | Helena Nikonole | 2 works
 henri-poulain | Henri Poulain | 1 works
+henry-price | Henry C. W. Price | 1 works
 henry-shevlin | Henry Shevlin | 1 works
 hirokazu-kore-eda | Hirokazu Kore-eda | 1 works
 hiroshi-ishiguro | Hiroshi Ishiguro | 10 works
@@ -453,6 +455,7 @@ liam-young | Liam Young | 1 works
 libby-heaney | Libby Heaney | 1 works
 lilly-irani | Lilly Irani | 1 works
 lin-pey-chwen | Lin Pey-Chwen | 1 works
+lingyun-chen | Lingyun Chen | 1 works
 lisa-feldman-barrett | Lisa Feldman Barrett | 1 works
 liu-chuang | Liu Chuang | 1 works
 lo-def-film-factory | Lo-Def Film Factory | 2 works
@@ -635,6 +638,7 @@ pierre-jaquet-droz | Pierre Jaquet-Droz | 1 works
 piotr-mirowski | Piotr Mirowski | 1 works
 pipeline-theatre | Pipeline Theatre | 1 works
 planetary-portals | Planetary Portals | 1 works
+portia-wang | Portia Wang | 1 works
 pratyusha-ria-kalluri | Pratyusha Ria Kalluri | 1 works
 primavera-de-filippi | Primavera De Filippi | 1 works
 project-ceti | Project CETI | 1 works
@@ -713,7 +717,7 @@ sebastian-schmieg | Sebastian Schmieg | 4 works
 seebotschat | seebotschat | 1 works
 seiji-kumagai | Seiji Kumagai | 1 works
 seiko-mikami | Seiko Mikami | 2 works
-selma-sabanovic | Selma Šabanović | 3 works
+selma-sabanovic | Selma Šabanović | 4 works
 serena-dambrosio | Serena Dambrosio | 1 works
 serena-ge-guo | Serena Ge Guo | 1 works
 serge-thill | Serge Thill | 1 works

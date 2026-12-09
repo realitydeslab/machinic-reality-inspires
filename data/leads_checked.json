@@ -1715,6 +1715,18 @@
   "note": "An event, not a work; no artwork about it found in this pass."
  },
  {
+  "name": "Intelligences (AI.Exchange, London, 9 Dec 2026 – Aug 2027)",
+  "why": "Opening show of a free King's Cross gallery funded by Google DeepMind, curated by Daniel Glaser and Hannah Redler-Hawes. Re-check after opening for Tellart's The Player of Games (visitors design games and watch a Deep Q Network learn them) and Liquid City's Group Chat.",
+  "link": "https://fadmagazine.com/2026/11/25/ai-exchange-london-intelligences/",
+  "found_via": "anna-ridler",
+  "status": "covered",
+  "batch": "latest-2026-12",
+  "work_ids": [
+   "alexandra-daisy-ginsberg--the-substitute"
+  ],
+  "note": "Line-up checked 2026-12-09 (FAD Magazine, aiexchange.space). Ridler and Kihara/Playfool were already in; added Ginsberg's The Substitute; Tellart and Liquid City commissions queued as leads."
+ },
+ {
   "name": "Tomás Laurenzo — Memoirs of the Blind (2018)",
   "why": "Installation that captures and shows visitors only when the face detector sees their eyes closed; in the machine-vision database; laurenzo.net/projects/memoirs-of-the-blind/.",
   "link": "https://laurenzo.net/projects/memoirs-of-the-blind/",

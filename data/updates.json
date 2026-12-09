@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12c",
+  "date": "2026-12-09",
+  "en": "9 December 2026",
+  "zh": "2026 年 12 月 9 日",
+  "desc_en": "New research from the first December week on machine sociality and selfhood: AI agents coining shared vocabularies in the wild, what keeps a modular robot the same robot, AI misbehaviour read as Mertonian deviance, and agents that speak like us without being trusted to speak for us; plus Alexandra Daisy Ginsberg's The Substitute, on view in Intelligences at AI.Exchange London.",
+  "desc_zh": "十二月第一周关于机器社会性与自我的新研究：在开放环境中自发形成共享词汇的 AI 智能体、模块化机器人凭什么还是同一台机器人、以默顿越轨理论解读 AI 的不当行为，以及说话像我们却不被信任替我们发言的智能体；另加 Alexandra Daisy Ginsberg 的《替代品》，正在伦敦 AI.Exchange 的《Intelligences》展出。",
+  "batches": ["latest-2026-12c"]
+ },
+ {
   "id": "2026-12b",
   "date": "2026-12-06",
   "en": "6 December 2026",

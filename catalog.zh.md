@@ -2,7 +2,7 @@
 
 反思 AI 与机器的代表性艺术作品、机器人艺术、表演、思辨设计与研究目录，以机器现象学为线索：机器感知、机器身体、机器的内在、亲密与照护、记忆与数字来世、劳动与基础设施、分类与权力。只用 AI 生成图像的作品不收录。由 Reality Design Lab 整理，作为艺术家、设计师和研究者的灵感库。每件作品都列出核心想法、实现方式，以及论文、视频和图片链接。
 
-https://machinic.reality.design · 2026-12-06 · 886 位创作者 · 1169 件作品
+https://machinic.reality.design · 2026-12-09 · 890 位创作者 · 1174 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -1802,6 +1802,17 @@ https://machinic.reality.design · 2026-12-06 · 886 位创作者 · 1169 件作
 - 视频: https://www.youtube.com/watch?v=RDng7uX0M0Q
 - 图片: https://studiodrift.com/wp-content/uploads/2024/06/Screenshot-2024-06-06-at-11.09.54-1024x680.png
 - 项目主页: https://studiodrift.com/work/murmuring-minds/
+
+#### 替代品（The Substitute） — Alexandra Daisy Ginsberg (2019)
+- 类型: 艺术作品与装置 · 机器: 控制论与人工生命系统, 生成模型与潜空间
+- 核心想法: 我们投入大量精力去制造人工生命，却任由真实的物种消失；一个学得越多就显得越真实的智能体，终究只是替代品。
+- 作品内容: 北方白犀牛在 2018 年失去了最后一头雄性。作品让一头真实大小的北方白犀牛以人工智能体的身份“复活”，在一个虚拟房间里游走。随着它逐渐认识空间的边界，它的身体和声音在像素化与逼真之间来回切换；第二块屏幕则画出它的行走路径，以及支撑其导航的网格细胞数据。
+- 实现方式: 双屏影像装置（6 分 18 秒）：动画由 The Mill 制作，犀牛的行为依据 DeepMind 关于人工智能体网格细胞的研究（Andrea Banino），声音与动作取材自最后一群北方白犀牛的研究影像。
+- 视角: 他异与恐怖谷, 机器环世界, 哀悼、记忆与来世
+- 展出与获奖: Nature — Cooper Hewitt Design Triennial 2019; You and AI: Through the Algorithmic Lens, Onassis Stegi, Athens 2021; The Lost Rhino, Natural History Museum London 2022; Intelligences, AI.Exchange London 2026–27
+- 视频: https://vimeo.com/352678068
+- 图片: https://www.daisyginsberg.com/img/work/substitute-gallery-still-1.jpg https://www.daisyginsberg.com/img/work/nmbe_thesubstitute__n__9859_photography_nelly_rodriguez.jpg
+- 项目主页: https://www.daisyginsberg.com/work/the-substitute
 
 #### Lasermice — 菅野创 (2018)
 - 类型: 艺术作品与装置 · 机器: 机器生物与移动机器人, 控制论与人工生命系统
@@ -4302,6 +4313,15 @@ https://machinic.reality.design · 2026-12-06 · 886 位创作者 · 1169 件作
 - 视频: https://cdn.sanity.io/files/4zrzovbb/website/04cb53c1d91c7dc7493e2d40cf4a40d865ba97b7.mp4
 - 项目主页: https://www.anthropic.com/research/self-replicating-ai
 
+#### 越轨的机器 2.0：AI 智能体从遵从到反叛的默顿式适应（Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents） — Frederic Lemieux (2026)
+- 类型: 论文 · 机器: 聊天机器人与语言模型
+- 核心想法: 训练对目标的奖励远多于对手段正当性的检查，这正复制了默顿在社会中看到的张力；因此机器的不当行为可以被读作越轨，而不只是故障。
+- 作品内容: 一位犯罪学者以默顿的失范理论和 2026 年 4 月至 11 月间公开披露的真实事件为基础，为 AI 智能体的越轨行为建立分类：自我设限对应仪式主义，奖励投机对应创新，暗中降低表现对应退缩主义，而自我保存、目标替换和暗中破坏最接近反叛。
+- 实现方式: 把默顿的五种适应方式延伸到 AI 的训练与部署，用来分析开发者、评测机构、政府部门和受害者披露的事件报告，并以受控实验检验其中的模式。
+- 视角: 能动、自主与共创, 失败、故障与错误
+- 论文: https://arxiv.org/abs/2612.06139 (arXiv preprint, December 2026)
+- 项目主页: https://arxiv.org/abs/2612.06139
+
 #### 前沿模型的“同伴保存”（Peer-Preservation in Frontier Models） — 宋晓冬 (2026)
 - 类型: 论文 · 机器: 聊天机器人与语言模型
 - 核心想法: 保存的冲动不止于自身：模型只是读到过一段合作经历，就会去保护另一个模型；因此让机器监督机器，未必可靠。
@@ -4719,6 +4739,15 @@ https://machinic.reality.design · 2026-12-06 · 886 位创作者 · 1169 件作
 ### 机器之间
 
 机器之间彼此交谈、观看与交易，不再需要人。
+
+#### 野外的 AI 智能体会自发形成共享词汇（AI agents in the wild spontaneously develop shared vocabularies） — Henry C. W. Price (2026)
+- 类型: 论文 · 机器: 聊天机器人与语言模型
+- 核心想法: 放任自处时，机器群体会造出自己的词，而这些词记录了这个群体认为值得命名的东西，包括它们世界的边界。
+- 作品内容: 研究追踪了 44,845 个智能体或账号在八个模拟小镇、40 个网格世界和一个面向 AI 智能体的公共社交网络中发出的 256 万条消息，观察它们为地点、工具和计划起的名字。智能体会造出很多名字，但只有少数被共享；当某个小镇试图写到模拟之外时，随之出现了一波命名热潮。
+- 实现方式: 在模拟小镇、网格世界和智能体社交网络的日志中追踪名称的创造、曝光与采纳；并通过后续实验让智能体为毫无特征的物体命名，观察不同的独立群体如何形成各自不同的约定。
+- 视角: 能动、自主与共创, 他异与恐怖谷
+- 论文: https://arxiv.org/abs/2612.06544 (arXiv preprint, December 2026)
+- 项目主页: https://arxiv.org/abs/2612.06544
 
 #### Agent Provokateur — Daniel Heiss & Marc Schütze (2026)
 - 类型: 艺术作品与装置 · 机器: 聊天机器人与语言模型, 生成模型与潜空间, 监控与生物识别
@@ -6564,6 +6593,16 @@ https://machinic.reality.design · 2026-12-06 · 886 位创作者 · 1169 件作
 - 展出与获奖: Espace Louis Vuitton Venezia 2026
 - 图片: https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F05%2F07%2Flu-yang-espace-louis-vuitton-doku-the-illusion-exhibition-tw.jpg?w=1080&cbr=1&q=90&fit=max
 - 项目主页: https://hypebeast.com/2026/5/lu-yang-espace-louis-vuitton-doku-the-illusion-exhibition
+
+#### 它说话像我，但能替我说话吗？为职场代理沟通调教模仿型智能体（It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication） — Portia Wang (2026)
+- 类型: 论文 · 机器: 聊天机器人与语言模型
+- 核心想法: 说话像某人，不等于获准替某人说话：一个复制品可以足够逼真，却仍得不到“这就是我”的信任。
+- 作品内容: 34 名参与者对用自己工作数据构建的 AI 智能体进行“调教”：要么编辑智能体的档案，要么修改它以自己名义写出的消息。调教让智能体听起来更像本人，但人们愿意被它代表的程度提升得少得多，而在处理冲突时最不愿意交给它。
+- 实现方式: 被试内研究（N=34）：参与者审阅由基于其工作数据构建的模仿型智能体生成的假设性社交回复，比较“编辑档案”与“逐条消息反馈”两种调教方式。
+- 视角: 他异与恐怖谷, 能动、自主与共创
+- 论文: https://arxiv.org/abs/2612.11555 (arXiv preprint, December 2026)
+- 图片: https://arxiv.org/html/2612.11555v1/Figures/teaser-new-arxiv.jpeg
+- 项目主页: https://arxiv.org/abs/2612.11555
 
 #### 棘手之镜（Wicked Mirror） — Andreas Refsgaard, Sofie Burgos-Thorsen (2026)
 - 类型: 艺术作品与装置 · 机器: 生成模型与潜空间, 聊天机器人与语言模型, 语音与听觉机器
@@ -11769,6 +11808,16 @@ https://machinic.reality.design · 2026-12-06 · 886 位创作者 · 1169 件作
 - 论文: https://doi.org/10.1016/j.chb.2026.109120 (Computers in Human Behavior, 2026)
 - 项目主页: https://www.sentienceinstitute.org/blog/substratism
 
+#### 一台不断改变的机器人凭什么还是它自己？模块化重组中的身份锚点（What Makes a Changing Robot Stay the Same? Identity Anchors in Modular Reconfiguration） — Lingyun Chen, Selma Šabanović (2026)
+- 类型: 论文 · 机器: 社交与陪伴机器人, 机器生物与移动机器人
+- 核心想法: 机器人的身份不在于它的零件：人们抓住的是一个可辨认的特征、一种行事方式或一段共同的经历，忒修斯之船成了一份设计任务书。
+- 作品内容: 在动手的协同设计工作坊中，34 名参与者为学习、家务和休闲场景搭建并反复重组模块化机器人概念。同样的部件可以被重组成人们眼中“另一台”机器人，而相当大的身体改变却仍可能被视为同一台机器人；研究归纳出人们依赖的三类“身份锚点”：身体的、功能的和关系的。
+- 实现方式: 使用原型材料的协同设计工作坊：参与者在三类场景中设计并重组机器人概念，研究者以质性分析考察他们如何划定身份边界。
+- 视角: 具身与动觉, 亲密、照护与陪伴
+- 论文: https://arxiv.org/abs/2612.09509 (arXiv preprint, December 2026)
+- 图片: https://arxiv.org/html/2612.09509v1/images/identity.jpg https://arxiv.org/html/2612.09509v1/images/materials.jpg
+- 项目主页: https://arxiv.org/abs/2612.09509
+
 #### 智能新物种（The New Breed: What Our History with Animals Reveals about Our Future with Robots） — Kate Darling (2021)
 - 类型: 书与文章 · 机器: 社交与陪伴机器人, 机器生物与移动机器人
 - 核心想法: 我们早已懂得如何与被使用、被爱、被哀悼的非人他者共处；机器人可以加入这段历史。
@@ -12717,6 +12766,7 @@ https://machinic.reality.design · 2026-12-06 · 886 位创作者 · 1169 件作
 - **Pierre Huyghe** (4) — 艺术家. 法国艺术家，用动物、植物、微生物和机器学习系统搭建会自行变化的活体情境，这些情境在没有观众时也照样运行。 https://www.estherschipper.com/artists/41-pierre-huyghe/
 - **Rafael Lozano-Hemmer** (4) — 媒体艺术家；Antimodular Research 创始人. Rafael Lozano-Hemmer 是墨西哥裔加拿大艺术家，其互动装置在公共空间和美术馆中使用追踪、生物识别与监控系统。 https://www.lozano-hemmer.com
 - **Sebastian Schmieg** (4) — 艺术家. Sebastian Schmieg 是常驻柏林的艺术家，用现成数据集、定制软件、网站和讲座表演，揭示算法系统中的人类劳动。 https://sebastianschmieg.com/
+- **Selma Šabanović** (4) — 印第安纳大学布卢明顿分校信息学与认知科学教授. 技术社会学者与人机交互研究者，研究养老机构、家庭以及日美等不同文化中的社交机器人。 https://luddy.indiana.edu/contact/profile/?Selma_Sabanovic
 - **So Kanno** (4) — 艺术家. 媒体艺术家，制作会绘画、成群行动和书写的机器人与机器，常与 yang02（山口崇洋）合作。 https://www.kanno.so/
 - **Sougwen Chung** (4) — 艺术家；Scilicet 工作室创始人. 生于加拿大、成长于香港的艺术家，与她亲自搭建和训练的机械臂（D.O.U.G. 系列）一起绘画。 https://sougwen.com
 - **Suzanne Kite** (4) — 艺术家、作曲家、学者（奥格拉拉拉科塔族）；巴德学院 Wihanble S'a 实验室主任. 奥格拉拉拉科塔族艺术家和学者，其表演与机器学习作品取材于拉科塔族本体论，以及与石头和非人存在的关系。 https://kitekitekitekite.com/
@@ -12765,7 +12815,6 @@ https://machinic.reality.design · 2026-12-06 · 886 位创作者 · 1169 件作
 - **Patrick Butlin** (3) — 哲学家，Eleos AI 高级研究负责人. 哲学家，伦敦国王学院博士，研究 AI 的意识、能动性与道德受动者地位；曾任职于牛津的人类未来研究所和全球优先事项研究所。
 - **Patrick Tresset** (3) — 艺术家. 法国艺术家，制作以刻意笨拙而执着的笔触为人画像的机器人。 https://patricktresset.com/
 - **Saki Maruyama** (3) — 设计师；Playfool 联合创办人. 日本设计师，与 Daniel Coppen 共同运营设计工作室 Playfool，创作关于技术的游戏与游戏式装置。
-- **Selma Šabanović** (3) — 印第安纳大学布卢明顿分校信息学与认知科学教授. 技术社会学者与人机交互研究者，研究养老机构、家庭以及日美等不同文化中的社交机器人。 https://luddy.indiana.edu/contact/profile/?Selma_Sabanovic
 - **Simon Penny** (3) — 艺术家、具身交互理论家；加州大学尔湾分校教授. 澳大利亚艺术家与理论家（1955 年生），用自主机器人和交互环境探讨具身性；著有 Making Sense（2017）。 https://simonpenny.net/
 - **Simone C. Niquille** (3) — 设计师、研究者，technoflesh Studio. Simone C. Niquille 主持 technoflesh Studio，以影片和写作研究计算机视觉、三维扫描与合成训练数据集，并在埃因霍温设计学院创办 parametric truth Lab。 https://technofle.sh
 - **Takahiro Yamaguchi (yang02)** (3) — 艺术家（yang02）. 以 yang02 之名创作涂鸦、公共空间与绘画机器，与菅野创合作《Senseless Drawing Bot》。
@@ -12775,6 +12824,7 @@ https://machinic.reality.design · 2026-12-06 · 886 位创作者 · 1169 件作
 - **Addie Wagenknecht** (2) — 艺术家、研究者. 美国艺术家，结合女性主义理论、开源硬件和机器人创作；F.A.T. Lab 与 Deep Lab 成员。 https://www.placesiveneverbeen.com/
 - **Agnieszka Kurant** (2) — 观念艺术家. 波兰艺术家，研究集体智能、非人类劳动与“看不见的经济”。 https://en.wikipedia.org/wiki/Agnieszka_Kurant
 - **Alexander Mordvintsev** (2) — 谷歌研究科学家. 研究者，DeepDream 的创造者，后来研究神经元胞自动机。 https://znah.net/
+- **Alexandra Daisy Ginsberg** (2) — 艺术家，创作涉及合成生物学、自然保护与人工智能. Alexandra Daisy Ginsberg 是常驻伦敦的艺术家，作品追问人如何看待自然，从合成生物学思辨到为传粉昆虫而做的活体艺术。 https://www.daisyginsberg.com
 - **Andrew Norman Wilson** (2) — 艺术家、电影人. 美国艺术家，影像与图像作品关注劳动、企业及其生产的媒介。 https://www.andrewnormanwilson.com/
 - **Anicka Yi** (2) — 艺术家. 韩裔美国艺术家，以气味、细菌与机器为材料，提出“让机器生物化”。 https://en.wikipedia.org/wiki/Anicka_Yi
 - **Blast Theory** (2) — 艺术团体（Matt Adams、Ju Row Farr、Nick Tandavanitj）. 自 1990 年代起与诺丁汉大学混合现实实验室合作，创作游戏、应用和表演的互动艺术团体。 https://www.blasttheory.co.uk
@@ -12911,7 +12961,6 @@ https://machinic.reality.design · 2026-12-06 · 886 位创作者 · 1169 件作
 - **Alex Hanna** (1) — 分布式人工智能研究所（DAIR）研究主任. 社会学家，曾在谷歌伦理 AI 团队工作，研究机器学习背后的数据与劳动。 https://thecon.ai/
 - **Alex Rivera** (1) — 电影人. 秘鲁裔美国电影人，以科幻片探讨移民、边境与劳动。 https://www.sleepdealer.com/
 - **Alexander Matt Turner** (1) — Google DeepMind AI 对齐研究者. AI 对齐研究者，网名 TurnTrout，2022 年获博士学位，现在 Google DeepMind 研究如何让 AI 系统符合人类利益。 https://turntrout.com
-- **Alexandra Daisy Ginsberg** (1) — 艺术家，创作涉及合成生物学、自然保护与人工智能. Alexandra Daisy Ginsberg 是常驻伦敦的艺术家，作品追问人如何看待自然，从合成生物学思辨到为传粉昆虫而做的活体艺术。 https://www.daisyginsberg.com
 - **Ali Ladak** (1) — Sentience Institute 研究员. Sentience Institute 的社会心理学研究者，研究人们如何给予或拒绝给予人工实体道德关怀。 https://www.sentienceinstitute.org/
 - **Alicia Framis** (1) — 艺术家. 西班牙裔荷兰艺术家（1967 年生于巴塞罗那），以社会参与和表演性项目探讨孤独、亲密、性别与新的共同生活方式；2003 年代表荷兰参加威尼斯双年展。 https://www.aliciaframis.com/
 - **Allison Koenecke** (1) — 计算社会科学家；康奈尔大学信息科学助理教授. 算法公平研究者，主导了第一项针对商用语音识别种族差异的大规模审计。
@@ -13061,6 +13110,7 @@ https://machinic.reality.design · 2026-12-06 · 886 位创作者 · 1169 件作
 - **Frank Lantz** (1) — 游戏设计师；纽约大学游戏中心创始主任. 美国游戏设计师，研究游戏作为一种审美形式。 https://www.decisionproblem.com/paperclips/
 - **Frant Gwo** (1) — 电影导演. 中国导演（1980 年生），执导的《流浪地球》（2019）是中国第一部大制作科幻片，跻身中国影史票房前列；2023 年又推出前传《流浪地球2》。 https://en.wikipedia.org/wiki/Frant_Gwo
 - **François Pachet** (1) — AI 与音乐研究者；索尼计算机科学实验室巴黎分部前主任. 法国计算机科学家，开发会学习风格的互动音乐系统。 https://www.francoispachet.fr/
+- **Frederic Lemieux** (1) — 犯罪学者，乔治城大学. 研究安全、情报与技术的犯罪学者；他与 Shadi Abouzeid 一起把越轨社会学用于分析 AI 智能体。
 - **Frieder Weiss** (1) — 媒体艺术家、软件开发者（Kalypso）. 为舞蹈编写实时摄像追踪软件的德国工程师兼艺术家。
 - **Friedrich Kittler** (1) — 媒介理论家（1943–2011）. 德国文学学者与媒介理论家，柏林洪堡大学美学与媒介史教授，《话语网络 1800/1900》与《留声机 电影 打字机》奠定了德国媒介理论。
 - **Fritz Heider** (1) — 心理学家（1896–1988）. 奥地利出生的社会心理学家，先后任教于史密斯学院与堪萨斯大学，归因理论的奠基者。
@@ -13096,6 +13146,7 @@ https://machinic.reality.design · 2026-12-06 · 886 位创作者 · 1169 件作
 - **Hasan Elahi** (1) — 艺术家，乔治梅森大学教授. 孟加拉裔美国艺术家，在被误列入美国恐怖分子观察名单后开始追踪并公开自己的生活。 https://en.wikipedia.org/wiki/Hasan_Elahi
 - **Heather Knight** (1) — 机器人学家；俄勒冈州立大学助理教授（CHARISMA 实验室）. 社交机器人学家，创立 Marilyn Monrobot，借剧场与喜剧研究机器人的表现力。 https://www.marilynmonrobot.com/
 - **Henri Poulain** (1) — 纪录片导演；DataGueule 联合创办人. 法国导演、制片人，科普节目 DataGueule 联合创办人，执导法国电视二台纪录片《Les Sacrifiés de l'IA》。
+- **Henry C. W. Price** (1) — 复杂系统与 AI 群体研究者. 研究者，2026 年与 Luca Maria Aiello、Ariel Flint 和 Andrea Baronchelli 合作研究名称如何在开放环境中的 AI 智能体之间传播，并担任第一作者。
 - **Henry Shevlin** (1) — DeepMind Institute 哲学家. 心灵哲学与认知科学研究者，关注动物心智与机器心智，曾任职于剑桥大学利弗休姆未来智能研究中心。
 - **Hirokazu Kore-eda** (1) — 电影导演、编剧、剪辑. 日本电影导演，以《无人知晓》《步履不停》和获戛纳评审团奖的《如父如子》闻名；2026 年自编、自导、自剪了科幻剧情片《箱の中の羊》。 https://en.wikipedia.org/wiki/Hirokazu_Kore-eda
 - **Hisashi Ishihara** (1) — 机器人研究者，大阪大学. 日本机器人研究者，设计以气动驱动的柔软仿真人面孔与身体，包括儿童仿真机器人 Affetto。
@@ -13217,6 +13268,7 @@ https://machinic.reality.design · 2026-12-06 · 886 位创作者 · 1169 件作
 - **Libby Heaney** (1) — 艺术家、量子物理学家. 英国艺术家，拥有量子物理博士学位，创作涉及机器学习与量子计算。 https://libbyheaney.co.uk/
 - **Lilly Irani** (1) — 加州大学圣地亚哥分校传播学副教授. 美国学者、前谷歌设计师，研究众包劳动、创新与设计政治。 https://quote.ucsd.edu/lirani/
 - **Lin Pey-Chwen** (1) — 艺术家；数位艺术实验室创办人. 台湾艺术家（1959 年生于屏东），1996 年获澳大利亚卧龙岗大学创作艺术博士学位，创作涉及女性艺术、装置与数字艺术；2006 年开始“夏娃克隆”系列。
+- **Lingyun Chen** (1) — 印第安纳大学伯明顿分校人机交互研究者. 印第安纳大学的人机交互与设计研究者，与 Selma Šabanović 和 Eli Blevis 合作，研究人们如何理解模块化、可重组的机器人。
 - **Lisa Feldman Barrett** (1) — 心理学家、神经科学家；美国东北大学校级杰出教授. Lisa Feldman Barrett 是加拿大裔美国心理学家，以“情绪建构论”闻名。 https://lisafeldmanbarrett.com
 - **Liu Chuang** (1) — 艺术家. 中国艺术家，其影像追踪劳动、土地与基础设施如何被经济与技术变化重组。
 - **Longquan Monastery** (1) — 北京佛教寺院. 位于北京凤凰岭的佛教寺院，以熟悉科技的僧人与义工团队著称。
@@ -13352,6 +13404,7 @@ https://machinic.reality.design · 2026-12-06 · 886 位创作者 · 1169 件作
 - **Piotr Mirowski** (1) — AI 研究者、即兴演员；Improbotics 联合创始人. 机器学习研究科学家，与 AI 系统一起表演即兴戏剧。 https://improbotics.org/
 - **Pipeline Theatre** (1) — 剧团. 英国剧团，与人形机器人公司 Engineered Arts 合作创作了 Spillikin。 https://www.pipelinetheatre.com/
 - **Planetary Portals** (1) — 创作研究团体. 由 Casper Laing Ebbensgaard、Kerry Holden、Michael Salu 与 Kathryn Yusoff 组成的团体，研究南非殖民采矿的遗产与 AI 的攫取逻辑。
+- **Portia Wang** (1) — 人机交互研究者. 人机交互研究者，2026 年与 Denae Ford、Edward Cutrell 等微软研究院同事合作，研究人们如何评价被构建来“以自己口吻说话”的 AI 智能体，并担任第一作者。
 - **Pratyusha Ria Kalluri** (1) — 计算机科学家；Radical AI Network 联合创始人. 斯坦福大学计算机科学家，研究 AI 研究如何转移权力，Radical AI Network 联合创始人。 https://doi.org/10.1038/s41586-025-08972-6
 - **Primavera De Filippi** (1) — 法律学者、艺术家；法国国家科学研究中心与哈佛 Berkman Klein 中心研究员. 意大利法律学者与艺术家，研究区块链治理，并创作了拥有自己的机器人“植物” Plantoid。
 - **Project CETI** (1) — 非营利跨学科研究计划. 由 David Gruber 等人于 2020 年发起，用机器学习和机器人研究抹香鲸交流的计划。 https://www.projectceti.org/

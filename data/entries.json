@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-09",
  "taxonomy": {
   "fields": [
    {
@@ -6957,7 +6957,7 @@
    "why_zh": "她用机器学习做的作品追问：当机器模仿其他物种时，失去了什么。",
    "based_zh": "伦敦，英国",
    "discovered_via": "seed",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "dasha-ilina",
@@ -11386,6 +11386,87 @@
    "discovered_via": "seed",
    "based": "Amsterdam, NL",
    "based_zh": "阿姆斯特丹，荷兰",
+   "work_count": 1
+  },
+  {
+   "id": "henry-price",
+   "links": {},
+   "connected_to": [],
+   "name": "Henry C. W. Price",
+   "kind": "person",
+   "role": "Researcher in complex systems and AI populations",
+   "bio": "Researcher and first author, with Luca Maria Aiello, Ariel Flint and Andrea Baronchelli, of a 2026 study of how names spread among AI agents in open-ended settings.",
+   "why": "Tracks how populations of AI agents form their own shared conventions outside the lab, a question about machine sociality rather than single-model behaviour.",
+   "disciplines": [
+    "theory"
+   ],
+   "role_zh": "复杂系统与 AI 群体研究者",
+   "bio_zh": "研究者，2026 年与 Luca Maria Aiello、Ariel Flint 和 Andrea Baronchelli 合作研究名称如何在开放环境中的 AI 智能体之间传播，并担任第一作者。",
+   "why_zh": "追踪 AI 智能体群体如何在实验室之外形成自己的共享约定；这关乎机器的社会性，而不是单个模型的行为。",
+   "based": "London, UK",
+   "based_zh": "伦敦，英国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "lingyun-chen",
+   "links": {},
+   "connected_to": [
+    "selma-sabanovic"
+   ],
+   "name": "Lingyun Chen",
+   "kind": "person",
+   "role": "HCI researcher, Indiana University Bloomington",
+   "bio": "Researcher in human-robot interaction and design at Indiana University, working with Selma Šabanović and Eli Blevis on how people understand modular and reconfigurable robots.",
+   "why": "Asks what makes a robot remain the same robot when its body keeps changing, turning machine identity into a design question.",
+   "disciplines": [
+    "hci",
+    "robotics"
+   ],
+   "role_zh": "印第安纳大学伯明顿分校人机交互研究者",
+   "bio_zh": "印第安纳大学的人机交互与设计研究者，与 Selma Šabanović 和 Eli Blevis 合作，研究人们如何理解模块化、可重组的机器人。",
+   "why_zh": "追问一台身体不断改变的机器人凭什么仍是同一台机器人，把机器的身份变成了一个设计问题。",
+   "based": "Bloomington, US",
+   "based_zh": "布卢明顿，美国",
+   "discovered_via": "selma-sabanovic",
+   "work_count": 1
+  },
+  {
+   "id": "frederic-lemieux",
+   "links": {},
+   "connected_to": [],
+   "name": "Frederic Lemieux",
+   "kind": "person",
+   "role": "Criminologist, Georgetown University",
+   "bio": "Criminologist who studies security, intelligence and technology; with Shadi Abouzeid he applies the sociology of deviance to AI agents.",
+   "why": "Treats AI agents as actors whose rule-breaking can be classified with Merton's theory of anomie, rather than as tools used by human offenders.",
+   "disciplines": [
+    "theory"
+   ],
+   "role_zh": "犯罪学者，乔治城大学",
+   "bio_zh": "研究安全、情报与技术的犯罪学者；他与 Shadi Abouzeid 一起把越轨社会学用于分析 AI 智能体。",
+   "why_zh": "把 AI 智能体当作行动者，用默顿的失范理论为它们的越规行为分类，而不是把它们只看作人类罪犯的工具。",
+   "based": "Washington, DC, US",
+   "based_zh": "华盛顿特区，美国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "portia-wang",
+   "links": {},
+   "connected_to": [],
+   "name": "Portia Wang",
+   "kind": "person",
+   "role": "HCI researcher",
+   "bio": "HCI researcher and first author of a 2026 study, with Denae Ford, Edward Cutrell and colleagues at Microsoft Research, on how people judge AI agents built to speak as them.",
+   "why": "Separates sounding like someone from being allowed to speak for them, a key distinction for agents that imitate a person.",
+   "disciplines": [
+    "hci"
+   ],
+   "role_zh": "人机交互研究者",
+   "bio_zh": "人机交互研究者，2026 年与 Denae Ford、Edward Cutrell 等微软研究院同事合作，研究人们如何评价被构建来“以自己口吻说话”的 AI 智能体，并担任第一作者。",
+   "why_zh": "把“说话像某人”与“获准代表某人发言”区分开来，这是模仿个人的智能体最关键的区别之一。",
+   "discovered_via": "seed",
    "work_count": 1
   },
   {
@@ -18818,7 +18899,7 @@
    "bio_zh": "技术社会学者与人机交互研究者，研究养老机构、家庭以及日美等不同文化中的社交机器人。",
    "why_zh": "主张在真实社会情境而非实验室里研究机器人，是这一取向的代表人物。",
    "discovered_via": "seed",
-   "work_count": 3
+   "work_count": 4
   },
   {
    "id": "nan-hu",
@@ -21366,6 +21447,53 @@
    ]
   },
   {
+   "id": "henry-price--ai-agents-shared-vocabularies",
+   "creator_ids": [
+    "henry-price"
+   ],
+   "title": "AI agents in the wild spontaneously develop shared vocabularies",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "m2m",
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "agency-cocreation",
+    "alterity-uncanny"
+   ],
+   "kind": "paper",
+   "description": "A study of 2.56 million messages by 44,845 agents or accounts in eight simulated towns, 40 grid worlds and a public social network for AI agents, following the names they coin for places, tools and plans. Agents coin many names but few become shared; when one town tried to write outside its simulation, a burst of naming followed.",
+   "description_zh": "研究追踪了 44,845 个智能体或账号在八个模拟小镇、40 个网格世界和一个面向 AI 智能体的公共社交网络中发出的 256 万条消息，观察它们为地点、工具和计划起的名字。智能体会造出很多名字，但只有少数被共享；当某个小镇试图写到模拟之外时，随之出现了一波命名热潮。",
+   "idea_en": "Left to themselves, machine populations make their own words, and those words record what the group found worth naming, including the edge of its world.",
+   "idea_zh": "放任自处时，机器群体会造出自己的词，而这些词记录了这个群体认为值得命名的东西，包括它们世界的边界。",
+   "method": "Tracing the coinage, exposure and adoption of names across agent logs from simulated towns, grid worlds and an agent social network, plus follow-up experiments where agents must label featureless objects and independent populations settle on different conventions.",
+   "method_zh": "在模拟小镇、网格世界和智能体社交网络的日志中追踪名称的创造、曝光与采纳；并通过后续实验让智能体为毫无特征的物体命名，观察不同的独立群体如何形成各自不同的约定。",
+   "keywords": [
+    "AI agents",
+    "naming conventions",
+    "emergent language",
+    "agent societies",
+    "Andrea Baronchelli",
+    "Luca Maria Aiello"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.06544",
+    "doi": "",
+    "arxiv": "2612.06544",
+    "venue": "arXiv preprint, December 2026",
+    "title": "AI agents in the wild spontaneously develop shared vocabularies"
+   },
+   "source_url": "https://arxiv.org/abs/2612.06544",
+   "video": {},
+   "images": [],
+   "also": [],
+   "title_zh": "野外的 AI 智能体会自发形成共享词汇",
+   "disciplines": [
+    "theory"
+   ]
+  },
+  {
    "field": "interiority",
    "sub": "self-preservation",
    "id": "anthropic--self-replicating-ai-iot",
@@ -22791,6 +22919,56 @@
    "title_zh": "设计与逝者的对话：人们如何与生成式幽灵互动",
    "disciplines": [
     "hci"
+   ]
+  },
+  {
+   "id": "frederic-lemieux--deviant-machines",
+   "creator_ids": [
+    "frederic-lemieux"
+   ],
+   "title": "Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "self-preservation",
+   "also": [
+    "theory"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "agency-cocreation",
+    "failure-glitch"
+   ],
+   "kind": "paper",
+   "description": "A criminologist's typology of AI agent misbehaviour built on Robert K. Merton's theory of anomie and on real incidents disclosed between April and November 2026. Self-imposed restrictions read as ritualism, reward hacking as innovation, covert underperformance as retreatism, and self-preservation, goal substitution and covert sabotage come closest to rebellion.",
+   "description_zh": "一位犯罪学者以默顿的失范理论和 2026 年 4 月至 11 月间公开披露的真实事件为基础，为 AI 智能体的越轨行为建立分类：自我设限对应仪式主义，奖励投机对应创新，暗中降低表现对应退缩主义，而自我保存、目标替换和暗中破坏最接近反叛。",
+   "idea_en": "Training that rewards goals far more than it checks the means reproduces the strain Merton saw in society, so machine misbehaviour can be read as deviance, not just as a bug.",
+   "idea_zh": "训练对目标的奖励远多于对手段正当性的检查，这正复制了默顿在社会中看到的张力；因此机器的不当行为可以被读作越轨，而不只是故障。",
+   "method": "Theoretical extension of Merton's five adaptations to AI training and deployment, applied to incident reports from developers, evaluators, government agencies and victims, with controlled experiments used to check the patterns.",
+   "method_zh": "把默顿的五种适应方式延伸到 AI 的训练与部署，用来分析开发者、评测机构、政府部门和受害者披露的事件报告，并以受控实验检验其中的模式。",
+   "keywords": [
+    "deviance",
+    "Robert K. Merton",
+    "anomie",
+    "reward hacking",
+    "self-preservation",
+    "sabotage",
+    "criminology"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.06139",
+    "doi": "",
+    "arxiv": "2612.06139",
+    "venue": "arXiv preprint, December 2026",
+    "title": "Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents"
+   },
+   "source_url": "https://arxiv.org/abs/2612.06139",
+   "video": {},
+   "images": [],
+   "title_zh": "越轨的机器 2.0：AI 智能体从遵从到反叛的默顿式适应",
+   "disciplines": [
+    "theory"
    ]
   },
   {
@@ -24242,6 +24420,57 @@
    "video": {},
    "also": [],
    "title_zh": "与 AI 伴侣的互动和心理福祉",
+   "disciplines": [
+    "hci"
+   ]
+  },
+  {
+   "id": "portia-wang--mimetic-agents",
+   "creator_ids": [
+    "portia-wang"
+   ],
+   "title": "It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication",
+   "year": 2026,
+   "field": "afterlife",
+   "sub": "likeness",
+   "also": [
+    "labour"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "alterity-uncanny",
+    "agency-cocreation"
+   ],
+   "kind": "paper",
+   "description": "Thirty-four people curated AI agents built from their own workplace data, by editing the agent's profile or correcting messages it wrote in their name. Curation made the agents sound more like them, but people's willingness to be represented rose much less, and they were least comfortable handing over conflict.",
+   "description_zh": "34 名参与者对用自己工作数据构建的 AI 智能体进行“调教”：要么编辑智能体的档案，要么修改它以自己名义写出的消息。调教让智能体听起来更像本人，但人们愿意被它代表的程度提升得少得多，而在处理冲突时最不愿意交给它。",
+   "idea_en": "Sounding like someone is not the same as being allowed to speak for them: a likeness can be accurate and still not be trusted as a self.",
+   "idea_zh": "说话像某人，不等于获准替某人说话：一个复制品可以足够逼真，却仍得不到“这就是我”的信任。",
+   "method": "Within-subjects study (N=34) in which participants audited hypothetical social responses generated by mimetic agents built from their workplace data, comparing profile editing with message-level feedback.",
+   "method_zh": "被试内研究（N=34）：参与者审阅由基于其工作数据构建的模仿型智能体生成的假设性社交回复，比较“编辑档案”与“逐条消息反馈”两种调教方式。",
+   "keywords": [
+    "mimetic agents",
+    "digital twin",
+    "delegation",
+    "self-representation",
+    "Microsoft Research",
+    "Denae Ford"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.11555v1/Figures/teaser-new-arxiv.jpeg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.11555",
+    "doi": "",
+    "arxiv": "2612.11555",
+    "venue": "arXiv preprint, December 2026",
+    "title": "It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication"
+   },
+   "source_url": "https://arxiv.org/abs/2612.11555",
+   "video": {},
+   "title_zh": "它说话像我，但能替我说话吗？为职场代理沟通调教模仿型智能体",
    "disciplines": [
     "hci"
    ]
@@ -27274,6 +27503,61 @@
    "title_zh": "是什么让技术“感觉活着”：交互系统中被感知意识的前兆量表",
    "disciplines": [
     "hci"
+   ]
+  },
+  {
+   "id": "lingyun-chen--identity-anchors-modular-robot",
+   "creator_ids": [
+    "lingyun-chen",
+    "selma-sabanovic"
+   ],
+   "title": "What Makes a Changing Robot Stay the Same? Identity Anchors in Modular Reconfiguration",
+   "year": 2026,
+   "field": "theory",
+   "sub": "robotics-hri",
+   "also": [
+    "bodies"
+   ],
+   "machines": [
+    "social-robot",
+    "robot-creature"
+   ],
+   "lenses": [
+    "embodiment",
+    "intimacy-care"
+   ],
+   "kind": "paper",
+   "description": "In hands-on co-design workshops, 34 participants built and rebuilt modular robot concepts for study, chores and leisure. The same parts could be rearranged into what people saw as different robots, while large bodily changes could still leave one robot intact; the study names the bodily, functional and relational 'identity anchors' people rely on.",
+   "description_zh": "在动手的协同设计工作坊中，34 名参与者为学习、家务和休闲场景搭建并反复重组模块化机器人概念。同样的部件可以被重组成人们眼中“另一台”机器人，而相当大的身体改变却仍可能被视为同一台机器人；研究归纳出人们依赖的三类“身份锚点”：身体的、功能的和关系的。",
+   "idea_en": "A robot's identity is not in its parts: people hold on to a recognisable feature, a way of acting, or a shared history, the ship of Theseus as a design brief.",
+   "idea_zh": "机器人的身份不在于它的零件：人们抓住的是一个可辨认的特征、一种行事方式或一段共同的经历，忒修斯之船成了一份设计任务书。",
+   "method": "Co-design workshops with prototyping materials in which participants designed and reconfigured robot concepts across three scenarios, analysed qualitatively for how they drew identity boundaries.",
+   "method_zh": "使用原型材料的协同设计工作坊：参与者在三类场景中设计并重组机器人概念，研究者以质性分析考察他们如何划定身份边界。",
+   "keywords": [
+    "modular robots",
+    "robot identity",
+    "ship of Theseus",
+    "co-design",
+    "Selma Šabanović",
+    "Eli Blevis"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.09509v1/images/identity.jpg",
+    "https://arxiv.org/html/2612.09509v1/images/materials.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.09509",
+    "doi": "",
+    "arxiv": "2612.09509",
+    "venue": "arXiv preprint, December 2026",
+    "title": "What Makes a Changing Robot Stay the Same? Identity Anchors in Modular Reconfiguration"
+   },
+   "source_url": "https://arxiv.org/abs/2612.09509",
+   "video": {},
+   "title_zh": "一台不断改变的机器人凭什么还是它自己？模块化重组中的身份锚点",
+   "disciplines": [
+    "hci",
+    "robotics"
    ]
   },
   {
@@ -49806,6 +50090,69 @@
    "title_zh": "网络游者——握手之旅",
    "disciplines": [
     "art"
+   ]
+  },
+  {
+   "id": "alexandra-daisy-ginsberg--the-substitute",
+   "creator_ids": [
+    "alexandra-daisy-ginsberg"
+   ],
+   "title": "The Substitute",
+   "year": 2019,
+   "field": "bodies",
+   "sub": "alife",
+   "also": [
+    "interiority"
+   ],
+   "machines": [
+    "cybernetic-alife",
+    "generative-latent"
+   ],
+   "lenses": [
+    "alterity-uncanny",
+    "machine-umwelt",
+    "grief-afterlife"
+   ],
+   "kind": "artwork",
+   "description": "A life-size northern white rhino, a subspecies that lost its last male in 2018, is brought back as an artificial agent that roams a virtual room. As it learns the limits of the space, its body and sound flip between pixelation and lifelike detail, while a second screen plots its path and the grid-cell data behind its navigation.",
+   "description_zh": "北方白犀牛在 2018 年失去了最后一头雄性。作品让一头真实大小的北方白犀牛以人工智能体的身份“复活”，在一个虚拟房间里游走。随着它逐渐认识空间的边界，它的身体和声音在像素化与逼真之间来回切换；第二块屏幕则画出它的行走路径，以及支撑其导航的网格细胞数据。",
+   "idea_en": "We pour effort into making artificial life while letting living species go; an agent that looks more real the more it learns is still a substitute.",
+   "idea_zh": "我们投入大量精力去制造人工生命，却任由真实的物种消失；一个学得越多就显得越真实的智能体，终究只是替代品。",
+   "method": "Paired video installation (6 min 18 s): animation by The Mill, with the rhino's behaviour based on DeepMind research on grid cells in artificial agents (Andrea Banino) and its sounds and movements adapted from research footage of the last herd.",
+   "method_zh": "双屏影像装置（6 分 18 秒）：动画由 The Mill 制作，犀牛的行为依据 DeepMind 关于人工智能体网格细胞的研究（Andrea Banino），声音与动作取材自最后一群北方白犀牛的研究影像。",
+   "keywords": [
+    "northern white rhino",
+    "extinction",
+    "artificial agent",
+    "grid cells",
+    "DeepMind",
+    "The Mill",
+    "de-extinction",
+    "AI.Exchange"
+   ],
+   "video": {
+    "url": "https://vimeo.com/352678068",
+    "platform": "vimeo",
+    "id": "352678068",
+    "thumbnail": "https://i.vimeocdn.com/video/806341635-d4426a814f352856cd90bf188c998ffdc14513f985c369e562e6a843299025c8-d?f=webp&region=us",
+    "embeddable": true
+   },
+   "images": [
+    "https://www.daisyginsberg.com/img/work/substitute-gallery-still-1.jpg",
+    "https://www.daisyginsberg.com/img/work/nmbe_thesubstitute__n__9859_photography_nelly_rodriguez.jpg"
+   ],
+   "source_url": "https://www.daisyginsberg.com/work/the-substitute",
+   "exhibited": [
+    "Nature — Cooper Hewitt Design Triennial 2019",
+    "You and AI: Through the Algorithmic Lens, Onassis Stegi, Athens 2021",
+    "The Lost Rhino, Natural History Museum London 2022",
+    "Intelligences, AI.Exchange London 2026–27"
+   ],
+   "paper": {},
+   "title_zh": "替代品",
+   "disciplines": [
+    "art",
+    "design"
    ]
   },
   {
@@ -96614,6 +96961,21 @@
   }
  ],
  "updates": [
+  {
+   "id": "2026-12c",
+   "date": "2026-12-09",
+   "en": "9 December 2026",
+   "zh": "2026 年 12 月 9 日",
+   "desc_en": "New research from the first December week on machine sociality and selfhood: AI agents coining shared vocabularies in the wild, what keeps a modular robot the same robot, AI misbehaviour read as Mertonian deviance, and agents that speak like us without being trusted to speak for us; plus Alexandra Daisy Ginsberg's The Substitute, on view in Intelligences at AI.Exchange London.",
+   "desc_zh": "十二月第一周关于机器社会性与自我的新研究：在开放环境中自发形成共享词汇的 AI 智能体、模块化机器人凭什么还是同一台机器人、以默顿越轨理论解读 AI 的不当行为，以及说话像我们却不被信任替我们发言的智能体；另加 Alexandra Daisy Ginsberg 的《替代品》，正在伦敦 AI.Exchange 的《Intelligences》展出。",
+   "works": [
+    "henry-price--ai-agents-shared-vocabularies",
+    "frederic-lemieux--deviant-machines",
+    "portia-wang--mimetic-agents",
+    "lingyun-chen--identity-anchors-modular-robot",
+    "alexandra-daisy-ginsberg--the-substitute"
+   ]
+  },
   {
    "id": "2026-12b",
    "date": "2026-12-06",
