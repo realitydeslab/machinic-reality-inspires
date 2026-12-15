@@ -48,7 +48,7 @@ anna-hollis | Anna Hollis | 1 works
 anna-munster | Anna Munster | 1 works
 anna-ridler | Anna Ridler | 4 works
 annie-dorsen | Annie Dorsen | 3 works
-anthropic | Anthropic | 18 works
+anthropic | Anthropic | 19 works
 antigoni-tsagkaropoulou | Antigoni Tsagkaropoulou | 1 works
 anton-pidkuiko | Anton Pidkuiko | 1 works
 antonio-casilli | Antonio Casilli | 1 works
@@ -59,6 +59,7 @@ ariel-caine | Ariel Caine | 1 works
 arthur-ganson | Arthur Ganson | 3 works
 arvida-bystrom | Arvida Byström | 1 works
 arvind-narayanan | Arvind Narayanan | 1 works
+atm-mizanur-rahman | ATM Mizanur Rahman | 1 works
 auger-loizeau | Auger-Loizeau | 1 works
 automato-farm | automato.farm | 5 works
 avi-schiffmann | Avi Schiffmann | 1 works
@@ -243,7 +244,7 @@ galloway-rabinowitz | Kit Galloway & Sherrie Rabinowitz | 1 works
 gan-golan | Gan Golan | 1 works
 garnet-hertz | Garnet Hertz | 1 works
 geocinema | Geocinema | 1 works
-geoff-keeling | Geoff Keeling | 2 works
+geoff-keeling | Geoff Keeling | 3 works
 george-lewis | George E. Lewis | 1 works
 geumhyung-jeong | Geumhyung Jeong | 3 works
 giacomo-miceli | Giacomo Miceli | 1 works
@@ -455,7 +456,9 @@ liam-young | Liam Young | 1 works
 libby-heaney | Libby Heaney | 1 works
 lilly-irani | Lilly Irani | 1 works
 lin-pey-chwen | Lin Pey-Chwen | 1 works
+linda-dounia-rebeiz | Linda Dounia Rebeiz | 1 works
 lingyun-chen | Lingyun Chen | 1 works
+liquid-city | Liquid City | 1 works
 lisa-feldman-barrett | Lisa Feldman Barrett | 1 works
 liu-chuang | Liu Chuang | 1 works
 lo-def-film-factory | Lo-Def Film Factory | 2 works
@@ -544,6 +547,7 @@ milagros-miceli | Milagros Miceli | 1 works
 milo-reed | Milo Reed | 1 works
 milo-talwani | Milo Talwani | 1 works
 mimi-onuoha | Mimi Ọnụọha | 5 works
+mingjie-bao | Mingjie Bao | 1 works
 mingyang-xu | Mingyang Xu | 1 works
 minne-atairu | Minne Atairu | 2 works
 minoru-asada | Minoru Asada | 1 works
@@ -623,6 +627,7 @@ peace-olatunji | Peace Olatunji | 1 works
 pedro-lopes | Pedro Lopes | 2 works
 pedro-oliveira | Pedro Oliveira | 1 works
 peng-collective | Peng! Collective | 1 works
+pengrui-han | Pengrui Han | 1 works
 peter-paul-verbeek | Peter-Paul Verbeek | 1 works
 peter-sillen | Peter Sillen | 1 works
 peterskapelle-lucerne-hslu | Peterskapelle Lucerne & HSLU Immersive Realities Research Lab | 1 works
@@ -649,12 +654,14 @@ qntm | qntm | 1 works
 quantic-dream | Quantic Dream | 1 works
 rachel-ara | Rachel Ara | 1 works
 rachel-maclean | Rachel Maclean | 2 works
+rachel-metzgar | Rachel C. Metzgar | 1 works
 rachel-poonsiriwong | Rachel Poonsiriwong | 1 works
 rachel-szor | Rachel Szor | 1 works
 radames-ajna | Radamés Ajna | 1 works
 radhika-nagpal | Radhika Nagpal | 1 works
 rafael-lozano-hemmer | Rafael Lozano-Hemmer | 4 works
 raffaello-d-andrea | Raffaello D'Andrea | 1 works
+rahath-malladi | Rahath Malladi | 1 works
 ralf-baecker | Ralf Baecker | 5 works
 random-international | Random International | 2 works
 raphael-dallaporta | Raphaël Dallaporta | 1 works
@@ -794,6 +801,7 @@ tao-ye | Tao Ye | 1 works
 te-hiku-media | Te Hiku Media | 1 works
 ted-chiang | Ted Chiang | 1 works
 tega-brain | Tega Brain | 3 works
+tellart | Tellart | 1 works
 temple-grandin | Temple Grandin | 1 works
 terence-broad | Terence Broad | 2 works
 theaitre | THEaiTRE | 1 works
@@ -831,6 +839,7 @@ valen-tagliabue | Valen Tagliabue | 1 works
 valentin-hofmann | Valentin Hofmann | 1 works
 valentino-braitenberg | Valentino Braitenberg | 1 works
 valerie-veatch | Valerie Veatch | 1 works
+varvara-mar | Varvara & Mar | 4 works
 veneta-androva | Veneta Androva | 1 works
 verena-friedrich | Verena Friedrich | 1 works
 victor-wong | Victor Wong | 1 works
@@ -853,7 +862,7 @@ wesley-goatley | Wesley Goatley | 4 works
 will-aronson-hue-park | Will Aronson & Hue Park | 1 works
 william-chamberlain | William Chamberlain | 1 works
 william-odom | William Odom | 2 works
-winnie-street | Winnie Street | 1 works
+winnie-street | Winnie Street | 2 works
 wolfgang-strauss | Wolfgang Strauss | 1 works
 wu-ziyang | Wu Ziyang | 1 works
 xenoangel | Xenoangel (Marija Avramovic & Sam Twidale) | 1 works
@@ -867,6 +876,7 @@ yamaha | Yamaha Corporation | 1 works
 yasuhiro-yoshiura | Yasuhiro Yoshiura | 1 works
 yeon-sang-ho | Yeon Sang-ho | 2 works
 yesica-duarte | Yesica Duarte | 1 works
+yibo-meng | Yibo Meng | 1 works
 yifan-li | Yifan Li | 1 works
 yoichi-ochiai | Yoichi Ochiai | 1 works
 yoshua-bengio | Yoshua Bengio | 1 works
@@ -885,6 +895,8 @@ zeng-yi | Zeng Yi | 2 works
 zeno-gries | Zeno Gries | 1 works
 zhang-yimou | Zhang Yimou | 1 works
 zhao-zhao | Zhao Zhao | 1 works
+zhengyi-cui | Zhengyi Cui | 1 works
+zihan-chen | Zihan Chen | 1 works
 zimoun | Zimoun | 1 works
 zju-usslab | USSLAB, Zhejiang University | 1 works
 zoran-srdic-janezic | Zoran Srdić Janežič | 1 works

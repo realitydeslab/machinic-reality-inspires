@@ -1715,6 +1715,21 @@
   "note": "An event, not a work; no artwork about it found in this pass."
  },
  {
+  "name": "Varvara & Mar — Searching for a Needle in a Haystack (Unfold X 2026, Seoul)",
+  "why": "A robotic arm searches real hay and rings a bell when it finds a needle; shown at Unfold X 2026 'Reality Check' (26 Nov – 9 Dec 2026). The artists' site var-mar.info returned HTTP 522 on 2026-12-05, so no media could be verified.",
+  "link": "https://www.koreatimes.co.kr/amp/lifestyle/people-events/20261118/algorithms-meet-aesthetics-as-global-art-and-technology-festival-opens-in-seoul",
+  "found_via": "seed",
+  "status": "covered",
+  "batch": "latest-2026-12",
+  "work_ids": [
+   "varvara-mar--a-needle-in-a-haystack",
+   "varvara-mar--machine-mind",
+   "varvara-mar--machine-dreams",
+   "varvara-mar--humans-need-not-to-count"
+  ],
+  "note": "var-mar.info was back up on 2026-12-15. The work's own title is A Needle in a Haystack (2024); three more of the duo's machine works were added with it."
+ },
+ {
   "name": "Intelligences (AI.Exchange, London, 9 Dec 2026 – Aug 2027)",
   "why": "Opening show of a free King's Cross gallery funded by Google DeepMind, curated by Daniel Glaser and Hannah Redler-Hawes. Re-check after opening for Tellart's The Player of Games (visitors design games and watch a Deep Q Network learn them) and Liquid City's Group Chat.",
   "link": "https://fadmagazine.com/2026/11/25/ai-exchange-london-intelligences/",
@@ -1725,6 +1740,30 @@
    "alexandra-daisy-ginsberg--the-substitute"
   ],
   "note": "Line-up checked 2026-12-09 (FAD Magazine, aiexchange.space). Ridler and Kihara/Playfool were already in; added Ginsberg's The Substitute; Tellart and Liquid City commissions queued as leads."
+ },
+ {
+  "name": "Tellart — The Player of Games (AI.Exchange Intelligences, 2026)",
+  "why": "Visitors design games and watch a Deep Q-Network-style system learn them in real time; commissioned for AI.Exchange. No project page or media found yet.",
+  "link": "https://fadmagazine.com/2026/11/25/ai-exchange-london-intelligences/",
+  "found_via": "alexandra-daisy-ginsberg",
+  "status": "covered",
+  "batch": "latest-2026-12c",
+  "work_ids": [
+   "tellart--the-player-of-games"
+  ],
+  "note": "Exhibition page with installation photographs published at aiexchange.space after the opening on 2026-12-09."
+ },
+ {
+  "name": "Liquid City — Group Chat (AI.Exchange Intelligences, 2026)",
+  "why": "Visitors join animated sprites with opposing views on AI in a virtual town square; commissioned for AI.Exchange. No project media verified yet.",
+  "link": "https://fadmagazine.com/2026/11/25/ai-exchange-london-intelligences/",
+  "found_via": "alexandra-daisy-ginsberg",
+  "status": "covered",
+  "batch": "latest-2026-12c",
+  "work_ids": [
+   "liquid-city--group-chat"
+  ],
+  "note": "Exhibition page with installation photographs published at aiexchange.space after the opening on 2026-12-09."
  },
  {
   "name": "Tomás Laurenzo — Memoirs of the Blind (2018)",
@@ -3286,6 +3325,18 @@
   "found_via": "christian-bayerlein",
   "status": "no_media",
   "batch": "recent-global-design-2026"
+ },
+ {
+  "name": "Linda Dounia Rebeiz — Once Upon a Garden (2022–) / The God Between The Waves: Nqual (2025)",
+  "why": "Senegalese artist; models trained on thin records of extinct and endangered Sahel flora; in AI and the Paradox of Agency (Bildmuseet 2026). Her own site did not resolve and no work page with stable media was found.",
+  "link": "https://artsandculture.google.com/story/OwXR4TYUXPkzjQ",
+  "found_via": "seed",
+  "status": "covered",
+  "batch": "recent-global-design-2026b",
+  "work_ids": [
+   "linda-dounia-rebeiz--once-upon-a-garden"
+  ],
+  "note": "lindarebeiz.com resolved on 2026-12-15; Once Upon a Garden added (project dates from 2021). The God Between The Waves: Nqual is queued as its own lead."
  },
  {
   "name": "Ioana Vreme Moser — Mineral Amnesia (2023)",

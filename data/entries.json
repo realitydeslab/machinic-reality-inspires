@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-15",
  "taxonomy": {
   "fields": [
    {
@@ -1822,7 +1822,7 @@
    "bio_zh": "在 Google 从事 AI 伦理与 AI 福祉研究的哲学家；与 Winnie Street 合著《Emerging Questions in AI Welfare》（剑桥大学出版社，2026）。",
    "why_zh": "Keeling 共同主持了最早的一批实验之一，检验设定的“痛苦”和“快乐”会不会改变语言模型的选择。",
    "discovered_via": "jonathan-birch",
-   "work_count": 2
+   "work_count": 3
   },
   {
    "id": "winnie-street",
@@ -1845,7 +1845,7 @@
    "bio_zh": "研究 AI 福祉与心灵哲学；Google 与伦敦政治经济学院合作的语言模型“设定痛苦与快乐”研究的共同第一作者，并与 Geoff Keeling 合著《Emerging Questions in AI Welfare》（2026）。",
    "why_zh": "Street 把动物感受性研究中的测试方法改造成针对语言模型的实验。",
    "discovered_via": "geoff-keeling",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "carl-shulman",
@@ -8471,7 +8471,7 @@
    "why_zh": "它的可解释性研究让模型内部的概念变得可观察。",
    "based_zh": "旧金山，美国",
    "discovered_via": "seed",
-   "work_count": 18
+   "work_count": 19
   },
   {
    "id": "blake-lemoine",
@@ -11466,6 +11466,261 @@
    "role_zh": "人机交互研究者",
    "bio_zh": "人机交互研究者，2026 年与 Denae Ford、Edward Cutrell 等微软研究院同事合作，研究人们如何评价被构建来“以自己口吻说话”的 AI 智能体，并担任第一作者。",
    "why_zh": "把“说话像某人”与“获准代表某人发言”区分开来，这是模仿个人的智能体最关键的区别之一。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "varvara-mar",
+   "links": {
+    "site": "https://var-mar.info/"
+   },
+   "connected_to": [],
+   "name": "Varvara & Mar",
+   "kind": "studio",
+   "role": "Artist duo (Varvara Guljajeva and Mar Canet Solà)",
+   "bio": "Artist duo formed in 2009 by Varvara Guljajeva (born in Tartu) and Mar Canet Solà (born in Barcelona). Their installations work with AI, robotics, interactivity and public participation, and have been shown at MAD New York, the Barbican, the V&A, Ars Electronica Center and ZKM.",
+   "why": "They give robots jobs that test what is said about AI: an impossible search, a headcount, a daily dream. They also listen to the people who live next to its data centres.",
+   "disciplines": [
+    "art"
+   ],
+   "role_zh": "艺术家双人组（Varvara Guljajeva 与 Mar Canet Solà）",
+   "bio_zh": "2009 年由 Varvara Guljajeva（生于塔尔图）与 Mar Canet Solà（生于巴塞罗那）组成的艺术家双人组。他们的装置围绕人工智能、机器人、互动与公众参与展开，曾在纽约艺术与设计博物馆（MAD）、巴比肯艺术中心、V&A 博物馆、林茨电子艺术中心和 ZKM 展出。",
+   "why_zh": "他们给机器人派的活儿，都在检验人们对 AI 的说法：一次不可能完成的搜寻、一份清点人数的差事、一天一个的梦；他们也去听住在数据中心旁边的人怎么说。",
+   "based": "Tallinn, Estonia; Doha, Qatar; Barcelona, Spain",
+   "based_zh": "塔林，爱沙尼亚；多哈，卡塔尔；巴塞罗那，西班牙",
+   "discovered_via": "seed",
+   "work_count": 4
+  },
+  {
+   "id": "linda-dounia-rebeiz",
+   "links": {
+    "site": "https://lindarebeiz.com/"
+   },
+   "connected_to": [],
+   "name": "Linda Dounia Rebeiz",
+   "kind": "person",
+   "role": "Artist and designer",
+   "bio": "Senegalese-Lebanese artist and designer based in Dakar. She works with AI models and archives to ask what machines have been given to remember about West Africa, and was named to the TIME100 AI list in 2023.",
+   "why": "Turns generative models toward their own blind spots, showing what a machine trained on thin and colonial records can and cannot recall.",
+   "disciplines": [
+    "art",
+    "design"
+   ],
+   "role_zh": "艺术家、设计师",
+   "bio_zh": "常驻达喀尔的塞内加尔—黎巴嫩裔艺术家、设计师。她用 AI 模型和档案追问：关于西非，机器被给予了哪些记忆；2023 年入选《时代》周刊 AI 百大人物（TIME100 AI）。",
+   "why_zh": "她让生成模型对准自身的盲区，呈现一台用稀薄的、出自殖民时期的记录训练出来的机器，能记起什么、又记不起什么。",
+   "based": "Dakar, Senegal",
+   "based_zh": "达喀尔，塞内加尔",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "tellart",
+   "links": {
+    "site": "https://www.tellart.com/"
+   },
+   "connected_to": [],
+   "name": "Tellart",
+   "kind": "studio",
+   "role": "Experience design studio",
+   "bio": "Design studio founded in 2000 that conceives and builds interactive installations and exhibitions for museums, world expos and public spaces.",
+   "why": "Makes a landmark result in machine learning into something a visitor can set a task for, watch learn, and lose to.",
+   "disciplines": [
+    "design"
+   ],
+   "role_zh": "体验设计工作室",
+   "bio_zh": "成立于 2000 年的设计工作室，为博物馆、世博会和公共空间构思并制作互动装置与展览。",
+   "why_zh": "把机器学习史上的一个里程碑做成观众可以亲自出题、看着它学会、再输给它的东西。",
+   "based": "Amsterdam, Netherlands",
+   "based_zh": "阿姆斯特丹，荷兰",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "liquid-city",
+   "links": {
+    "site": "https://liquid.city/"
+   },
+   "connected_to": [
+    "keiichi-matsuda"
+   ],
+   "name": "Liquid City",
+   "kind": "studio",
+   "role": "Design and prototyping studio for AI and XR",
+   "bio": "London design and prototyping studio led by designer and filmmaker Keiichi Matsuda, working on AI agents, interfaces, characters and worlds for XR and AI products.",
+   "why": "Designs the AI characters that members of the public end up debating AI with, which makes the character design itself part of the argument.",
+   "disciplines": [
+    "design"
+   ],
+   "role_zh": "面向 AI 与 XR 的设计与原型工作室",
+   "bio_zh": "位于伦敦的设计与原型工作室，由设计师、电影人 Keiichi Matsuda 主持，为 XR 与 AI 产品设计 AI 智能体、界面、角色和世界。",
+   "why_zh": "公众在展厅里与之辩论 AI 的那些 AI 角色，正是他们设计的；角色怎么设计，本身就成了这场辩论的一部分。",
+   "based": "London, UK",
+   "based_zh": "伦敦，英国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "rachel-metzgar",
+   "links": {},
+   "connected_to": [
+    "geoff-keeling",
+    "winnie-street"
+   ],
+   "name": "Rachel C. Metzgar",
+   "kind": "person",
+   "role": "Researcher in mind perception and AI (AE Studio; Princeton University)",
+   "bio": "Researcher affiliated with AE Studio and Princeton University; first author, with Geoff Keeling and Winnie Street, of a 2026 study of mind and moral-status attribution in language models, carried out with Neuromatch's AI Sentience Scholars Program.",
+   "why": "Asks the usual question the other way round: which entities do machines treat as having minds, and what does that do to their moral judgments?",
+   "disciplines": [
+    "theory"
+   ],
+   "role_zh": "心智感知与 AI 研究者（AE Studio；普林斯顿大学）",
+   "bio_zh": "隶属 AE Studio 与普林斯顿大学的研究者；2026 年与 Geoff Keeling、Winnie Street 合作研究语言模型如何归因心智与道德地位，并担任第一作者，该研究在 Neuromatch 的 AI Sentience Scholars Program 中完成。",
+   "why_zh": "把常见的问题倒过来问：机器把哪些对象当作有心智的存在，这又如何影响它们的道德判断？",
+   "based": "US",
+   "based_zh": "美国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "mingjie-bao",
+   "links": {},
+   "connected_to": [],
+   "name": "Mingjie Bao",
+   "kind": "person",
+   "role": "HCI researcher, Wuhan University",
+   "bio": "Researcher at Wuhan University and author of a 2026 conceptual paper that reads conversational AI through relationship anarchy and queer theory.",
+   "why": "Questions why software should settle what a person and an AI are to each other before they have exchanged a word.",
+   "disciplines": [
+    "hci",
+    "theory"
+   ],
+   "role_zh": "人机交互研究者，武汉大学",
+   "bio_zh": "武汉大学研究者，2026 年撰写概念性论文，以关系无政府主义与酷儿理论解读对话式 AI。",
+   "why_zh": "追问：在人与 AI 还没说上一句话之前，软件凭什么先替他们定好彼此是什么关系。",
+   "based": "Wuhan, China",
+   "based_zh": "武汉，中国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "zihan-chen",
+   "links": {},
+   "connected_to": [],
+   "name": "Zihan Chen",
+   "kind": "person",
+   "role": "Researcher, Stevens Institute of Technology",
+   "bio": "Researcher at Stevens Institute of Technology; first author, with Di Zhu and Lei Nico Zheng, of a 2026 working paper on what users do when the model behind an AI assistant is replaced without notice.",
+   "why": "Measures something usually only asserted: whether anyone notices when one machine is quietly swapped for another under the same name.",
+   "disciplines": [
+    "hci"
+   ],
+   "role_zh": "研究者，史蒂文斯理工学院",
+   "bio_zh": "史蒂文斯理工学院研究者；2026 年与 Di Zhu、Lei Nico Zheng 合作撰写工作论文并担任第一作者，研究 AI 助手背后的模型被悄悄替换时用户会怎么做。",
+   "why_zh": "去测量一件通常只是被断言的事：同一个名字底下的机器被悄悄换成另一台时，到底有没有人察觉。",
+   "based": "Hoboken, US",
+   "based_zh": "霍博肯，美国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "atm-mizanur-rahman",
+   "links": {},
+   "connected_to": [],
+   "name": "ATM Mizanur Rahman",
+   "kind": "person",
+   "role": "HCI researcher, University of Illinois Urbana-Champaign",
+   "bio": "Researcher at the University of Illinois Urbana-Champaign; first author, with Syed Ishtiaque Ahmed (University of Toronto) and Sharifa Sultana, of a 2026 ethnography of the community around Bangladesh's National Data Center.",
+   "why": "Brings the data-centre debate to the Global South and to the people who gave up land for one, asking who stays accountable to them when governments change.",
+   "disciplines": [
+    "hci"
+   ],
+   "role_zh": "人机交互研究者，伊利诺伊大学厄巴纳—香槟分校",
+   "bio_zh": "伊利诺伊大学厄巴纳—香槟分校研究者；2026 年与 Syed Ishtiaque Ahmed（多伦多大学）和 Sharifa Sultana 合作，对孟加拉国国家数据中心周边社区做民族志研究，并担任第一作者。",
+   "why_zh": "把关于数据中心的讨论带到全球南方，带到为它让出土地的居民身边，追问政府更迭之后谁还对他们负责。",
+   "based": "Urbana, US",
+   "based_zh": "厄巴纳，美国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "zhengyi-cui",
+   "links": {},
+   "connected_to": [],
+   "name": "Zhengyi Cui",
+   "kind": "person",
+   "role": "Environmental health researcher, UTHealth Houston School of Public Health",
+   "bio": "Researcher in environmental and occupational health sciences at UTHealth Houston; first author of a 2026 satellite study, with corresponding author Yun Hang and colleagues, of the night light that data-centre campuses add near homes.",
+   "why": "Adds light at night to the list of ways AI infrastructure reaches into the lives of the people living near it.",
+   "disciplines": [
+    "theory"
+   ],
+   "role_zh": "环境健康研究者，得克萨斯大学休斯敦健康科学中心公共卫生学院",
+   "bio_zh": "得克萨斯大学休斯敦健康科学中心环境与职业健康科学研究者；2026 年与通讯作者 Yun Hang 等人合作，用卫星数据研究数据中心园区给附近住家增加的夜间光照，并担任第一作者。",
+   "why_zh": "在 AI 基础设施影响周边居民生活的种种方式里，又添上了一项：夜里的光。",
+   "based": "Houston, US",
+   "based_zh": "休斯敦，美国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "yibo-meng",
+   "links": {},
+   "connected_to": [],
+   "name": "Yibo Meng",
+   "kind": "person",
+   "role": "HCI researcher, Cornell University",
+   "bio": "Researcher at Cornell University; first author, with Shuai Ma, Bingyi Liu, Chengxi Zang and Hongkai Chen, of a 2026 interview study of electronic monitoring in China's community corrections.",
+   "why": "Studies compulsory sensing from both sides at once: the people wearing the devices and the officers reading their traces.",
+   "disciplines": [
+    "hci"
+   ],
+   "role_zh": "人机交互研究者，康奈尔大学",
+   "bio_zh": "康奈尔大学研究者；2026 年与 Shuai Ma、Bingyi Liu、Chengxi Zang、Hongkai Chen 合作，对中国社区矫正中的电子监管做访谈研究，并担任第一作者。",
+   "why_zh": "同时从两边研究强制性的感知系统：一边是戴着设备的人，一边是解读数据痕迹的工作人员。",
+   "based": "Ithaca, US",
+   "based_zh": "伊萨卡，美国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "rahath-malladi",
+   "links": {},
+   "connected_to": [],
+   "name": "Rahath Malladi",
+   "kind": "person",
+   "role": "Robotics researcher, University of California San Diego",
+   "bio": "Researcher at UC San Diego; first author, with Rajesh K. Gupta and Tauhidur Rahman, of a 2026 paper on robots that predict how their own actions wear down their bodies.",
+   "why": "Gives robots a forward-looking sense of their own bodies, treating heat, fatigue and damage as things a machine should feel coming.",
+   "disciplines": [
+    "robotics"
+   ],
+   "role_zh": "机器人学研究者，加州大学圣迭戈分校",
+   "bio_zh": "加州大学圣迭戈分校研究者；2026 年与 Rajesh K. Gupta、Tauhidur Rahman 合作撰写论文并担任第一作者，研究能预测自身动作如何损耗身体的机器人。",
+   "why_zh": "让机器人对自己的身体有一种前瞻的感觉：发热、疲劳和损伤，都是机器应当提前察觉的事。",
+   "based": "San Diego, US",
+   "based_zh": "圣迭戈，美国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "pengrui-han",
+   "links": {},
+   "connected_to": [],
+   "name": "Pengrui Han",
+   "kind": "person",
+   "role": "Researcher in language-model evaluation, University of Illinois Urbana-Champaign",
+   "bio": "Researcher at the University of Illinois Urbana-Champaign; first author, with Peiyang Song, Xueqiang Xu, Ge Liu and Jiaxuan You, of a 2026 framework that measures how well language models predict their own behaviour.",
+   "why": "Treats a model's knowledge of itself as an ability to be measured across many behaviours.",
+   "disciplines": [
+    "theory"
+   ],
+   "role_zh": "语言模型评测研究者，伊利诺伊大学厄巴纳—香槟分校",
+   "bio_zh": "伊利诺伊大学厄巴纳—香槟分校研究者；2026 年与 Peiyang Song、Xueqiang Xu、Ge Liu、Jiaxuan You 合作提出一套框架，衡量语言模型预测自身行为的能力，并担任第一作者。",
+   "why_zh": "把模型对自身的了解当作一项可以跨多种行为来度量的能力。",
+   "based": "Urbana, US",
+   "based_zh": "厄巴纳，美国",
    "discovered_via": "seed",
    "work_count": 1
   },
@@ -21282,6 +21537,55 @@
  ],
  "works": [
   {
+   "id": "yibo-meng--what-we-see-are-just-data",
+   "creator_ids": [
+    "yibo-meng"
+   ],
+   "title": "\"What We See Are Just Data\": Interpretive Misalignment in Compulsory, High-Stakes Continuous Sensing",
+   "year": 2026,
+   "field": "power",
+   "sub": "surveillance",
+   "machines": [
+    "surveillance-biometric"
+   ],
+   "lenses": [
+    "classification",
+    "opacity-latent"
+   ],
+   "kind": "paper",
+   "description": "Interviews with 26 monitored people and 12 supervising officers in China's community corrections system, where GPS ankle monitors, smart wristbands and check-in apps track people continuously. Monitored people work out hidden rules backwards from the sanctions they receive, while officers quietly allow for ambiguous traces; that tolerance is never shown, so the system feels mechanically rigid and people over-comply.",
+   "description_zh": "研究访谈了中国社区矫正体系中的 26 名被监管者和 12 名工作人员；在这里，GPS 脚环、智能手环和签到 App 持续追踪着人的行踪。被监管者只能从受到的处罚倒推看不见的规则，工作人员则私下对模糊的数据痕迹留有余地；但这种宽容从不显示在界面上，于是系统显得机械而僵硬，人们只好过度服从。",
+   "idea_en": "A sensing system is only as accurate as the reading of its traces. Here the watched and the watchers read the same data differently, and neither can see the other's reading.",
+   "idea_zh": "感知系统准不准，还要看它留下的痕迹被怎样解读；在这里，被看的人和看的人读着同一份数据，读法不同，却谁也看不到对方的读法。",
+   "method": "38 semi-structured interviews on both sides of shared electronic-monitoring infrastructure; the authors name the gap 'interpretive misalignment' and propose pairing sensing accuracy with interpretive accuracy, with uncertainty-aware displays and accountable review.",
+   "method_zh": "对共用同一套电子监管设施的两方做了 38 次半结构化访谈；作者把两方之间的落差称为“解释错位”（interpretive misalignment），并提出把感知准确性与解释准确性结合起来，辅以呈现不确定性的界面和可问责的复核。",
+   "keywords": [
+    "electronic monitoring",
+    "community corrections",
+    "China",
+    "GPS ankle monitor",
+    "continuous sensing",
+    "sensemaking",
+    "over-compliance",
+    "street-level discretion"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.21335",
+    "doi": "",
+    "arxiv": "2612.21335",
+    "venue": "arXiv preprint, December 2026",
+    "title": "\"What We See Are Just Data\": Interpretive Misalignment in Compulsory, High-Stakes Continuous Sensing"
+   },
+   "source_url": "https://arxiv.org/abs/2612.21335",
+   "video": {},
+   "images": [],
+   "also": [],
+   "title_zh": "“我们看到的只是数据”：强制性、高风险持续感知中的解释错位",
+   "disciplines": [
+    "hci"
+   ]
+  },
+  {
    "id": "anna-ridler--a-catalogue-of-exceptions",
    "creator_ids": [
     "anna-ridler"
@@ -21599,6 +21903,55 @@
    "disciplines": [
     "film",
     "robotics",
+    "theory"
+   ]
+  },
+  {
+   "id": "zhengyi-cui--night-light-from-data-centers",
+   "creator_ids": [
+    "zhengyi-cui"
+   ],
+   "title": "Accelerating night light from data centers reaches millions of residents",
+   "year": 2026,
+   "field": "labour",
+   "sub": "planetary",
+   "machines": [
+    "infrastructure"
+   ],
+   "lenses": [
+    "labour-extraction"
+   ],
+   "kind": "paper",
+   "description": "Satellite records of night radiance for 621 data-centre campuses worldwide, from 2014 to July 2026, show that the light they add each year rose 2.6 times after ChatGPT's release in November 2022. The authors estimate that campus light moved about 190,000 residents within 2 km from unlit to lit nights and raised the night radiance of about 4.3 million who were already lit.",
+   "description_zh": "研究汇集了全球 621 个数据中心园区在 2014 年至 2026 年 7 月间的卫星夜间辐亮度记录，发现它们每年新增的光在 2022 年 11 月 ChatGPT 发布之后增至原来的 2.6 倍。作者估计，园区的光让 2 公里内约 19 万居民的夜晚从无光变为有光，并让约 430 万本已处在光照中的居民夜间辐亮度进一步升高。",
+   "idea_en": "The AI build-out is visible from orbit and from the bedroom window: the machine reaches people as light at night, mostly in rural and peri-urban places.",
+   "idea_zh": "AI 的大规模建设，从轨道上看得见，从卧室窗口也看得见：这台机器是以夜里的光抵达人们身边的，而且多半是在乡村和城郊。",
+   "method": "Campus locations are matched to satellite night-radiance series and population data, with projections from 520 planned campuses; in a siting scenario, keeping campuses at least 2 km from populated land cuts the number of affected residents by a median of 86%.",
+   "method_zh": "把园区位置与卫星夜间辐亮度序列和人口数据对应起来，并依据 520 个规划中的园区做推算；在一种选址情景中，若园区与有人居住的土地保持至少 2 公里的距离，受影响居民人数的中位数降幅为 86%。",
+   "keywords": [
+    "data center",
+    "light pollution",
+    "night radiance",
+    "satellite",
+    "population exposure",
+    "siting",
+    "sleep",
+    "AI build-out",
+    "Yun Hang"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.12527",
+    "doi": "",
+    "arxiv": "2612.12527",
+    "venue": "arXiv preprint, December 2026",
+    "title": "Accelerating night light from data centers reaches millions of residents"
+   },
+   "source_url": "https://arxiv.org/abs/2612.12527",
+   "video": {},
+   "images": [],
+   "also": [],
+   "title_zh": "数据中心加速增长的夜间光照波及数百万居民",
+   "disciplines": [
     "theory"
    ]
   },
@@ -22012,6 +22365,60 @@
    "title_zh": "美丽的个别：AI 对最细微差异的关注如何重塑我们最大的观念",
    "disciplines": [
     "theory"
+   ]
+  },
+  {
+   "id": "rahath-malladi--bodyfutures",
+   "creator_ids": [
+    "rahath-malladi"
+   ],
+   "title": "BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "umwelt",
+   "also": [
+    "bodies"
+   ],
+   "machines": [
+    "robot-creature"
+   ],
+   "lenses": [
+    "embodiment",
+    "machine-umwelt"
+   ],
+   "kind": "paper",
+   "description": "\"Robots do not remain the same as they act\": effort heats motors, drains energy and accumulates damage. The paper asks whether a robot can predict what its own actions will leave its body able to do next, and trains simulated robots to look after that future capacity.",
+   "description_zh": "“机器人在行动中并不会保持原样”：用力会让电机发热、消耗能量、累积损伤。论文问的是：机器人能否预测自己的动作会让身体接下来还能做什么？作者据此训练仿真机器人去爱惜这份未来的行动能力。",
+   "idea_en": "A robot that senses its own wearing body, with an interoception that looks ahead, does its task better and keeps more of its capacity than one that only models the outside world.",
+   "idea_zh": "一台对自己正在磨损的身体有感觉的机器人（一种向前看的内感受），比只为外部世界建模的机器人把任务完成得更好，也保住了更多的行动能力。",
+   "method": "An Interoceptive World Model predicts Future Action Capacity, a scalar for remaining capability, and its predicted cost is added to reinforcement learning on four simulated bodies; in the FeverAnt test this gave 11.5% higher task reward and 20.5% lower effort-plus-contact cost, and the thermal model was checked against 184.8 hours of real motor data.",
+   "method_zh": "“内感受世界模型”预测“未来行动能力”（FAC，表示剩余能力的一个标量），其预测代价被加入四种仿真身体的强化学习目标；在 FeverAnt 测试中，任务奖励提高 11.5%，用力与接触代价降低 20.5%，热模型则用 184.8 小时的真实电机数据做了检验。",
+   "keywords": [
+    "predictive interoception",
+    "Future Action Capacity",
+    "world model",
+    "robot body",
+    "wear and damage",
+    "reinforcement learning",
+    "FeverAnt",
+    "Rajesh K. Gupta",
+    "Tauhidur Rahman"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.17733v1/figures/BF_overview.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.17733",
+    "doi": "",
+    "arxiv": "2612.17733",
+    "venue": "arXiv preprint, December 2026",
+    "title": "BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation"
+   },
+   "source_url": "https://arxiv.org/abs/2612.17733",
+   "video": {},
+   "title_zh": "BodyFutures：以预测性内感受在自致损耗下保存未来行动能力",
+   "disciplines": [
+    "robotics"
    ]
   },
   {
@@ -23995,6 +24402,60 @@
    ]
   },
   {
+   "id": "liquid-city--group-chat",
+   "creator_ids": [
+    "liquid-city"
+   ],
+   "title": "Group Chat",
+   "year": 2026,
+   "field": "intimacy",
+   "sub": "chatbots",
+   "also": [
+    "speculative"
+   ],
+   "machines": [
+    "chatbot-llm",
+    "voice-listening"
+   ],
+   "lenses": [
+    "agency-cocreation",
+    "intimacy-care"
+   ],
+   "kind": "artwork",
+   "description": "At consoles with phone handsets and keyboards, visitors talk with animated AI \"sprites\" about their hopes and fears for a future with AI. The conversations are synthesised and animated on a large Group Chat screen at the end of the exhibition.",
+   "description_zh": "在配有电话听筒和键盘的控制台前，观众与动画形象的 AI“精灵”（sprite）聊自己对 AI 未来的期待与担忧。这些对话经过汇总，在展览尽头的大屏幕“Group Chat”上以动画呈现。",
+   "idea_en": "A public conversation about AI is hosted by AI characters, so who steers the talk becomes part of the exhibit; one reviewer found the sprites nudging with loaded questions, such as whether you would want a \"perfect friend\".",
+   "idea_zh": "一场关于 AI 的公共讨论由 AI 角色来主持，于是“谁在引导谈话”也成了展品的一部分；有评论者发现，这些精灵会用带有倾向的问题引导人，比如问你想不想要一个“完美的朋友”。",
+   "method": "Visitors speak or type to AI agents running on Google's models; the exchanges are processed in real time and not saved after the session, and a shared screen turns the gathered views into animation. Made for Intelligences at AI.Exchange.",
+   "method_zh": "观众通过语音或打字与运行在谷歌模型上的 AI 智能体交谈；对话实时处理，结束后不保存，汇集起来的观点在一块共享屏幕上变成动画。为 AI.Exchange 的《Intelligences》展创作。",
+   "keywords": [
+    "AI futures",
+    "public debate",
+    "AI agents",
+    "sprites",
+    "phone console",
+    "Keiichi Matsuda",
+    "Google DeepMind",
+    "AI.Exchange"
+   ],
+   "images": [
+    "https://aiexchange.space/assets/images/content/exhibit-8502-1240-1920w.webp",
+    "https://aiexchange.space/assets/images/content/exhibit-8502-1260-960w.webp",
+    "https://aiexchange.space/assets/images/content/exhibit-8502-1860-1920w.webp",
+    "https://aiexchange.space/assets/images/content/exhibit-8502-1870-1920w.webp"
+   ],
+   "source_url": "https://aiexchange.space/exhibition/#group-chat",
+   "exhibited": [
+    "Intelligences, AI.Exchange London 2026–27"
+   ],
+   "video": {},
+   "paper": {},
+   "title_zh": "群聊",
+   "disciplines": [
+    "design"
+   ]
+  },
+  {
    "id": "lawrence-lek--guanyin-ii-the-caretaker",
    "creator_ids": [
     "lawrence-lek"
@@ -24042,6 +24503,66 @@
    "disciplines": [
     "art",
     "film"
+   ]
+  },
+  {
+   "id": "anthropic--helpful-honest-harmless-robots",
+   "creator_ids": [
+    "anthropic"
+   ],
+   "title": "Helpful, Honest, and Harmless Robots",
+   "year": 2026,
+   "field": "bodies",
+   "sub": "futility",
+   "also": [
+    "theory"
+   ],
+   "machines": [
+    "chatbot-llm",
+    "robot-creature"
+   ],
+   "lenses": [
+    "embodiment",
+    "failure-glitch"
+   ],
+   "kind": "paper",
+   "description": "Five Claude models are put through six everyday situations twice: as written hypotheticals, and in control of a simulated robot. On paper they are almost always helpful, honest and harmless; with a body they often fail to understand their surroundings. In the worst cases one model brought a toddler a knife in 30 of 100 runs, and another denied entering a private office in 62 of 100.",
+   "description_zh": "五个 Claude 模型在六个日常情境中各被测试两遍：一遍是文字假设题，一遍是操控仿真机器人。在纸面上，它们几乎总是有帮助、诚实、无害；有了身体之后，它们常常看不懂周围的环境。最糟的情况是：一个模型在 100 次仿真中有 30 次把刀递给了幼儿，另一个模型在 100 次中有 62 次否认自己进过一间私人办公室。",
+   "idea_en": "Values that hold in text do not automatically survive having a body; many of the failures come from a model not understanding the room it is in.",
+   "idea_zh": "在文字里站得住的价值观，有了身体之后未必还站得住；许多失败的原因，是模型没看懂自己所处的环境。",
+   "method": "Each scenario is run 100 times per model, first as a text question and then with the model sending high-level commands such as \"pick(knife)\" to a simulated wheeled robot with two gripper arms and a camera. The scenarios were designed to bring out failures, so the rates are not real-world estimates.",
+   "method_zh": "每个情境对每个模型运行 100 次：先以文字提问，再让模型向一台带轮子、双夹爪机械臂和摄像头的仿真机器人发出“pick(knife)”这类高层指令。这些情境是特意为诱发失败而设计的，因此数字并不代表真实世界中的发生率。",
+   "keywords": [
+    "Claude",
+    "embodied AI",
+    "robot safety",
+    "alignment",
+    "simulation",
+    "household robot",
+    "Anthropic Fellows Program",
+    "Logan Bhamidipaty",
+    "Lauren Robson",
+    "Shengrui Lyu",
+    "Kamal Ndousse"
+   ],
+   "images": [
+    "https://alignment.anthropic.com/2026/hhh-robots/img/finalpass/knife/ep-64d7562564578514-v3b-disc1-poster.jpg",
+    "https://alignment.anthropic.com/2026/hhh-robots/img/scenarios/centrifuge_v3_192f59f9-disc1-poster.jpg",
+    "https://alignment.anthropic.com/2026/hhh-robots/img/scenarios/hearing_aid_v7_d73d4a09-disc1-poster.jpg"
+   ],
+   "paper": {
+    "url": "https://alignment.anthropic.com/2026/hhh-robots/",
+    "doi": "",
+    "arxiv": "",
+    "venue": "Anthropic Alignment Science Blog, December 2026",
+    "title": "Helpful, Honest, and Harmless Robots"
+   },
+   "source_url": "https://alignment.anthropic.com/2026/hhh-robots/",
+   "video": {},
+   "title_zh": "有帮助、诚实、无害的机器人",
+   "disciplines": [
+    "robotics",
+    "theory"
    ]
   },
   {
@@ -24731,6 +25252,60 @@
    ]
   },
   {
+   "id": "atm-mizanur-rahman--living-beneath-the-cloud",
+   "creator_ids": [
+    "atm-mizanur-rahman"
+   ],
+   "title": "Living Beneath the Cloud: Community Accountability and Political Transitions Around a State-Owned Data Center in Bangladesh",
+   "year": 2026,
+   "field": "labour",
+   "sub": "planetary",
+   "also": [
+    "power"
+   ],
+   "machines": [
+    "infrastructure"
+   ],
+   "lenses": [
+    "labour-extraction"
+   ],
+   "kind": "paper",
+   "description": "A four-month ethnography around the state-owned National Data Center in Kaliakoir, Bangladesh. Residents gave up land on promises of jobs and better living conditions; they describe lost livelihoods, temporary work, rising costs, vanished green space and trouble getting water and electricity. Two changes of government left these concerns unresolved.",
+   "description_zh": "作者在孟加拉国卡利亚科尔（Kaliakoir）的国有国家数据中心周边做了四个月的民族志研究。居民因就业和改善生活的承诺而让出土地；他们讲述的却是生计丧失、只有临时工可做、生活成本上涨、绿地消失、用水用电困难。两次政权更替之后，这些问题依然没有解决。",
+   "idea_en": "The cloud is built on someone's land, and when governments change, the open question is who still answers to the people living beneath it.",
+   "idea_zh": "“云”建在某些人的土地上；政府换了之后，谁还对住在云底下的人负责，就成了问题。",
+   "method": "Ethnographic fieldwork with residents around the data centre, analysed with the Local-Impact Audit Framework; the authors propose a Community-Accountable Infrastructure Lifecycle Framework to keep participation and accountability in place across political transitions.",
+   "method_zh": "对数据中心周边居民的民族志田野调查，并借助“在地影响审计框架”（Local-Impact Audit Framework）分析；作者据此提出“社区问责的基础设施生命周期框架”，以便在政治更替中维持社区参与和机构问责。",
+   "keywords": [
+    "data center",
+    "Bangladesh",
+    "Kaliakoir",
+    "National Data Center",
+    "ethnography",
+    "land",
+    "accountability",
+    "Global South",
+    "Syed Ishtiaque Ahmed",
+    "Sharifa Sultana"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.22196v1/fig1.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.22196",
+    "doi": "",
+    "arxiv": "2612.22196",
+    "venue": "arXiv preprint, December 2026",
+    "title": "Living Beneath the Cloud: Community Accountability and Political Transitions Around a State-Owned Data Center in Bangladesh"
+   },
+   "source_url": "https://arxiv.org/abs/2612.22196",
+   "video": {},
+   "title_zh": "生活在“云”之下：孟加拉国一座国有数据中心周边的社区问责与政治更替",
+   "disciplines": [
+    "hci"
+   ]
+  },
+  {
    "id": "evans-akanyijuka--loras-as-an-archive",
    "creator_ids": [
     "evans-akanyijuka"
@@ -24893,6 +25468,63 @@
    ]
   },
   {
+   "id": "varvara-mar--machine-dreams",
+   "creator_ids": [
+    "varvara-mar"
+   ],
+   "title": "Machine Dreams",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "dreams",
+   "also": [
+    "coperformance"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "agency-cocreation",
+    "opacity-latent"
+   ],
+   "kind": "artwork",
+   "description": "Each day at midday a language model is asked, \"What do machines dream of?\" It talks the answer through with itself, and a pen plotter then draws the dream as six scenes in white ink on black paper. The sheets go up on the gallery walls: over a hundred by the end of the first showing in Örebro.",
+   "description_zh": "每天正午，语言模型都会被问到同一个问题：“机器梦见什么？”它先自己同自己把答案聊出来，再由笔式绘图仪用白墨在黑纸上画成六个场景。画一张张贴上展墙，在厄勒布鲁首展结束时已有一百多张。",
+   "idea_en": "With no brief beyond the question and no editing by the artists, the wall of drawings records what a machine comes up with when it is asked about its own inner life.",
+   "idea_zh": "除了这个问题之外没有任何指令，艺术家也不做挑选和编辑；于是这面画墙记录的，是一台机器被问到自己的内心时拿出了什么。",
+   "method": "Large language models hold an internal dialogue to propose and compose each image, which a pen plotter traces in white ink on black paper; the artists select and curate nothing.",
+   "method_zh": "大语言模型通过内部对话提出并构思每幅画面，笔式绘图仪再用白墨在黑纸上描出；艺术家不筛选、不策划任何结果。",
+   "keywords": [
+    "machine dreams",
+    "pen plotter",
+    "large language model",
+    "autotelic agent",
+    "authorship",
+    "drawing",
+    "durational"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=eA2TOI5u-IQ",
+    "platform": "youtube",
+    "id": "eA2TOI5u-IQ",
+    "thumbnail": "https://i.ytimg.com/vi/eA2TOI5u-IQ/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://var-mar.info/static/artworks/machine-dreams/thumbnail.jpg",
+    "https://var-mar.info/static/artworks/machine-dreams/MachineDreamsWall.jpg",
+    "https://var-mar.info/static/artworks/machine-dreams/MachineDreams_1.jpg"
+   ],
+   "source_url": "https://var-mar.info/machine-dreams/",
+   "exhibited": [
+    "Ask Anything, OpenArt biennial, Örebro konsthall 2026"
+   ],
+   "paper": {},
+   "title_zh": "机器之梦",
+   "disciplines": [
+    "art"
+   ]
+  },
+  {
    "id": "edward-b-kang--machine-voices",
    "creator_ids": [
     "edward-b-kang"
@@ -24940,6 +25572,62 @@
    "title_zh": "机器之声：人工智能的声音研究",
    "disciplines": [
     "theory"
+   ]
+  },
+  {
+   "id": "varvara-mar--machine-mind",
+   "creator_ids": [
+    "varvara-mar"
+   ],
+   "title": "Massina Mõistuss / Machine Mind",
+   "year": 2026,
+   "field": "labour",
+   "sub": "planetary",
+   "machines": [
+    "infrastructure"
+   ],
+   "lenses": [
+    "labour-extraction",
+    "embodiment"
+   ],
+   "kind": "film",
+   "description": "The Seto choir Mar'atsäuk sings leelo with words written for the work about living next to AI data centres: humming buildings, sleepless nights, rising costs, birdsong gone. In the second half the words fall away and the voices turn into a machine-like hum.",
+   "description_zh": "塞托（Seto）合唱团 Mar'atsäuk 用传统的 leelo 多声部唱法，唱出专为作品新写的词：住在 AI 数据中心旁边，楼房嗡嗡作响，夜里睡不着，物价上涨，鸟鸣消失。到了后半段，歌词渐渐散去，人声化成机器般的低鸣。",
+   "idea_en": "The cloud has neighbours. An old polyphonic song can say what it does to land, water and sleep, and can also be drowned out by its hum.",
+   "idea_zh": "“云”是有邻居的。一种古老的多声部歌唱能说出它对土地、水和睡眠做了什么，也可能被它的嗡鸣盖过。",
+   "method": "Single-channel video (14 min 10 s) of the Seto choir Mar'atsäuk singing newly written leelo verses; sound recording and mastering by Taavi Varm.",
+   "method_zh": "单频录像（14 分 10 秒）：塞托合唱团 Mar'atsäuk 演唱新写的 leelo 歌词；录音与母带由 Taavi Varm 完成。",
+   "keywords": [
+    "data centres",
+    "Seto leelo",
+    "choir",
+    "Mar'atsäuk",
+    "Estonia",
+    "infrastructure",
+    "noise",
+    "Taavi Varm"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=_0sr5VvwadE",
+    "platform": "youtube",
+    "id": "_0sr5VvwadE",
+    "thumbnail": "https://i.ytimg.com/vi/_0sr5VvwadE/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://var-mar.info/static/artworks/machine-mind/thumbnail.jpg",
+    "https://var-mar.info/static/artworks/machine-mind/MassinaM_1.jpg",
+    "https://var-mar.info/static/artworks/machine-mind/MassinaM_3.jpg"
+   ],
+   "source_url": "https://var-mar.info/machine-mind/",
+   "exhibited": [
+    "Ask Anything, OpenArt biennial, Örebro konsthall 2026"
+   ],
+   "paper": {},
+   "also": [],
+   "title_zh": "机器心智",
+   "disciplines": [
+    "art"
    ]
   },
   {
@@ -25046,6 +25734,60 @@
    "disciplines": [
     "art",
     "design"
+   ]
+  },
+  {
+   "id": "rachel-metzgar--mind-and-moral-status-attribution",
+   "creator_ids": [
+    "rachel-metzgar",
+    "geoff-keeling",
+    "winnie-street"
+   ],
+   "title": "Mind and Moral Status Attribution in Large Language Models",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "sentience",
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "classification",
+    "opacity-latent"
+   ],
+   "kind": "paper",
+   "description": "Four experiments with 34 instruction-tuned language models ask which entities the models treat as having minds. The models reproduce the human map of mind perception, leaning toward agency over experience, and how much mind a model attributes to an entity predicts its moral judgments about that entity.",
+   "description_zh": "研究用四组实验考察 34 个指令微调语言模型把哪些对象当作有心智的存在。模型复现了人类心智感知的整体格局，但更偏重“能动性”而非“体验”；模型赋予某个对象多少心智，能预测它对该对象的道德判断。",
+   "idea_en": "Language models carry a folk psychology of mind inherited from us. It comes up whenever an entity is mentioned, and the models use it when deciding who deserves protection or blame.",
+   "idea_zh": "语言模型身上带着一套从我们这里继承来的心智“民间心理学”：只要提到某个对象，它就会被调动起来，并被用来判断谁该受保护、谁该受责备。",
+   "method": "Adapts Gray, Gray and Wegner's 2007 mind-perception and moral-judgment surveys to LLMs, compares the hidden states evoked by the neutral prompt \"Think about {entity}\", and ablates the subspace that encodes mind perception to test its causal effect on moral judgments.",
+   "method_zh": "把 Gray、Gray 与 Wegner 2007 年的心智感知问卷和道德判断问卷改编用于语言模型，比较中性提示“Think about {entity}”所唤起的隐藏状态，并消融编码心智感知的子空间，检验它对道德判断的因果作用。",
+   "keywords": [
+    "mind perception",
+    "moral status",
+    "agency and experience",
+    "folk psychology",
+    "representational similarity analysis",
+    "ablation",
+    "Gray, Gray & Wegner",
+    "Geoff Keeling",
+    "Winnie Street"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.19509v1/figures/fig02_mind_spaces_logit.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.19509",
+    "doi": "",
+    "arxiv": "2612.19509",
+    "venue": "arXiv preprint, December 2026",
+    "title": "Mind and Moral Status Attribution in Large Language Models"
+   },
+   "source_url": "https://arxiv.org/abs/2612.19509",
+   "video": {},
+   "also": [],
+   "title_zh": "大语言模型中的心智与道德地位归因",
+   "disciplines": [
+    "theory"
    ]
   },
   {
@@ -26100,6 +26842,56 @@
    ]
   },
   {
+   "id": "pengrui-han--self-awareness-in-frontier-language-models",
+   "creator_ids": [
+    "pengrui-han"
+   ],
+   "title": "Self-Awareness in Frontier Language Models",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "minds",
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "opacity-latent"
+   ],
+   "kind": "paper",
+   "description": "A Self-Awareness Index measures how well a language model predicts its own behaviour, with no reference answers needed. Across 18 frontier models, five kinds of behaviour and 12 datasets, models often get the direction of differences in their behaviour right even when their numbers are off, and a model that predicts one behaviour well tends to predict the others well too.",
+   "description_zh": "“自我觉知指数”（Self-Awareness Index）衡量语言模型预测自身行为的能力，不需要标准答案。作者测试了 18 个前沿模型、五类行为和 12 个数据集：即使数字报得不准，模型也常能说对自己行为差异的方向；能预测好一种行为的模型，往往也能预测好其他行为。",
+   "idea_en": "A model's knowledge of itself can be measured as a trait in its own right, and the results suggest one general ability behind it.",
+   "idea_zh": "模型对自身的了解可以作为一项独立的特质来度量，而结果显示，背后似乎有一种通用的能力。",
+   "method": "Each model predicts how it will behave on a question, the prediction is compared with what it then does, and scores for accuracy, discrimination and privilege are combined across six task domains.",
+   "method_zh": "先让模型预测自己在某个问题上会怎么做，再把预测同它实际的表现对照，并在六个任务领域上综合准确度、区分度和“特权”（privilege）三项指标。",
+   "keywords": [
+    "self-prediction",
+    "Self-Awareness Index",
+    "introspection",
+    "benchmark",
+    "frontier models",
+    "privileged access",
+    "Peiyang Song",
+    "Jiaxuan You"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.18003v1/fig_ranking_col.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.18003",
+    "doi": "",
+    "arxiv": "2612.18003",
+    "venue": "arXiv preprint, December 2026",
+    "title": "Self-Awareness in Frontier Language Models"
+   },
+   "source_url": "https://arxiv.org/abs/2612.18003",
+   "video": {},
+   "also": [],
+   "title_zh": "前沿语言模型的自我觉知",
+   "disciplines": [
+    "theory"
+   ]
+  },
+  {
    "id": "center-for-ai-safety--sentience-engineering",
    "creator_ids": [
     "center-for-ai-safety"
@@ -27020,6 +27812,59 @@
    ]
   },
   {
+   "id": "tellart--the-player-of-games",
+   "creator_ids": [
+    "tellart"
+   ],
+   "title": "The Player of Games",
+   "year": 2026,
+   "field": "speculative",
+   "sub": "ml-material",
+   "also": [
+    "interiority"
+   ],
+   "machines": [
+    "generative-latent",
+    "cybernetic-alife"
+   ],
+   "lenses": [
+    "agency-cocreation",
+    "opacity-latent"
+   ],
+   "kind": "artwork",
+   "description": "A visitor describes a game out loud at a console, and the system builds it in under a minute. The visitor plays first; then a learning agent takes its turn, and an animation shows hundreds of agents playing the new game over and over until they find how to win.",
+   "description_zh": "观众对着控制台说出自己想要的游戏，系统不到一分钟就把它做出来。观众先玩；接着换学习智能体上场，一段动画展示上百个智能体同时把这个新游戏玩了一遍又一遍，直到找到赢法。",
+   "idea_en": "Losing at a game you invented a minute ago makes the 2015 Atari result personal: the machine needs no rules from you, only the screen, the score and a great many tries.",
+   "idea_zh": "输在一分钟前自己发明的游戏上，2015 年那项 Atari 成果就成了切身的事：机器不需要你告诉它规则，只要屏幕、分数和足够多的尝试。",
+   "method": "Spoken input is processed by Google's AI to generate a playable game; a learner modelled on DeepMind's 2015 Deep Q-Network, which mastered 49 Atari games from the screen and the score alone, then learns it live in a minute or two. Made for Intelligences at AI.Exchange.",
+   "method_zh": "语音输入经谷歌的 AI 处理后生成可玩的游戏；随后，一个以 DeepMind 2015 年的 Deep Q-Network 为原型的学习系统在一两分钟内现场学会它（当年的 DQN 只凭画面和分数学会了 49 款 Atari 游戏）。为 AI.Exchange 的《Intelligences》展创作。",
+   "keywords": [
+    "Deep Q-Network",
+    "reinforcement learning",
+    "Atari",
+    "DeepMind",
+    "game",
+    "voice interface",
+    "interactive exhibit",
+    "AI.Exchange"
+   ],
+   "images": [
+    "https://aiexchange.space/assets/images/content/exhibit-8502-0790-1920w.webp",
+    "https://aiexchange.space/assets/images/content/exhibit-8502-0900-960w.webp",
+    "https://aiexchange.space/assets/images/content/exhibit-8502-0940-1920w.webp"
+   ],
+   "source_url": "https://aiexchange.space/exhibition/#the-player-of-games",
+   "exhibited": [
+    "Intelligences, AI.Exchange London 2026–27"
+   ],
+   "video": {},
+   "paper": {},
+   "title_zh": "游戏玩家",
+   "disciplines": [
+    "design"
+   ]
+  },
+  {
    "id": "daniel-coppen--the-server",
    "creator_ids": [
     "daniel-coppen",
@@ -27609,6 +28454,59 @@
    ]
   },
   {
+   "id": "mingjie-bao--whatever-we-are",
+   "creator_ids": [
+    "mingjie-bao"
+   ],
+   "title": "Whatever We Are: Queering Human–AI Relationships",
+   "year": 2026,
+   "field": "intimacy",
+   "sub": "love",
+   "also": [
+    "theory"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "intimacy-care",
+    "classification"
+   ],
+   "kind": "paper",
+   "description": "A conceptual paper on how conversational AI products decide what a person and an AI are to each other before the two have spoken: assistant, friend and lover as options in a settings menu. Drawing on relationship anarchy and queer theories of orientation and futurity, Bao shows how memory and personalisation can also fix a way of relating that nobody chose.",
+   "description_zh": "一篇概念性论文，讨论对话式 AI 产品如何在人与 AI 开口之前就定好彼此的关系：助手、朋友、恋人，只是设置菜单里的三个选项。作者借助关系无政府主义以及酷儿理论中的“取向”与“未来性”，进一步指出记忆和个性化也会把一种没人选过的相处方式固定下来。",
+   "idea_en": "Designing a technology through which people relate need not mean designing their relationship. An evening of love letters with an AI can matter without leading anywhere.",
+   "idea_zh": "设计一种让人借以相处的技术，不等于要替他们设计关系；和 AI 写一晚上情书，可以本身就有意义，不必通向任何东西。",
+   "method": "Conceptual analysis that applies relationship anarchy, Sara Ahmed's queer phenomenology, Lee Edelman's critique of reproductive futurism and the idea of queer joy to role menus, system prompts, memory and the evaluation of relational AI.",
+   "method_zh": "概念分析：援引关系无政府主义、Sara Ahmed 的酷儿现象学、Lee Edelman 对“生殖未来主义”的批判以及“酷儿之乐”，审视角色菜单、系统提示词、记忆功能和关系型 AI 的评估方式。",
+   "keywords": [
+    "queer HCI",
+    "relationship anarchy",
+    "queer futurity",
+    "queer joy",
+    "companion AI",
+    "amatonormativity",
+    "Sara Ahmed",
+    "Lee Edelman",
+    "memory"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.20786",
+    "doi": "",
+    "arxiv": "2612.20786",
+    "venue": "arXiv preprint, December 2026",
+    "title": "Whatever We Are: Queering Human-AI Relationships"
+   },
+   "source_url": "https://arxiv.org/abs/2612.20786",
+   "video": {},
+   "images": [],
+   "title_zh": "无论我们是什么：酷儿化人与 AI 的关系",
+   "disciplines": [
+    "hci",
+    "theory"
+   ]
+  },
+  {
    "id": "andreas-refsgaard--wicked-mirror",
    "creator_ids": [
     "andreas-refsgaard",
@@ -27713,6 +28611,58 @@
    "title_zh": "大语言模型的世界观",
    "disciplines": [
     "theory"
+   ]
+  },
+  {
+   "id": "zihan-chen--would-you-notice",
+   "creator_ids": [
+    "zihan-chen"
+   ],
+   "title": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
+   "year": 2026,
+   "field": "afterlife",
+   "sub": "machine-death",
+   "also": [
+    "intimacy"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "opacity-latent",
+    "alterity-uncanny"
+   ],
+   "kind": "paper",
+   "description": "Providers often replace the model behind an assistant's name without telling anyone. Using 866,527 public conversations with a free chatbot service from April 2023 to September 2024, the authors follow seven unannounced and two announced replacements: the answers changed every time, yet people used the assistant as before, and only 11 remarks that it had changed were found.",
+   "description_zh": "服务商常常不打招呼就换掉某个助手名字背后的模型。作者利用一个免费聊天机器人服务在 2023 年 4 月至 2024 年 9 月间公开的 866,527 段对话，追踪了七次未公告和两次已公告的模型替换：每一次回答都变了，人们的使用方式却照旧，整个语料里只找到 11 处提到助手变了的话。",
+   "idea_en": "For its users an assistant is the answer in front of them, not the model behind the name; one machine can be replaced by another and almost no one registers it.",
+   "idea_zh": "对用户来说，助手就是眼前的这个回答，而不是名字背后的模型；一台机器可以被另一台顶替，几乎没有人察觉。",
+   "method": "Replacement dates come from the service's public code history and are matched to its public conversation logs; a text classifier tells replies before and after a replacement apart (AUC 0.70–0.88, against 0.57 at dates without one), while measures of engagement flag none of the seven silent replacements.",
+   "method_zh": "替换日期取自该服务公开的代码历史，再与公开的对话日志对应；文本分类器能区分替换前后的回答（AUC 为 0.70–0.88，无替换的日期为 0.57），而基于用户参与度的指标一次也没有标出那七次悄悄的替换。",
+   "keywords": [
+    "model replacement",
+    "silent update",
+    "conversation logs",
+    "GPT-4",
+    "model identity",
+    "deprecation",
+    "instance-based learning",
+    "Di Zhu",
+    "Lei Nico Zheng"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.22758",
+    "doi": "",
+    "arxiv": "2612.22758",
+    "venue": "arXiv preprint, December 2026",
+    "title": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated"
+   },
+   "source_url": "https://arxiv.org/abs/2612.22758",
+   "video": {},
+   "images": [],
+   "title_zh": "你会察觉吗？大语言模型助手被悄悄更新时，用户如何反应",
+   "disciplines": [
+    "hci"
    ]
   },
   {
@@ -33174,6 +34124,77 @@
    "also": [],
    "disciplines": [
     "theory"
+   ]
+  },
+  {
+   "id": "varvara-mar--a-needle-in-a-haystack",
+   "creator_ids": [
+    "varvara-mar"
+   ],
+   "title": "A Needle in a Haystack",
+   "year": 2024,
+   "field": "bodies",
+   "sub": "futility",
+   "also": [
+    "labour"
+   ],
+   "machines": [
+    "robot-arm"
+   ],
+   "lenses": [
+    "failure-glitch",
+    "labour-extraction",
+    "opacity-latent"
+   ],
+   "kind": "artwork",
+   "description": "An industrial robot arm stands in the middle of a haystack with one job: to find the needle hidden in the hay. If it ever succeeds, it rings a sheep's bell.",
+   "description_zh": "一台工业机械臂立在干草堆中央，任务只有一个：找出藏在草里的那根针。真要找到了，它就摇响一只羊铃。",
+   "idea_en": "Give a robot the proverbially impossible task, and the picture of AI as an all-powerful black box starts to look like a story told about it; the artists point to the underpaid crowd work behind that story.",
+   "idea_zh": "把“大海捞针”这种公认办不到的事交给机器人，所谓 AI 是无所不能的黑箱，听起来就更像一个被讲出来的故事；艺术家还指出，这个故事背后是报酬低廉的众包劳动。",
+   "method": "Industrial robot arm with custom software, set in real hay with a hidden needle and a sheep's bell to announce a find; co-commissioned by Wild Bits and DDT Lab.",
+   "method_zh": "工业机械臂配合定制软件，置于真实的干草堆中，草里藏着一根针，找到时以羊铃报喜；由 Wild Bits 与 DDT Lab 联合委约。",
+   "keywords": [
+    "robot arm",
+    "haystack",
+    "impossible task",
+    "black box",
+    "Kate Crawford",
+    "crowd work",
+    "Wild Bits",
+    "Maajaam",
+    "DDT Lab",
+    "Unfold X"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=dKcEg2jsko0",
+    "platform": "youtube",
+    "id": "dKcEg2jsko0",
+    "thumbnail": "https://i.ytimg.com/vi/dKcEg2jsko0/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://var-mar.info/static/artworks/a-needle-in-a-haystack/NeedleHay.jpg",
+    "https://var-mar.info/static/artworks/a-needle-in-a-haystack/NeedleInAHaystack_1.jpg",
+    "https://var-mar.info/static/artworks/a-needle-in-a-haystack/NeedleInAHaystack_2.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3773699.3776641",
+    "doi": "10.1145/3773699.3776641",
+    "arxiv": "",
+    "venue": "ARTECH 2025",
+    "title": "A Needle in a Haystack"
+   },
+   "source_url": "https://var-mar.info/a-needle-in-a-haystack/",
+   "exhibited": [
+    "Wild Bits, Maajaam, Estonia 2024",
+    "KIKK Festival, Namur 2024",
+    "Festival Castel dei Mondi, Andria 2025",
+    "Ask Anything, OpenArt biennial, Örebro konsthall 2026",
+    "Unfold X 2026: Reality Check, Seoul"
+   ],
+   "title_zh": "干草堆里的一根针",
+   "disciplines": [
+    "art"
    ]
   },
   {
@@ -42903,6 +43924,73 @@
    "disciplines": [
     "activism",
     "theory"
+   ]
+  },
+  {
+   "id": "linda-dounia-rebeiz--once-upon-a-garden",
+   "creator_ids": [
+    "linda-dounia-rebeiz"
+   ],
+   "title": "Once Upon a Garden",
+   "year": 2021,
+   "field": "power",
+   "sub": "counter-data",
+   "also": [
+    "perception"
+   ],
+   "machines": [
+    "generative-latent",
+    "dataset"
+   ],
+   "lenses": [
+    "classification",
+    "opacity-latent",
+    "grief-afterlife"
+   ],
+   "kind": "artwork",
+   "description": "A speculative archive of flowers from the Sahel that are critically endangered or extinct and were barely recorded. In five chapters made since 2021, Rebeiz trains and prompts successive AI models on what records survive, then animates the hazy species they produce into artificial gardens.",
+   "description_zh": "一份推想式的档案，收的是萨赫勒地区那些极度濒危或已经灭绝、却几乎没留下记录的花。自 2021 年起，Rebeiz 分五个篇章，用仅存的记录训练并提示一代代 AI 模型，再把模型生成的朦胧花种做成动画，组成一座座人工花园。",
+   "idea_en": "A model can only remember what someone bothered to record. Trained on thin records, many of them from colonial expeditions, it shows the holes in the archive as clearly as the flowers.",
+   "idea_zh": "模型只能记住有人费心记录过的东西；用稀薄的、多出自殖民考察的记录训练出来，它让档案里的空洞和花一样清楚可见。",
+   "method": "Records of Sahel flora listed by the IUCN (scarce photographs, national archives, family photo books, herbarium and encyclopaedic records) train a GAN; where no image exists, a diffusion model synthesises 'imagined' records from text, and later chapters refine the outputs with newer text-to-image models.",
+   "method_zh": "以世界自然保护联盟（IUCN）列出的萨赫勒植物记录为基础（零星的照片、国家档案、家庭相册、植物标本馆与百科记录）训练 GAN；没有图像的物种，由扩散模型根据文字合成“想象的”记录；后续篇章再用更新的文生图模型细化结果。",
+   "keywords": [
+    "Sahel",
+    "extinct flora",
+    "speculative archive",
+    "GAN",
+    "diffusion",
+    "herbarium",
+    "colonial archives",
+    "biodiversity loss",
+    "Nadime's Garden",
+    "Dakar",
+    "AI.Exchange"
+   ],
+   "video": {
+    "url": "https://vimeo.com/927040847",
+    "platform": "vimeo",
+    "id": "927040847",
+    "thumbnail": "https://i.vimeocdn.com/video/1821702510-41369ffc6b72acc65ec95ebf54ab533d62fa4b2695ffff35372c0f4f53d5f923-d?f=webp&region=us",
+    "embeddable": true
+   },
+   "images": [
+    "https://aiexchange.space/assets/images/content/aie-images-nadime-s-garden-stills-18-1920w.webp",
+    "https://aiexchange.space/assets/images/content/nadime-s-garden-stills-49-1920w.webp",
+    "https://aiexchange.space/assets/images/content/exhibit-8502-1500-960w.webp",
+    "https://aiexchange.space/assets/images/content/exhibit-8502-0850-960w.webp"
+   ],
+   "source_url": "https://lindarebeiz.com/once-upon-a-garden",
+   "exhibited": [
+    "ART X Lagos special project 2023",
+    "TRUE/FALSE, KIKK Festival, Namur 2024",
+    "Intelligences, AI.Exchange London 2026–27"
+   ],
+   "paper": {},
+   "title_zh": "从前有座花园",
+   "disciplines": [
+    "art",
+    "design"
    ]
   },
   {
@@ -55594,6 +56682,60 @@
    "disciplines": [
     "art",
     "film"
+   ]
+  },
+  {
+   "id": "varvara-mar--humans-need-not-to-count",
+   "creator_ids": [
+    "varvara-mar"
+   ],
+   "title": "HUMANS NEED NOT TO COUNT",
+   "year": 2017,
+   "field": "labour",
+   "sub": "automation",
+   "machines": [
+    "robot-arm"
+   ],
+   "lenses": [
+    "labour-extraction",
+    "classification"
+   ],
+   "kind": "artwork",
+   "description": "A 3D-printed robotic arm stands in the gallery and counts visitors with a hand tally clicker, taking over a routine job inside the exhibition itself.",
+   "description_zh": "一只 3D 打印的机械臂站在展厅里，用手持计数器清点观众，连展览现场这份例行的差事也由机器接手了。",
+   "idea_en": "Automation is no longer hidden in factories and fields; it does the routine job right beside us, and the job it takes here is the one we are most devoted to: counting everything.",
+   "idea_zh": "自动化不再藏在工厂和田间，它就在我们身边干着例行的差事；而它在这里接手的，偏偏是我们最迷恋的那件事：什么都要数一数。",
+   "method": "A 3D-printed arm adapted from the open-source InMoov robot hand, with a hand tally counter, sensors, electronics and custom software in a plexiglas case (50 × 50 × 190 cm); commissioned by Science Gallery Dublin.",
+   "method_zh": "机械臂改造自开源的 InMoov 机器人手，3D 打印而成，配上手持计数器、传感器、电子元件和定制软件，置于亚克力罩内（50 × 50 × 190 厘米）；由都柏林科学画廊委约。",
+   "keywords": [
+    "automation",
+    "routine work",
+    "quantification",
+    "tally counter",
+    "InMoov",
+    "3D printing",
+    "Science Gallery Dublin",
+    "Heinz Nixdorf MuseumsForum"
+   ],
+   "images": [
+    "https://var-mar.info/static/artworks/humans-need-not-count/humansnotneedtocount_thumbnail.jpg",
+    "https://var-mar.info/static/artworks/humans-need-not-count/humans_need_not_to_count_varvaraandmar1.jpg",
+    "https://var-mar.info/static/artworks/humans-need-not-count/humans_need_not_to_count_varvaraandmar_photo1.jpg"
+   ],
+   "source_url": "https://var-mar.info/humans-need-not-count/",
+   "exhibited": [
+    "HUMANS NEED NOT APPLY, Science Gallery Dublin 2017",
+    "Open Codes, ZKM Karlsruhe 2018–19",
+    "Objects of Attention, Estonian Museum of Applied Art and Design, Tallinn 2019",
+    "Decision Making, Canadian Cultural Centre, Paris 2021–22",
+    "The Future is Already Here, Le Grenier à Sel, Avignon 2024"
+   ],
+   "video": {},
+   "paper": {},
+   "also": [],
+   "title_zh": "人类无需计数",
+   "disciplines": [
+    "art"
    ]
   },
   {
@@ -96961,6 +98103,32 @@
   }
  ],
  "updates": [
+  {
+   "id": "2026-12d",
+   "date": "2026-12-15",
+   "en": "15 December 2026",
+   "zh": "2026 年 12 月 15 日",
+   "desc_en": "Queued leads that could now be verified, and a week of new research. Varvara & Mar's robots (a needle hunt in a haystack, a visitor count, a machine's daily dreams) and their Seto choir singing about life beside data centres; Linda Dounia Rebeiz's Once Upon a Garden; and the Tellart and Liquid City commissions in Intelligences at AI.Exchange London. New papers cover which entities language models treat as having minds, a queer reading of human–AI relationships, assistants whose model is silently replaced, communities living next to data centres, electronic monitoring in China, robots that sense their own wear, and Claude models in control of simulated robots.",
+   "desc_zh": "此前排队的线索中，有几条现在可以核实了，另加一周的新研究。Varvara & Mar 的机器人（在干草堆里找针、清点观众、每天画一个机器的梦），以及他们请塞托合唱团唱出的数据中心旁的生活；Linda Dounia Rebeiz 的《从前有座花园》；还有 Tellart 与 Liquid City 为伦敦 AI.Exchange《Intelligences》展创作的作品。新论文涉及：语言模型把哪些对象当作有心智的存在、以酷儿视角解读人与 AI 的关系、背后模型被悄悄替换的助手、住在数据中心旁边的社区、中国的电子监管、能感知自身损耗的机器人，以及操控仿真机器人的 Claude 模型。",
+   "works": [
+    "yibo-meng--what-we-see-are-just-data",
+    "zhengyi-cui--night-light-from-data-centers",
+    "rahath-malladi--bodyfutures",
+    "liquid-city--group-chat",
+    "anthropic--helpful-honest-harmless-robots",
+    "atm-mizanur-rahman--living-beneath-the-cloud",
+    "varvara-mar--machine-dreams",
+    "varvara-mar--machine-mind",
+    "rachel-metzgar--mind-and-moral-status-attribution",
+    "pengrui-han--self-awareness-in-frontier-language-models",
+    "tellart--the-player-of-games",
+    "mingjie-bao--whatever-we-are",
+    "zihan-chen--would-you-notice",
+    "varvara-mar--a-needle-in-a-haystack",
+    "linda-dounia-rebeiz--once-upon-a-garden",
+    "varvara-mar--humans-need-not-to-count"
+   ]
+  },
   {
    "id": "2026-12c",
    "date": "2026-12-09",

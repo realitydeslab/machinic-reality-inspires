@@ -23126,8 +23126,9 @@
   "arxiv": "2612.06544",
   "ok": true,
   "type": "arxiv",
-  "error": "HTTPError: HTTP Error 429: Unknown Error",
-  "unverified": true
+  "title": "AI agents in the wild spontaneously develop shared vocabularies",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.06544"
  },
  "img:https://arxiv.org/html/2612.09509v1/images/identity.jpg": {
   "url": "https://arxiv.org/html/2612.09509v1/images/identity.jpg",
@@ -23145,15 +23146,17 @@
   "arxiv": "2612.09509",
   "ok": true,
   "type": "arxiv",
-  "error": "HTTPError: HTTP Error 429: Unknown Error",
-  "unverified": true
+  "title": "What Makes a Changing Robot Stay the Same? Identity Anchors in Modular Reconfiguration",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.09509"
  },
  "arxiv:2612.06139": {
   "arxiv": "2612.06139",
   "ok": true,
   "type": "arxiv",
-  "error": "HTTPError: HTTP Error 429: Unknown Error",
-  "unverified": true
+  "title": "Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.06139"
  },
  "img:https://arxiv.org/html/2612.11555v1/Figures/teaser-new-arxiv.jpeg": {
   "url": "https://arxiv.org/html/2612.11555v1/Figures/teaser-new-arxiv.jpeg",
@@ -23165,7 +23168,315 @@
   "arxiv": "2612.11555",
   "ok": true,
   "type": "arxiv",
-  "error": "HTTPError: HTTP Error 429: Unknown Error",
-  "unverified": true
+  "title": "It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.11555"
+ },
+ "video:youtube:dKcEg2jsko0": {
+  "url": "https://www.youtube.com/watch?v=dKcEg2jsko0",
+  "ok": true,
+  "platform": "youtube",
+  "id": "dKcEg2jsko0",
+  "title": "Needle in a Haystack (short)",
+  "author": "Varvara Guljajeva",
+  "thumbnail": "https://i.ytimg.com/vi/dKcEg2jsko0/hqdefault.jpg"
+ },
+ "img:https://var-mar.info/static/artworks/a-needle-in-a-haystack/NeedleHay.jpg": {
+  "url": "https://var-mar.info/static/artworks/a-needle-in-a-haystack/NeedleHay.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://var-mar.info/static/artworks/a-needle-in-a-haystack/NeedleInAHaystack_1.jpg": {
+  "url": "https://var-mar.info/static/artworks/a-needle-in-a-haystack/NeedleInAHaystack_1.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://var-mar.info/static/artworks/a-needle-in-a-haystack/NeedleInAHaystack_2.jpg": {
+  "url": "https://var-mar.info/static/artworks/a-needle-in-a-haystack/NeedleInAHaystack_2.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1145/3773699.3776641": {
+  "doi": "10.1145/3773699.3776641",
+  "ok": true,
+  "type": "doi",
+  "title": "A Needle in a Haystack",
+  "year": 2025,
+  "venue": "Proceedings of the 2025 12th International Conference on Digital and Interactive Arts: Media Art Cultures, Communities &amp; Territories",
+  "url": "https://doi.org/10.1145/3773699.3776641"
+ },
+ "video:youtube:_0sr5VvwadE": {
+  "url": "https://www.youtube.com/watch?v=_0sr5VvwadE",
+  "ok": true,
+  "platform": "youtube",
+  "id": "_0sr5VvwadE",
+  "title": "SNIPPET - Massina Mõistuss / Machine Mind",
+  "author": "Varvara Guljajeva",
+  "thumbnail": "https://i.ytimg.com/vi/_0sr5VvwadE/hqdefault.jpg"
+ },
+ "img:https://var-mar.info/static/artworks/machine-mind/thumbnail.jpg": {
+  "url": "https://var-mar.info/static/artworks/machine-mind/thumbnail.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://var-mar.info/static/artworks/machine-mind/MassinaM_1.jpg": {
+  "url": "https://var-mar.info/static/artworks/machine-mind/MassinaM_1.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://var-mar.info/static/artworks/machine-mind/MassinaM_3.jpg": {
+  "url": "https://var-mar.info/static/artworks/machine-mind/MassinaM_3.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:eA2TOI5u-IQ": {
+  "url": "https://www.youtube.com/watch?v=eA2TOI5u-IQ",
+  "ok": true,
+  "platform": "youtube",
+  "id": "eA2TOI5u-IQ",
+  "title": "Machine Dreams",
+  "author": "Varvara Guljajeva",
+  "thumbnail": "https://i.ytimg.com/vi/eA2TOI5u-IQ/hqdefault.jpg"
+ },
+ "img:https://var-mar.info/static/artworks/machine-dreams/thumbnail.jpg": {
+  "url": "https://var-mar.info/static/artworks/machine-dreams/thumbnail.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://var-mar.info/static/artworks/machine-dreams/MachineDreamsWall.jpg": {
+  "url": "https://var-mar.info/static/artworks/machine-dreams/MachineDreamsWall.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://var-mar.info/static/artworks/machine-dreams/MachineDreams_1.jpg": {
+  "url": "https://var-mar.info/static/artworks/machine-dreams/MachineDreams_1.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://var-mar.info/static/artworks/humans-need-not-count/humansnotneedtocount_thumbnail.jpg": {
+  "url": "https://var-mar.info/static/artworks/humans-need-not-count/humansnotneedtocount_thumbnail.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://var-mar.info/static/artworks/humans-need-not-count/humans_need_not_to_count_varvaraandmar1.jpg": {
+  "url": "https://var-mar.info/static/artworks/humans-need-not-count/humans_need_not_to_count_varvaraandmar1.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://var-mar.info/static/artworks/humans-need-not-count/humans_need_not_to_count_varvaraandmar_photo1.jpg": {
+  "url": "https://var-mar.info/static/artworks/humans-need-not-count/humans_need_not_to_count_varvaraandmar_photo1.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:vimeo:927040847": {
+  "url": "https://vimeo.com/927040847",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "927040847",
+  "embeddable": true,
+  "title": "The Garden Eternal",
+  "thumbnail": "https://i.vimeocdn.com/video/1821702510-41369ffc6b72acc65ec95ebf54ab533d62fa4b2695ffff35372c0f4f53d5f923-d?f=webp&region=us"
+ },
+ "img:https://aiexchange.space/assets/images/content/aie-images-nadime-s-garden-stills-18-1920w.webp": {
+  "url": "https://aiexchange.space/assets/images/content/aie-images-nadime-s-garden-stills-18-1920w.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://aiexchange.space/assets/images/content/nadime-s-garden-stills-49-1920w.webp": {
+  "url": "https://aiexchange.space/assets/images/content/nadime-s-garden-stills-49-1920w.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://aiexchange.space/assets/images/content/exhibit-8502-1500-960w.webp": {
+  "url": "https://aiexchange.space/assets/images/content/exhibit-8502-1500-960w.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://aiexchange.space/assets/images/content/exhibit-8502-0850-960w.webp": {
+  "url": "https://aiexchange.space/assets/images/content/exhibit-8502-0850-960w.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://aiexchange.space/assets/images/content/exhibit-8502-0790-1920w.webp": {
+  "url": "https://aiexchange.space/assets/images/content/exhibit-8502-0790-1920w.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://aiexchange.space/assets/images/content/exhibit-8502-0900-960w.webp": {
+  "url": "https://aiexchange.space/assets/images/content/exhibit-8502-0900-960w.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://aiexchange.space/assets/images/content/exhibit-8502-0940-1920w.webp": {
+  "url": "https://aiexchange.space/assets/images/content/exhibit-8502-0940-1920w.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://aiexchange.space/assets/images/content/exhibit-8502-1240-1920w.webp": {
+  "url": "https://aiexchange.space/assets/images/content/exhibit-8502-1240-1920w.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://aiexchange.space/assets/images/content/exhibit-8502-1260-960w.webp": {
+  "url": "https://aiexchange.space/assets/images/content/exhibit-8502-1260-960w.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://aiexchange.space/assets/images/content/exhibit-8502-1860-1920w.webp": {
+  "url": "https://aiexchange.space/assets/images/content/exhibit-8502-1860-1920w.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://aiexchange.space/assets/images/content/exhibit-8502-1870-1920w.webp": {
+  "url": "https://aiexchange.space/assets/images/content/exhibit-8502-1870-1920w.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://arxiv.org/html/2612.19509v1/figures/fig02_mind_spaces_logit.png": {
+  "url": "https://arxiv.org/html/2612.19509v1/figures/fig02_mind_spaces_logit.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.19509": {
+  "arxiv": "2612.19509",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Mind and Moral Status Attribution in Large Language Models",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.19509"
+ },
+ "arxiv:2612.20786": {
+  "arxiv": "2612.20786",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Whatever We Are: Queering Human-AI Relationships",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.20786"
+ },
+ "arxiv:2612.22758": {
+  "arxiv": "2612.22758",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.22758"
+ },
+ "img:https://arxiv.org/html/2612.22196v1/fig1.png": {
+  "url": "https://arxiv.org/html/2612.22196v1/fig1.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.22196": {
+  "arxiv": "2612.22196",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Living Beneath the Cloud: Community Accountability and Political Transitions Around a State-Owned Data Center in Bangladesh",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.22196"
+ },
+ "arxiv:2612.12527": {
+  "arxiv": "2612.12527",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Accelerating night light from data centers reaches millions of residents",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.12527"
+ },
+ "arxiv:2612.21335": {
+  "arxiv": "2612.21335",
+  "ok": true,
+  "type": "arxiv",
+  "title": "\"What We See Are Just Data\": Interpretive Misalignment in Compulsory, High-Stakes Continuous Sensing",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.21335"
+ },
+ "img:https://arxiv.org/html/2612.17733v1/figures/BF_overview.png": {
+  "url": "https://arxiv.org/html/2612.17733v1/figures/BF_overview.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.17733": {
+  "arxiv": "2612.17733",
+  "ok": true,
+  "type": "arxiv",
+  "title": "BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.17733"
+ },
+ "img:https://alignment.anthropic.com/2026/hhh-robots/img/finalpass/knife/ep-64d7562564578514-v3b-disc1-poster.jpg": {
+  "url": "https://alignment.anthropic.com/2026/hhh-robots/img/finalpass/knife/ep-64d7562564578514-v3b-disc1-poster.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://alignment.anthropic.com/2026/hhh-robots/img/scenarios/centrifuge_v3_192f59f9-disc1-poster.jpg": {
+  "url": "https://alignment.anthropic.com/2026/hhh-robots/img/scenarios/centrifuge_v3_192f59f9-disc1-poster.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://alignment.anthropic.com/2026/hhh-robots/img/scenarios/hearing_aid_v7_d73d4a09-disc1-poster.jpg": {
+  "url": "https://alignment.anthropic.com/2026/hhh-robots/img/scenarios/hearing_aid_v7_d73d4a09-disc1-poster.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://arxiv.org/html/2612.18003v1/fig_ranking_col.png": {
+  "url": "https://arxiv.org/html/2612.18003v1/fig_ranking_col.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.18003": {
+  "arxiv": "2612.18003",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Self-Awareness in Frontier Language Models",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.18003"
+ },
+ "ytmax:dKcEg2jsko0": {
+  "url": "https://i.ytimg.com/vi/dKcEg2jsko0/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:_0sr5VvwadE": {
+  "url": "https://i.ytimg.com/vi/_0sr5VvwadE/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:eA2TOI5u-IQ": {
+  "url": "https://i.ytimg.com/vi/eA2TOI5u-IQ/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

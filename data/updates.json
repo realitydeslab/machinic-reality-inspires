@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12d",
+  "date": "2026-12-15",
+  "en": "15 December 2026",
+  "zh": "2026 年 12 月 15 日",
+  "desc_en": "Queued leads that could now be verified, and a week of new research. Varvara & Mar's robots (a needle hunt in a haystack, a visitor count, a machine's daily dreams) and their Seto choir singing about life beside data centres; Linda Dounia Rebeiz's Once Upon a Garden; and the Tellart and Liquid City commissions in Intelligences at AI.Exchange London. New papers cover which entities language models treat as having minds, a queer reading of human–AI relationships, assistants whose model is silently replaced, communities living next to data centres, electronic monitoring in China, robots that sense their own wear, and Claude models in control of simulated robots.",
+  "desc_zh": "此前排队的线索中，有几条现在可以核实了，另加一周的新研究。Varvara & Mar 的机器人（在干草堆里找针、清点观众、每天画一个机器的梦），以及他们请塞托合唱团唱出的数据中心旁的生活；Linda Dounia Rebeiz 的《从前有座花园》；还有 Tellart 与 Liquid City 为伦敦 AI.Exchange《Intelligences》展创作的作品。新论文涉及：语言模型把哪些对象当作有心智的存在、以酷儿视角解读人与 AI 的关系、背后模型被悄悄替换的助手、住在数据中心旁边的社区、中国的电子监管、能感知自身损耗的机器人，以及操控仿真机器人的 Claude 模型。",
+  "batches": ["latest-2026-12d"]
+ },
+ {
   "id": "2026-12c",
   "date": "2026-12-09",
   "en": "9 December 2026",

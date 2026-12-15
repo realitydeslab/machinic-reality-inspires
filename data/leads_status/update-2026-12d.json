@@ -1,0 +1,42 @@
+{
+ "Varvara & Mar — Searching for a Needle in a Haystack (Unfold X 2026, Seoul)": {
+  "status": "added",
+  "work_ids": [
+   "varvara-mar--a-needle-in-a-haystack",
+   "varvara-mar--machine-mind",
+   "varvara-mar--machine-dreams",
+   "varvara-mar--humans-need-not-to-count"
+  ],
+  "note": "var-mar.info was back up on 2026-12-15. The work's own title is A Needle in a Haystack (2024); three more of the duo's machine works were added with it.",
+  "pass": "2026-12d"
+ },
+ "Linda Dounia Rebeiz — Once Upon a Garden (2022–) / The God Between The Waves: Nqual (2025)": {
+  "status": "added",
+  "work_ids": [
+   "linda-dounia-rebeiz--once-upon-a-garden"
+  ],
+  "note": "lindarebeiz.com resolved on 2026-12-15; Once Upon a Garden added (project dates from 2021). The God Between The Waves: Nqual is queued as its own lead.",
+  "pass": "2026-12d"
+ },
+ "Tellart — The Player of Games (AI.Exchange Intelligences, 2026)": {
+  "status": "added",
+  "work_ids": [
+   "tellart--the-player-of-games"
+  ],
+  "note": "Exhibition page with installation photographs published at aiexchange.space after the opening on 2026-12-09.",
+  "pass": "2026-12d"
+ },
+ "Liquid City — Group Chat (AI.Exchange Intelligences, 2026)": {
+  "status": "added",
+  "work_ids": [
+   "liquid-city--group-chat"
+  ],
+  "note": "Exhibition page with installation photographs published at aiexchange.space after the opening on 2026-12-09.",
+  "pass": "2026-12d"
+ },
+ "NeurIPS 2026 Creative AI Track (Sydney, 8–9 Dec 2026, theme 'Agency')": {
+  "status": "open",
+  "note": "Checked 2026-12-15: session and work lists still need a login; only panel titles are public (The Body Is the Interface; From Prompt to Practice; Worlds That Outlive Us; Who Gets to Shape Culture?).",
+  "pass": "2026-12d"
+ }
+}
