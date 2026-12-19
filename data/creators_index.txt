@@ -8,6 +8,7 @@ adam-bhala-lough | Adam Bhala Lough | 1 works
 adam-harvey | Adam Harvey | 5 works
 addie-wagenknecht | Addie Wagenknecht | 2 works
 adrian-chen | Adrian Chen | 1 works
+adrian-de-wynter | Adrian de Wynter | 1 works
 adrian-mackenzie | Adrian Mackenzie | 1 works
 agnieszka-kurant | Agnieszka Kurant | 2 works
 agnieszka-pilat | Agnieszka Pilat | 1 works
@@ -34,6 +35,7 @@ amelie-knecht | Amelie Knecht | 1 works
 american-artist | American Artist | 1 works
 amy-alexander | Amy Alexander | 1 works
 amy-karle | Amy Karle | 1 works
+an-jungju-jun-sojung | An Jungju & Jun Sojung | 1 works
 andon-labs | Andon Labs | 1 works
 andreas-refsgaard | Andreas Refsgaard | 1 works
 andrew-norman-wilson | Andrew Norman Wilson | 2 works
@@ -44,11 +46,12 @@ angela-neubauer | Angela Neubauer | 1 works
 angie-abdilla | Angie Abdilla | 1 works
 anicka-yi | Anicka Yi | 2 works
 anil-seth | Anil Seth | 1 works
+anna-b-stephenson | Anna B. Stephenson | 1 works
 anna-hollis | Anna Hollis | 1 works
 anna-munster | Anna Munster | 1 works
 anna-ridler | Anna Ridler | 4 works
 annie-dorsen | Annie Dorsen | 3 works
-anthropic | Anthropic | 19 works
+anthropic | Anthropic | 22 works
 antigoni-tsagkaropoulou | Antigoni Tsagkaropoulou | 1 works
 anton-pidkuiko | Anton Pidkuiko | 1 works
 antonio-casilli | Antonio Casilli | 1 works
@@ -76,6 +79,7 @@ benjamin-maus | Benjamin Maus | 1 works
 berg | BERG | 1 works
 bernd-hopfengaertner | Bernd Hopfengärtner | 1 works
 betti-marenko | Betti Marenko | 1 works
+bianca-censori | Bianca Censori | 1 works
 bill-posters | Bill Posters | 1 works
 bill-t-jones | Bill T. Jones | 1 works
 bill-vorn | Bill Vorn | 5 works
@@ -150,6 +154,7 @@ dan-chen | Dan Chen | 1 works
 dan-jurafsky | Dan Jurafsky | 1 works
 dan-xu | Dan Xu | 1 works
 dani-clode | Dani Clode | 1 works
+danica-dillion | Danica Dillion | 1 works
 daniel-coppen | Daniel Coppen | 4 works
 daniel-heiss-marc-schutze | Daniel Heiss & Marc Schütze | 1 works
 daniel-howe | Daniel Howe | 1 works
@@ -371,6 +376,7 @@ joseph-weizenbaum | Joseph Weizenbaum | 2 works
 joseph-wilk | Joseph Wilk | 1 works
 josh-begley | Josh Begley | 1 works
 josh-bongard | Josh Bongard | 3 works
+joshua-z-stadlan | Joshua Z. Stadlan | 1 works
 joy-buolamwini | Joy Buolamwini | 3 works
 jules-laplace | Jules LaPlace | 1 works
 julia-nueno-guitart | Júlia Nueno Guitart | 1 works
@@ -432,6 +438,7 @@ kyle-mcdonald | Kyle McDonald | 8 works
 la-raeven | L.A. Raeven | 1 works
 laetitia-sonami | Laetitia Sonami | 1 works
 lam-pok-yin | Lam Pok Yin | 1 works
+lamogha-chiazor | Lamogha Chiazor | 1 works
 lancel-maat | Lancel & Maat | 1 works
 lau-wai | Lau Wai | 2 works
 laura-kikauka | Laura Kikauka | 1 works
@@ -631,7 +638,7 @@ pengrui-han | Pengrui Han | 1 works
 peter-paul-verbeek | Peter-Paul Verbeek | 1 works
 peter-sillen | Peter Sillen | 1 works
 peterskapelle-lucerne-hslu | Peterskapelle Lucerne & HSLU Immersive Realities Research Lab | 1 works
-petra-gemeinboeck | Petra Gemeinboeck | 2 works
+petra-gemeinboeck | Petra Gemeinboeck | 3 works
 phil-d-hall | Phil D. Hall | 1 works
 philip-beesley | Philip Beesley | 1 works
 philip-van-allen | Philip van Allen | 1 works
@@ -669,6 +676,7 @@ rashaad-newsome | Rashaad Newsome | 1 works
 ratchapoom-boonbunchachoke | Ratchapoom Boonbunchachoke | 1 works
 rebecca-fiebrink | Rebecca Fiebrink | 1 works
 rebecca-horn | Rebecca Horn | 2 works
+rebecca-ramnauth | Rebecca Ramnauth | 1 works
 renwen-zhang | Renwen Zhang | 1 works
 renwu | Renwu magazine | 1 works
 rethink-priorities | Rethink Priorities | 1 works
@@ -679,7 +687,7 @@ richard-mosse | Richard Mosse | 1 works
 ridley-scott | Ridley Scott | 1 works
 rik-lander | Rik Lander | 1 works
 rimini-protokoll | Rimini Protokoll | 1 works
-rob-saunders | Rob Saunders | 2 works
+rob-saunders | Rob Saunders | 3 works
 robert-breer | Robert Breer | 1 works
 robert-long | Robert Long | 5 works
 robert-schnuell | Robert Schnüll | 1 works
@@ -732,6 +740,7 @@ shalini-kantayya | Shalini Kantayya | 1 works
 shannon-vallor | Shannon Vallor | 1 works
 shavonne-wong | Shavonne Wong | 1 works
 shelley-eshkar | Shelley Eshkar | 2 works
+shengyu-guo | Shengyu Guo | 1 works
 sherry-turkle | Sherry Turkle | 1 works
 shin-hanagata | Shin Hanagata | 1 works
 shing-tat-chung | Shing Tat Chung | 1 works
@@ -761,7 +770,7 @@ sony | Sony | 2 works
 sougwen-chung | Sougwen Chung | 4 works
 spela-petric | Špela Petrič | 1 works
 spike-jonze | Spike Jonze | 1 works
-sputniko | Sputniko! (Hiromi Ozaki) | 1 works
+sputniko | Sputniko! (Hiromi Ozaki) | 2 works
 squarepusher | Squarepusher | 1 works
 stahl-stenslie | Stahl Stenslie | 1 works
 stanislaw-lem | Stanisław Lem | 1 works
@@ -823,8 +832,10 @@ tom-ziemke | Tom Ziemke | 1 works
 tomas-laurenzo | Tomás Laurenzo | 2 works
 tomas-van-houtryve | Tomas van Houtryve | 1 works
 tomasz-hollanek | Tomasz Hollanek | 1 works
+tomer-karmazin | Tomer Karmazin | 1 works
 tomo-kihara | Tomo Kihara | 2 works
 tore-knudsen | Tore Knudsen | 1 works
+transluce | Transluce | 1 works
 trevor-paglen | Trevor Paglen | 13 works
 tyler-funk | Tyler Funk | 1 works
 ubermorgen | UBERMORGEN | 1 works
@@ -839,7 +850,7 @@ valen-tagliabue | Valen Tagliabue | 1 works
 valentin-hofmann | Valentin Hofmann | 1 works
 valentino-braitenberg | Valentino Braitenberg | 1 works
 valerie-veatch | Valerie Veatch | 1 works
-varvara-mar | Varvara & Mar | 4 works
+varvara-mar | Varvara & Mar | 6 works
 veneta-androva | Veneta Androva | 1 works
 verena-friedrich | Verena Friedrich | 1 works
 victor-wong | Victor Wong | 1 works
@@ -899,4 +910,5 @@ zhengyi-cui | Zhengyi Cui | 1 works
 zihan-chen | Zihan Chen | 1 works
 zimoun | Zimoun | 1 works
 zju-usslab | USSLAB, Zhejiang University | 1 works
+zoe-stanley | Zoe Stanley | 1 works
 zoran-srdic-janezic | Zoran Srdić Janežič | 1 works

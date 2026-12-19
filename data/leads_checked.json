@@ -1766,6 +1766,67 @@
   "note": "Exhibition page with installation photographs published at aiexchange.space after the opening on 2026-12-09."
  },
  {
+  "name": "Varvara & Mar — Dream Painter (2021) / Keep Smiling (2022)",
+  "why": "Dream Painter: a robot paints visitors' spoken dreams; Keep Smiling: emotion detection and work. Both have project pages on var-mar.info; not researched in this pass.",
+  "link": "https://var-mar.info/dream-painter/",
+  "found_via": "varvara-mar",
+  "status": "covered",
+  "batch": "latest-2026-12d",
+  "work_ids": [
+   "varvara-mar--dream-painter",
+   "varvara-mar--keep-smiling"
+  ],
+  "note": "Both project pages on var-mar.info read on 2026-12-19; papers verified at Crossref (ACM Multimedia 2022, xCoAx 2022)."
+ },
+ {
+  "name": "Lamogha Chiazor, Jasmina Gajcin, Elizabeth Daly — Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks (arXiv 2612.19277)",
+  "why": "Agent networks that rehabilitate a misbehaving member instead of excluding it; a machine-to-machine take on restorative justice.",
+  "link": "https://arxiv.org/abs/2612.19277",
+  "found_via": "seed",
+  "status": "covered",
+  "batch": "latest-2026-12d",
+  "work_ids": [
+   "lamogha-chiazor--restorative-swarming"
+  ],
+  "note": "Extended version of an AAAI-27 paper; added 2026-12-19."
+ },
+ {
+  "name": "Transluce — Mental Health Behavior Report (arXiv 2612.17403)",
+  "why": "Audit of how language models behave in mental-health conversations (Daniel D. Johnson, Sarah Schwettmann and colleagues).",
+  "link": "https://arxiv.org/abs/2612.17403",
+  "found_via": "seed",
+  "status": "covered",
+  "batch": "latest-2026-12d",
+  "work_ids": [
+   "transluce--mental-health-behavior-report"
+  ],
+  "note": "Report read on arXiv 2026-12-19 and added."
+ },
+ {
+  "name": "Anthropic — The political economy of multi-agent governance (9 Dec 2026)",
+  "why": "Research post on how populations of AI agents might be governed; check whether it reflects on agent societies or is policy only.",
+  "link": "https://www.anthropic.com/research/multi-agent-governance",
+  "found_via": "anthropic",
+  "status": "covered",
+  "batch": "latest-2026-12d",
+  "work_ids": [
+   "anthropic--political-economy-of-multi-agent-governance"
+  ],
+  "note": "Read 2026-12-19: documents collective failures observed in real agent teams, not policy only; added."
+ },
+ {
+  "name": "Anthropic Institute — Your thoughts on AI, 2026 (10 Dec 2026)",
+  "why": "Public survey of how people think and feel about AI; possible entry on public relations to machines.",
+  "link": "https://institute.anthropic.com/your-thoughts-on-ai",
+  "found_via": "anthropic",
+  "status": "covered",
+  "batch": "latest-2026-12d",
+  "work_ids": [
+   "anthropic--your-thoughts-on-ai-2026"
+  ],
+  "note": "Overview and analysis pages read 2026-12-19; added."
+ },
+ {
   "name": "Tomás Laurenzo — Memoirs of the Blind (2018)",
   "why": "Installation that captures and shows visitors only when the face detector sees their eyes closed; in the machine-vision database; laurenzo.net/projects/memoirs-of-the-blind/.",
   "link": "https://laurenzo.net/projects/memoirs-of-the-blind/",

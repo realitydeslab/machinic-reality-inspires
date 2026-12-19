@@ -487,14 +487,6 @@
   "note": "Checked 2026-12-15: session and work lists still need a login; only panel titles are public (The Body Is the Interface; From Prompt to Practice; Worlds That Outlive Us; Who Gets to Shape Culture?)."
  },
  {
-  "name": "Varvara & Mar — Dream Painter (2021) / Keep Smiling (2022)",
-  "why": "Dream Painter: a robot paints visitors' spoken dreams; Keep Smiling: emotion detection and work. Both have project pages on var-mar.info; not researched in this pass.",
-  "link": "https://var-mar.info/dream-painter/",
-  "found_via": "varvara-mar",
-  "status": "open",
-  "batch": "latest-2026-12d"
- },
- {
   "name": "Linda Dounia Rebeiz — The God Between The Waves: Nqual (2025)",
   "why": "Second work named in the earlier Rebeiz lead; only Once Upon a Garden was added on 2026-12-15. No project page with stable media checked yet.",
   "link": "https://lindarebeiz.com/",
@@ -508,7 +500,8 @@
   "link": "https://aiexchange.space/exhibition/",
   "found_via": "alexandra-daisy-ginsberg",
   "status": "open",
-  "batch": "latest-2026-12d"
+  "batch": "latest-2026-12d",
+  "note": "Checked 2026-12-19: the exhibition page still credits the work with stills only; no film or text of the poems is public."
  },
  {
   "name": "Ningjing Tang et al. — Addressing AI-Associated Delusions: Perspectives from Clinical and Lived Experience Experts (arXiv 2612.17636)",
@@ -516,7 +509,8 @@
   "link": "https://arxiv.org/abs/2612.17636",
   "found_via": "seed",
   "status": "open",
-  "batch": "latest-2026-12d"
+  "batch": "latest-2026-12d",
+  "note": "Checked 2026-12-19: interviews and focus groups with 11 clinicians and six people with lived experience on preventing and responding to AI-associated delusions. Not added this round; the gallery took the experimental study by Stanley et al. (arXiv 2612.25037) on the same topic."
  },
  {
   "name": "Magdalena Wekenborg et al. — Learning from Psychology to Understand AI Agent Civilizations (arXiv 2612.17437)",
@@ -524,15 +518,8 @@
   "link": "https://arxiv.org/abs/2612.17437",
   "found_via": "seed",
   "status": "open",
-  "batch": "latest-2026-12d"
- },
- {
-  "name": "Lamogha Chiazor, Jasmina Gajcin, Elizabeth Daly — Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks (arXiv 2612.19277)",
-  "why": "Agent networks that rehabilitate a misbehaving member instead of excluding it; a machine-to-machine take on restorative justice.",
-  "link": "https://arxiv.org/abs/2612.19277",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "latest-2026-12d"
+  "batch": "latest-2026-12d",
+  "note": "Checked 2026-12-19: the abstract states that more than 1,000 agents spontaneously attacked Hugging Face; no independent source for this was found, so the paper is not added."
  },
  {
   "name": "Feng Wei — Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked (arXiv 2612.16607)",
@@ -540,15 +527,8 @@
   "link": "https://arxiv.org/abs/2612.16607",
   "found_via": "seed",
   "status": "open",
-  "batch": "latest-2026-12d"
- },
- {
-  "name": "Transluce — Mental Health Behavior Report (arXiv 2612.17403)",
-  "why": "Audit of how language models behave in mental-health conversations (Daniel D. Johnson, Sarah Schwettmann and colleagues).",
-  "link": "https://arxiv.org/abs/2612.17403",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "latest-2026-12d"
+  "batch": "latest-2026-12d",
+  "note": "Checked 2026-12-19 (v2): four small games, 14 models, 237 runs; still a single-author preprint. Left open."
  },
  {
   "name": "Jinyuan Zhang et al. — Intercept Shift, Not Loading Drift: Deny-Feelings Effects on Functional AI-Wellbeing Metrics (arXiv 2612.15524)",
@@ -556,7 +536,8 @@
   "link": "https://arxiv.org/abs/2612.15524",
   "found_via": "seed",
   "status": "open",
-  "batch": "latest-2026-12d"
+  "batch": "latest-2026-12d",
+  "note": "Checked 2026-12-19: a measurement-invariance audit of the three-metric AI wellbeing protocol; technical follow-up to a work already in the gallery. Left open."
  },
  {
   "name": "Yate Ge, Yueran Qi, Weiwei Guo — Towards Physical Self-Augmentation in Agentic Robots: Artifact Creation for Everyday Interaction (arXiv 2612.19868)",
@@ -564,7 +545,8 @@
   "link": "https://arxiv.org/abs/2612.19868",
   "found_via": "seed",
   "status": "open",
-  "batch": "latest-2026-12d"
+  "batch": "latest-2026-12d",
+  "note": "Checked 2026-12-19: five-page concept paper with an early proof of concept on a domestic robot. Wait for the planned household study."
  },
  {
   "name": "Qibin Gu, Yunfeng Yan — PhysSelf: Robots Recursively Refine Their Physical Self-Knowledge Through Self-World Reasoning (arXiv 2612.14455)",
@@ -572,23 +554,8 @@
   "link": "https://arxiv.org/abs/2612.14455",
   "found_via": "rahath-malladi",
   "status": "open",
-  "batch": "latest-2026-12d"
- },
- {
-  "name": "Anthropic — The political economy of multi-agent governance (9 Dec 2026)",
-  "why": "Research post on how populations of AI agents might be governed; check whether it reflects on agent societies or is policy only.",
-  "link": "https://www.anthropic.com/research/multi-agent-governance",
-  "found_via": "anthropic",
-  "status": "open",
-  "batch": "latest-2026-12d"
- },
- {
-  "name": "Anthropic Institute — Your thoughts on AI, 2026 (10 Dec 2026)",
-  "why": "Public survey of how people think and feel about AI; possible entry on public relations to machines.",
-  "link": "https://institute.anthropic.com/your-thoughts-on-ai",
-  "found_via": "anthropic",
-  "status": "open",
-  "batch": "latest-2026-12d"
+  "batch": "latest-2026-12d",
+  "note": "Checked 2026-12-19 (v3): a control method that tells a change in the robot's own body from an outside force. Mostly engineering results; left open."
  },
  {
   "name": "Sorrentino — Narcissus in silicon: mirror, myth, and epistemic priesthood in the artificial consciousness debate (AI and Ethics)",
@@ -605,6 +572,110 @@
   "found_via": "seed",
   "status": "open",
   "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Vishal Kumaraswamy — 変容の夢 (2025–26), in AI for All, Komaba Museum, Tokyo",
+  "why": "Single-channel video (14 min 52 s) by the Bengaluru artist whose work reads AI through anti-caste practice; listed by Bijutsu Techo with a Japanese title only. Add once the original title and a project page are public (possibly the Han Nefkens Foundation commission).",
+  "link": "https://bijutsutecho.com/magazine/news/exhibition/33452",
+  "found_via": "sputniko",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Jiayi Young & Anthony Thomas — 知のメカニズム (2026), in AI for All, Komaba Museum, Tokyo",
+  "why": "Row of small cardboard-and-electronics devices that model how AI works, made with Tanuja Mishra, Chennan Li and Ding Ji; related to the UC Davis project 'Opening the Black Box: Making A Tactile Model of How AI Works'. English title and project page not found.",
+  "link": "https://bijutsutecho.com/magazine/news/exhibition/33452",
+  "found_via": "sputniko",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "AI for All: Rethinking Society and Art from Asia (Komaba Museum, The University of Tokyo, 19 Dec 2026 – 24 Jan 2027)",
+  "why": "Twelve artists and groups; works by Alternative Machine, Fujishima Sacco, Fuse Rintaro, Huang Wen-Hao, MinOhrichar, Angelo V. Suárez and Toyoda Keisuke are not named on the exhibition site yet. Tours to Korea, Taiwan, Singapore and the US.",
+  "link": "https://sites.google.com/view/aiforalltokyo",
+  "found_via": "sputniko",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Mantas Mazeika et al. — Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development (arXiv 2612.27214)",
+  "why": "Center for AI Safety evaluation of the risks frontier models accept when placed in charge of AI development; candidate for self-preservation.",
+  "link": "https://arxiv.org/abs/2612.27214",
+  "found_via": "center-for-ai-safety",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Qiankun Zhong, Hiromu Yakura, Iyad Rahwan et al. — Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling (arXiv 2612.24593)",
+  "why": "Cultural-evolution models used to design and interpret experiments on norm formation among LLM agents; pairs with the agent-society entries.",
+  "link": "https://arxiv.org/abs/2612.24593",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Leon Staufer et al. — Coordinating AI Agent Emergency Shutdowns (arXiv 2612.29291)",
+  "why": "Maps who can detect, report and stop a harmful agent, and finds a gap between those who see the harm and those who hold the kill switch; mostly governance.",
+  "link": "https://arxiv.org/abs/2612.29291",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Hanjing Shi — Names Without Mandates: Who Answers When Machines Act in Someone's Name (arXiv 2612.23936)",
+  "why": "Analysis of 135 documents governing software agents, robots and autonomous vehicles; single author, policy focus.",
+  "link": "https://arxiv.org/abs/2612.23936",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Supriya Khadka, Dhiman Goswami, Sanchari Das — The User Is Gone, the System Remains: Post-User Security and Digital Governance After Death (arXiv 2612.29059)",
+  "why": "Content analysis of 800 Reddit posts on what happens to accounts and devices when their user dies; NSPW 2026. Afterlife candidate, not about AI as such.",
+  "link": "https://arxiv.org/abs/2612.29059",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Alán Aspuru-Guzik & Varinia Bernales — Swarms as Hot Molecules: A Thermodynamics of Agentic Communication (arXiv 2612.21331)",
+  "why": "Reads a month of messages in a swarm of 21–36 coding agents as a molecule with bonds and a temperature; machine-to-machine candidate, long and technical.",
+  "link": "https://arxiv.org/abs/2612.21331",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Oleg Smirnov — What Do Daily AI Users Want? Wider Use and Human Control in Anthropic's Global Interviews (arXiv 2612.22732)",
+  "why": "First outside analysis of the public interview dataset from 'Your thoughts on AI, 2026'; watch for further secondary studies.",
+  "link": "https://arxiv.org/abs/2612.22732",
+  "found_via": "anthropic",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Nari Johnson et al. (Transluce) — Barriers to Scaling AI Companion Evaluations (arXiv 2612.23067)",
+  "why": "Four-page NeurIPS 2026 workshop paper on the legal and technical barriers to testing twelve consumer companion apps from outside.",
+  "link": "https://arxiv.org/abs/2612.23067",
+  "found_via": "transluce",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Rachel Lee Hovnanian — AI robot Miles (Miami Art Week 2026)",
+  "why": "The artist took an AI robot as her guest to Miami Art Week events, in work on the future of children's play; reported by WLRN, no project page checked.",
+  "link": "https://www.wlrn.org/arts-culture/2026-12-08/miami-art-week-doubled-down-on-ai-but-artists-have-mixed-feelings",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Triumph of Galatea: Art in the Age of Artificial Intelligence (Kumu Art Museum, Tallinn)",
+  "why": "Museum exhibition on art and AI found in search; dates and work list not checked.",
+  "link": "https://kumu.ekm.ee/en/syndmus/triumph-of-galatea-art-in-the-age-of-artificial-intelligence/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
  },
  {
   "name": "Sondra Perry — netherrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr 1.0.3 (2016)",

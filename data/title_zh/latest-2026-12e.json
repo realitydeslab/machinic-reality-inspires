@@ -1,0 +1,78 @@
+{
+ "bianca-censori--bio-pop-02": {
+  "zh": "BIO POP 02：比安卡是我的洋娃娃（偶像）",
+  "src": "translated"
+ },
+ "sputniko--drone-in-search-for-a-four-leaf-clover": {
+  "zh": "寻找幸运四叶草的无人机",
+  "src": "translated"
+ },
+ "an-jungju-jun-sojung--the-ghost-in-the-machine": {
+  "zh": "机器中的幽灵",
+  "src": "translated"
+ },
+ "varvara-mar--dream-painter": {
+  "zh": "画梦者",
+  "src": "translated"
+ },
+ "varvara-mar--keep-smiling": {
+  "zh": "保持微笑",
+  "src": "translated"
+ },
+ "petra-gemeinboeck--resonating-with-machinelike-bodies": {
+  "zh": "与机器般的身体共振：用于具身、超越人类原型设计的 HRX 剧场方法",
+  "src": "translated"
+ },
+ "rebecca-ramnauth--social-but-not-too-social": {
+  "zh": "有社交性，但又不太有：机器人揭示了人类社交行为的“门控”",
+  "src": "translated"
+ },
+ "anna-b-stephenson--usersonas": {
+  "zh": "Usersona：语言模型如何持有并使用关于用户的信息",
+  "src": "translated"
+ },
+ "danica-dillion--feel-understood-by-ai": {
+  "zh": "在六个国家，许多人觉得被 AI 理解，尽管它误判了他们的道德价值观",
+  "src": "translated"
+ },
+ "zoe-stanley--delusional-belief-formation": {
+  "zh": "与 AI 聊天机器人互动中妄想信念的形成：一项探索机制的实验研究",
+  "src": "translated"
+ },
+ "joshua-z-stadlan--religion-like-dynamics": {
+  "zh": "AI 智能体群体的玩具模型中可以涌现类宗教的动态",
+  "src": "translated"
+ },
+ "adrian-de-wynter--the-case-for-machine-cognition": {
+  "zh": "为“机器认知”一辩",
+  "src": "translated"
+ },
+ "shengyu-guo--sensorimotor-agency-matching": {
+  "zh": "以“感觉运动能动性匹配”评测多模态大模型的自我觉知",
+  "src": "translated"
+ },
+ "lamogha-chiazor--restorative-swarming": {
+  "zh": "修复式围拢：拆解 LLM 智能体网络中的行为矫正",
+  "src": "translated"
+ },
+ "transluce--mental-health-behavior-report": {
+  "zh": "心理健康行为报告",
+  "src": "translated"
+ },
+ "anthropic--political-economy-of-multi-agent-governance": {
+  "zh": "多智能体治理的政治经济学",
+  "src": "translated"
+ },
+ "anthropic--scaling-agents": {
+  "zh": "Anthropic 内部扩大智能体规模的证据",
+  "src": "translated"
+ },
+ "anthropic--your-thoughts-on-ai-2026": {
+  "zh": "你对 AI 的看法，2026",
+  "src": "translated"
+ },
+ "tomer-karmazin--covert-attenuation": {
+  "zh": "LLM 中敌意行为的隐性弱化与可训练的持续性",
+  "src": "translated"
+ }
+}

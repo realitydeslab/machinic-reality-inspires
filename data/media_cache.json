@@ -23478,5 +23478,303 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "img:https://www.artnews.com/wp-content/uploads/2026/12/bianca-censori.jpg": {
+  "url": "https://www.artnews.com/wp-content/uploads/2026/12/bianca-censori.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://www.artnews.com/wp-content/uploads/2026/12/image00001.jpeg": {
+  "url": "https://www.artnews.com/wp-content/uploads/2026/12/image00001.jpeg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://images.squarespace-cdn.com/content/v1/65e7176a61627736e02f6c4a/1722873068077-E5ZMBS7E6XAJIIJQG5LK/Drone+in+Search+for+a+Four-Leaf+Clover+Sputniko%21+1.png": {
+  "url": "https://images.squarespace-cdn.com/content/v1/65e7176a61627736e02f6c4a/1722873068077-E5ZMBS7E6XAJIIJQG5LK/Drone+in+Search+for+a+Four-Leaf+Clover+Sputniko%21+1.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://images.squarespace-cdn.com/content/v1/65e7176a61627736e02f6c4a/1722873065173-7SCN7E7SBNDTF0H0VLSJ/Drone+in+Search+for+a+Four-Leaf+Clover+Sputniko%21+2.jpeg": {
+  "url": "https://images.squarespace-cdn.com/content/v1/65e7176a61627736e02f6c4a/1722873065173-7SCN7E7SBNDTF0H0VLSJ/Drone+in+Search+for+a+Four-Leaf+Clover+Sputniko%21+2.jpeg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://i0.wp.com/kotaronukaga.com/wp-content/uploads/2025/06/idaf25_sputniko_drone_in_search_for_a_four-leaf_clover-1536x864-1.jpg": {
+  "url": "https://i0.wp.com/kotaronukaga.com/wp-content/uploads/2025/06/idaf25_sputniko_drone_in_search_for_a_four-leaf_clover-1536x864-1.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:youtube:UMHD9WJM0DI": {
+  "url": "https://www.youtube.com/watch?v=UMHD9WJM0DI",
+  "ok": true,
+  "platform": "youtube",
+  "id": "UMHD9WJM0DI",
+  "title": "《국립현대미술관 다원예술 2021: 멀티버스》 안정주/전소정 작가 인터뷰 영상",
+  "author": "국립현대미술관 MMCA",
+  "thumbnail": "https://i.ytimg.com/vi/UMHD9WJM0DI/hqdefault.jpg"
+ },
+ "img:https://bt.imgix.net/magazine/33452/main/1796975239132_06bac9c9968b66f83646325966bd3206.jpg": {
+  "url": "https://bt.imgix.net/magazine/33452/main/1796975239132_06bac9c9968b66f83646325966bd3206.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:QngWQeS93gc": {
+  "url": "https://www.youtube.com/watch?v=QngWQeS93gc",
+  "ok": true,
+  "platform": "youtube",
+  "id": "QngWQeS93gc",
+  "title": "Dream Painter",
+  "author": "Varvara Guljajeva",
+  "thumbnail": "https://i.ytimg.com/vi/QngWQeS93gc/hqdefault.jpg"
+ },
+ "img:https://var-mar.info/static/artworks/dream-painter/DreamPainter.jpg": {
+  "url": "https://var-mar.info/static/artworks/dream-painter/DreamPainter.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://var-mar.info/static/artworks/dream-painter/DreamPainter3_Tabakalera.jpg": {
+  "url": "https://var-mar.info/static/artworks/dream-painter/DreamPainter3_Tabakalera.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://var-mar.info/static/artworks/dream-painter/DreamPainter2_Tabakalera.jpg": {
+  "url": "https://var-mar.info/static/artworks/dream-painter/DreamPainter2_Tabakalera.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1145/3503161.3549976": {
+  "doi": "10.1145/3503161.3549976",
+  "ok": true,
+  "type": "doi",
+  "title": "Dream Painter: An Interactive Art Installation Bridging Audience Interaction, Robotics, and Creative AI",
+  "year": 2022,
+  "venue": "Proceedings of the 30th ACM International Conference on Multimedia",
+  "url": "https://doi.org/10.1145/3503161.3549976"
+ },
+ "img:https://var-mar.info/static/artworks/keep-smiling/KeepSmiling2-1.png": {
+  "url": "https://var-mar.info/static/artworks/keep-smiling/KeepSmiling2-1.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://var-mar.info/static/artworks/keep-smiling/keepSmiling.png": {
+  "url": "https://var-mar.info/static/artworks/keep-smiling/keepSmiling.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://var-mar.info/static/artworks/keep-smiling/KeepSmiling2.png": {
+  "url": "https://var-mar.info/static/artworks/keep-smiling/KeepSmiling2.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.24840/xcoax_2022_66": {
+  "doi": "10.24840/xcoax_2022_66",
+  "ok": true,
+  "type": "doi",
+  "title": "Keep Smiling",
+  "year": 2022,
+  "venue": "Proceedings of the 10th Conference on Computation, Communication, Aesthetics &amp; X",
+  "url": "https://doi.org/10.24840/xcoax_2022_66"
+ },
+ "arxiv:2612.23233": {
+  "arxiv": "2612.23233",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Resonating with Machinelike Bodies: The Human-Robot Experience (HRX) Theatre Methodology for Embodied, More-than-Human Prototyping",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.23233"
+ },
+ "img:https://arxiv.org/html/2612.24428v1/figures/sar-summary.jpg": {
+  "url": "https://arxiv.org/html/2612.24428v1/figures/sar-summary.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://arxiv.org/html/2612.24428v1/figures/nature-case-studies.jpg": {
+  "url": "https://arxiv.org/html/2612.24428v1/figures/nature-case-studies.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.24428": {
+  "arxiv": "2612.24428",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Social but Not Too Social: What Robots Reveal About the Gating of Human Social Behavior",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.24428"
+ },
+ "arxiv:2612.29034": {
+  "arxiv": "2612.29034",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Usersonas: How Language Models Hold and Use Information About the User",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.29034"
+ },
+ "arxiv:2612.29329": {
+  "arxiv": "2612.29329",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.29329"
+ },
+ "img:https://arxiv.org/html/2612.25037v1/Transcripts-blog-post.png": {
+  "url": "https://arxiv.org/html/2612.25037v1/Transcripts-blog-post.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2612.25037v1/chatbot_ratings_by_cond.png": {
+  "url": "https://arxiv.org/html/2612.25037v1/chatbot_ratings_by_cond.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.25037": {
+  "arxiv": "2612.25037",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Towards a Mechanistic Understanding of Delusional Belief Formation during Interactions with AI Chatbots: An Experimental Study",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.25037"
+ },
+ "img:https://arxiv.org/html/2612.28195v1/media/image2.png": {
+  "url": "https://arxiv.org/html/2612.28195v1/media/image2.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2612.28195v1/media/image6.png": {
+  "url": "https://arxiv.org/html/2612.28195v1/media/image6.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.28195": {
+  "arxiv": "2612.28195",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Religion-like dynamics can emerge in toy models of AI agent collectives",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.28195"
+ },
+ "arxiv:2612.25135": {
+  "arxiv": "2612.25135",
+  "ok": true,
+  "type": "arxiv",
+  "title": "The Case for Machine Cognition",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.25135"
+ },
+ "img:https://arxiv.org/html/2612.24503v1/figure_1.png": {
+  "url": "https://arxiv.org/html/2612.24503v1/figure_1.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2612.24503v1/figure_2.png": {
+  "url": "https://arxiv.org/html/2612.24503v1/figure_2.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.24503": {
+  "arxiv": "2612.24503",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.24503"
+ },
+ "img:https://arxiv.org/html/2612.19277v1/images/figure2_withdrawal_test.png": {
+  "url": "https://arxiv.org/html/2612.19277v1/images/figure2_withdrawal_test.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2612.19277v1/images/figure1_rogue_network.png": {
+  "url": "https://arxiv.org/html/2612.19277v1/images/figure1_rogue_network.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.19277": {
+  "arxiv": "2612.19277",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.19277"
+ },
+ "img:https://arxiv.org/html/2612.17403v1/intro_schematic.png": {
+  "url": "https://arxiv.org/html/2612.17403v1/intro_schematic.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2612.17403v1/figs/browser-automation-montage-poster.jpg": {
+  "url": "https://arxiv.org/html/2612.17403v1/figs/browser-automation-montage-poster.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.17403": {
+  "arxiv": "2612.17403",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Mental Health Behavior Report",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.17403"
+ },
+ "img:https://assets.claude.com/3e17e043f2f20fab8b91a618c3976072441a6412.jpg": {
+  "url": "https://assets.claude.com/3e17e043f2f20fab8b91a618c3976072441a6412.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg": {
+  "url": "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://www.anthropic.com/institute/your-thoughts-on-ai/shared/link-preview-v3.png": {
+  "url": "https://www.anthropic.com/institute/your-thoughts-on-ai/shared/link-preview-v3.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.21216": {
+  "arxiv": "2612.21216",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.21216"
+ },
+ "ytmax:UMHD9WJM0DI": {
+  "url": "https://i.ytimg.com/vi/UMHD9WJM0DI/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:QngWQeS93gc": {
+  "url": "https://i.ytimg.com/vi/QngWQeS93gc/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

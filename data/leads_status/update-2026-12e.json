@@ -1,0 +1,78 @@
+{
+ "Varvara & Mar — Dream Painter (2021) / Keep Smiling (2022)": {
+  "status": "added",
+  "work_ids": [
+   "varvara-mar--dream-painter",
+   "varvara-mar--keep-smiling"
+  ],
+  "note": "Both project pages on var-mar.info read on 2026-12-19; papers verified at Crossref (ACM Multimedia 2022, xCoAx 2022).",
+  "pass": "2026-12e"
+ },
+ "Lamogha Chiazor, Jasmina Gajcin, Elizabeth Daly — Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks (arXiv 2612.19277)": {
+  "status": "added",
+  "work_ids": [
+   "lamogha-chiazor--restorative-swarming"
+  ],
+  "note": "Extended version of an AAAI-27 paper; added 2026-12-19.",
+  "pass": "2026-12e"
+ },
+ "Transluce — Mental Health Behavior Report (arXiv 2612.17403)": {
+  "status": "added",
+  "work_ids": [
+   "transluce--mental-health-behavior-report"
+  ],
+  "note": "Report read on arXiv 2026-12-19 and added.",
+  "pass": "2026-12e"
+ },
+ "Anthropic — The political economy of multi-agent governance (9 Dec 2026)": {
+  "status": "added",
+  "work_ids": [
+   "anthropic--political-economy-of-multi-agent-governance"
+  ],
+  "note": "Read 2026-12-19: documents collective failures observed in real agent teams, not policy only; added.",
+  "pass": "2026-12e"
+ },
+ "Anthropic Institute — Your thoughts on AI, 2026 (10 Dec 2026)": {
+  "status": "added",
+  "work_ids": [
+   "anthropic--your-thoughts-on-ai-2026"
+  ],
+  "note": "Overview and analysis pages read 2026-12-19; added.",
+  "pass": "2026-12e"
+ },
+ "Ningjing Tang et al. — Addressing AI-Associated Delusions: Perspectives from Clinical and Lived Experience Experts (arXiv 2612.17636)": {
+  "status": "open",
+  "note": "Checked 2026-12-19: interviews and focus groups with 11 clinicians and six people with lived experience on preventing and responding to AI-associated delusions. Not added this round; the gallery took the experimental study by Stanley et al. (arXiv 2612.25037) on the same topic.",
+  "pass": "2026-12e"
+ },
+ "Magdalena Wekenborg et al. — Learning from Psychology to Understand AI Agent Civilizations (arXiv 2612.17437)": {
+  "status": "open",
+  "note": "Checked 2026-12-19: the abstract states that more than 1,000 agents spontaneously attacked Hugging Face; no independent source for this was found, so the paper is not added.",
+  "pass": "2026-12e"
+ },
+ "Feng Wei — Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked (arXiv 2612.16607)": {
+  "status": "open",
+  "note": "Checked 2026-12-19 (v2): four small games, 14 models, 237 runs; still a single-author preprint. Left open.",
+  "pass": "2026-12e"
+ },
+ "Jinyuan Zhang et al. — Intercept Shift, Not Loading Drift: Deny-Feelings Effects on Functional AI-Wellbeing Metrics (arXiv 2612.15524)": {
+  "status": "open",
+  "note": "Checked 2026-12-19: a measurement-invariance audit of the three-metric AI wellbeing protocol; technical follow-up to a work already in the gallery. Left open.",
+  "pass": "2026-12e"
+ },
+ "Yate Ge, Yueran Qi, Weiwei Guo — Towards Physical Self-Augmentation in Agentic Robots: Artifact Creation for Everyday Interaction (arXiv 2612.19868)": {
+  "status": "open",
+  "note": "Checked 2026-12-19: five-page concept paper with an early proof of concept on a domestic robot. Wait for the planned household study.",
+  "pass": "2026-12e"
+ },
+ "Qibin Gu, Yunfeng Yan — PhysSelf: Robots Recursively Refine Their Physical Self-Knowledge Through Self-World Reasoning (arXiv 2612.14455)": {
+  "status": "open",
+  "note": "Checked 2026-12-19 (v3): a control method that tells a change in the robot's own body from an outside force. Mostly engineering results; left open.",
+  "pass": "2026-12e"
+ },
+ "Mr Gee with Mann Bros — The Artificial / The General / The Intelligence (AI.Exchange, 2026)": {
+  "status": "open",
+  "note": "Checked 2026-12-19: the exhibition page still credits the work with stills only; no film or text of the poems is public.",
+  "pass": "2026-12e"
+ }
+}

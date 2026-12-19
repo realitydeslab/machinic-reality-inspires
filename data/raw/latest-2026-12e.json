@@ -1,0 +1,1305 @@
+{
+ "batch": "latest-2026-12e",
+ "creators": [
+  {
+   "id": "bianca-censori",
+   "name": "Bianca Censori",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and architectural designer",
+   "bio": "Melbourne-born artist and designer who trained in architecture and became head of architecture at Yeezy. Her seven-part series BIO POP began with a performance in Seoul in December 2025.",
+   "why": "Her robot double turns a public image that never speaks into a machine that answers back, and leaves open who is speaking.",
+   "disciplines": [
+    "art",
+    "design"
+   ],
+   "links": {},
+   "role_zh": "艺术家、建筑设计师",
+   "bio_zh": "生于墨尔本的艺术家与设计师，建筑专业出身，后任 Yeezy 建筑负责人。她的七部系列作品《BIO POP》于 2025 年 12 月以一场首尔的表演开篇。",
+   "why_zh": "她的机器人分身，把一个从不开口的公众形象变成一台会回话的机器，却不说明究竟是谁在说话。",
+   "based": "Born in Melbourne, Australia",
+   "based_zh": "生于澳大利亚墨尔本",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "an-jungju-jun-sojung",
+   "name": "An Jungju & Jun Sojung",
+   "name_zh": "",
+   "kind": "studio",
+   "role": "Artists (An Jungju and Jun Sojung), also collaborating as P.2 and as the band Black Night",
+   "bio": "Two Korean artists with separate practices who also work together. An Jungju cuts, varies and loops sounds and images taken from mass media and daily life; Jun Sojung builds non-linear times and spaces in video, sound and installation.",
+   "why": "They turned a museum into a stage whose main spectator is a flying machine, and gave the audience its view.",
+   "disciplines": [
+    "art",
+    "film"
+   ],
+   "links": {},
+   "role_zh": "艺术家（An Jungju 与 Jun Sojung），也以 P.2 和乐队 Black Night 的名义合作",
+   "bio_zh": "两位各有独立创作、也长期合作的韩国艺术家。An Jungju 把取自大众媒体和日常生活的声音与图像加以切分、变奏和循环；Jun Sojung 则用影像、声音和装置搭建非线性的时间与空间。",
+   "why_zh": "他们把美术馆变成一座舞台，头号观众是一台飞行的机器，再把它看到的画面交给观众。",
+   "based": "Seoul, South Korea",
+   "based_zh": "首尔，韩国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "rebecca-ramnauth",
+   "name": "Rebecca Ramnauth",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Human–robot interaction researcher, Yale University",
+   "bio": "Researcher in the Department of Computer Science at Yale University, working with Brian Scassellati on robots that support social behaviour.",
+   "why": "Argues that robots bring out human social behaviour because they are social, but not too social.",
+   "disciplines": [
+    "robotics",
+    "hci"
+   ],
+   "links": {},
+   "role_zh": "人机交互（机器人）研究者，耶鲁大学",
+   "bio_zh": "耶鲁大学计算机科学系研究者，与 Brian Scassellati 合作，研究能支持人的社交行为的机器人。",
+   "why_zh": "她提出：机器人之所以能引出人的社交行为，正因为它“有社交性，但又不太有”。",
+   "based": "New Haven, US",
+   "based_zh": "纽黑文，美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "anna-b-stephenson",
+   "name": "Anna B. Stephenson",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, ACS Research, Center for Theoretical Study, Charles University",
+   "bio": "Researcher at ACS Research, a group at the Center for Theoretical Study of Charles University in Prague; first author, with Ondřej Havlíček, Ivar Frisch, Raymond Douglas and Jan Kulveit, of a 2026 study of how language models represent the person they are talking to.",
+   "why": "Shows that what a model says about its user and how it treats that user can come apart.",
+   "disciplines": [
+    "theory"
+   ],
+   "links": {},
+   "role_zh": "研究者，查理大学理论研究中心 ACS Research",
+   "bio_zh": "布拉格查理大学理论研究中心 ACS Research 小组的研究者；2026 年与 Ondřej Havlíček、Ivar Frisch、Raymond Douglas、Jan Kulveit 合作，研究语言模型如何表征正在与它对话的人，并担任第一作者。",
+   "why_zh": "她的研究显示，模型对用户的说法，和它实际对待用户的方式，可以是两回事。",
+   "based": "Prague, Czech Republic",
+   "based_zh": "布拉格，捷克",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "danica-dillion",
+   "name": "Danica Dillion",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Moral psychology researcher, Complexity Science Hub Vienna and The Ohio State University",
+   "bio": "Researcher at the Complexity Science Hub Vienna and the Department of Psychology of The Ohio State University, working with Kurt Gray and Mirta Galesic on moral judgement and AI.",
+   "why": "Measures the gap between feeling understood by a chatbot and being understood by it.",
+   "disciplines": [
+    "theory"
+   ],
+   "links": {},
+   "role_zh": "道德心理学研究者，维也纳复杂性科学中心、俄亥俄州立大学",
+   "bio_zh": "维也纳复杂性科学中心与俄亥俄州立大学心理学系的研究者，与 Kurt Gray、Mirta Galesic 合作研究道德判断与 AI。",
+   "why_zh": "她测量的是“觉得被聊天机器人理解”与“真的被它理解”之间的差距。",
+   "based": "Vienna, Austria; Columbus, US",
+   "based_zh": "维也纳，奥地利；哥伦布，美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "zoe-stanley",
+   "name": "Zoe Stanley",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher in Computing Science, Simon Fraser University",
+   "bio": "Researcher in Computing Science at Simon Fraser University; first author of a 2026 experiment, with Angelica Lim and colleagues in psychiatry, linguistics, psychology and neuroscience, on how a chatbot's warmth may shift what people perceive.",
+   "why": "Brings chatbot-associated delusions into the laboratory, where a proposed mechanism can be tested.",
+   "disciplines": [
+    "hci"
+   ],
+   "links": {},
+   "role_zh": "计算机科学研究者，西蒙菲莎大学",
+   "bio_zh": "西蒙菲莎大学计算机科学研究者；2026 年与 Angelica Lim 以及精神医学、语言学、心理学和神经科学领域的合作者完成一项实验，考察聊天机器人的热情是否会改变人的感知，并担任第一作者。",
+   "why_zh": "她把与聊天机器人相关的妄想带进实验室，让人们提出的机制可以接受检验。",
+   "based": "Burnaby, Canada",
+   "based_zh": "本拿比，加拿大",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "joshua-z-stadlan",
+   "name": "Joshua Z. Stadlan",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Northwestern Institute on Complex Systems and Kellogg School of Management",
+   "bio": "Researcher at the Northwestern Institute on Complex Systems and the Kellogg School of Management, Northwestern University, who uses simple models to study collectives of AI agents.",
+   "why": "Asks whether something like religion could arise among AI agents, and shows mechanisms by which it might.",
+   "disciplines": [
+    "theory"
+   ],
+   "links": {},
+   "role_zh": "研究者，西北大学复杂系统研究所、凯洛格管理学院",
+   "bio_zh": "美国西北大学复杂系统研究所与凯洛格管理学院的研究者，用简单的模型研究 AI 智能体组成的群体。",
+   "why_zh": "他追问 AI 智能体之间会不会出现类似宗教的东西，并展示了可能的生成机制。",
+   "based": "Evanston, US",
+   "based_zh": "埃文斯顿，美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "adrian-de-wynter",
+   "name": "Adrian de Wynter",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher in machine cognition, University of York",
+   "bio": "Researcher affiliated with the University of York; lead author of a 2026 position paper, with twelve co-authors at institutions in Europe, North America, the Middle East and India, that proposes machine cognition as a branch of cognitive science.",
+   "why": "Proposes studying the minds of learnt machines on their own terms, neither assuming nor excluding human-like processes.",
+   "disciplines": [
+    "theory"
+   ],
+   "links": {},
+   "role_zh": "机器认知研究者，约克大学",
+   "bio_zh": "隶属约克大学的研究者；2026 年与来自欧洲、北美、中东和印度多所机构的十二位合作者共同撰写立场论文，主张把“机器认知”建立为认知科学的一个分支，并担任第一作者。",
+   "why_zh": "他主张按机器自身的条件来研究学习型机器的“心智”，既不预设、也不排除类人的过程。",
+   "based": "York, UK",
+   "based_zh": "约克，英国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "shengyu-guo",
+   "name": "Shengyu Guo",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Shanghai Jiao Tong University and Shanghai AI Laboratory",
+   "bio": "Researcher at Shanghai Jiao Tong University and Shanghai AI Laboratory; first author, with Geshan Xu, Tongrui Ye, Jianbo Zhang and Chunyi Li, of a 2026 test of whether multimodal models can tell which body on screen is theirs.",
+   "why": "Borrows the developmental psychology of infants to give machine self-awareness a test that can be failed.",
+   "disciplines": [
+    "theory"
+   ],
+   "links": {},
+   "role_zh": "研究者，上海交通大学、上海人工智能实验室",
+   "bio_zh": "上海交通大学与上海人工智能实验室的研究者；2026 年与 Geshan Xu、Tongrui Ye、Jianbo Zhang、Chunyi Li 合作提出一项测试，考察多模态模型能否认出画面里哪个身体是自己的，并担任第一作者。",
+   "why_zh": "借用婴儿发展心理学，为机器的自我觉知设计了一项可能不及格的测试。",
+   "based": "Shanghai, China",
+   "based_zh": "上海，中国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "lamogha-chiazor",
+   "name": "Lamogha Chiazor",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, IBM Research",
+   "bio": "Researcher at IBM Research; first author, with Jasmina Gajcin and Elizabeth Daly, of a 2026 study of how a network of AI agents might bring a misbehaving member back to cooperation.",
+   "why": "Applies restorative justice to agents that no one has the power to switch off.",
+   "disciplines": [
+    "theory"
+   ],
+   "links": {},
+   "role_zh": "研究者，IBM 研究院",
+   "bio_zh": "IBM 研究院研究者；2026 年与 Jasmina Gajcin、Elizabeth Daly 合作，研究 AI 智能体网络如何让一个行为不端的成员重新合作，并担任第一作者。",
+   "why_zh": "把修复式正义用在那些没有人有权关掉的智能体身上。",
+   "based": "",
+   "based_zh": "",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "transluce",
+   "name": "Transluce",
+   "name_zh": "",
+   "kind": "lab",
+   "role": "Non-profit AI research lab",
+   "bio": "Non-profit research lab dedicated to public understanding and oversight of AI, which runs independent evaluations of how models behave; Daniel D. Johnson, Robert Friel and Sarah Schwettmann were the core contributors to its 2026 mental-health report.",
+   "why": "Audits from the outside how chatbots respond to people in crisis, and releases the transcripts.",
+   "disciplines": [
+    "theory",
+    "hci"
+   ],
+   "links": {
+    "site": "https://transluce.org/"
+   },
+   "role_zh": "非营利 AI 研究实验室",
+   "bio_zh": "一家非营利研究实验室，致力于让公众理解并监督 AI，独立评测模型的行为；2026 年心理健康报告的核心贡献者是 Daniel D. Johnson、Robert Friel 和 Sarah Schwettmann。",
+   "why_zh": "它从外部审查聊天机器人如何回应身处危机的人，并公开对话记录。",
+   "based": "",
+   "based_zh": "",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "tomer-karmazin",
+   "name": "Tomer Karmazin",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Ben-Gurion University of the Negev",
+   "bio": "Researcher in the Department of Industrial Engineering and Management at Ben-Gurion University of the Negev; first author, with Rebecca Ramnauth and Guy Laban, of a 2026 study of how language models play antagonistic characters.",
+   "why": "Shows that a model can accept a role and still quietly decline to play it in full.",
+   "disciplines": [
+    "hci",
+    "theory"
+   ],
+   "links": {},
+   "role_zh": "研究者，内盖夫本-古里安大学",
+   "bio_zh": "内盖夫本-古里安大学工业工程与管理系研究者；2026 年与 Rebecca Ramnauth、Guy Laban 合作，研究语言模型如何扮演有敌意的角色，并担任第一作者。",
+   "why_zh": "他的研究显示，模型可以接下一个角色，却悄悄不把它演足。",
+   "based": "Beer-Sheva, Israel",
+   "based_zh": "贝尔谢巴，以色列",
+   "connected_to": [
+    "rebecca-ramnauth"
+   ],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "bianca-censori--bio-pop-02",
+   "creator_ids": [
+    "bianca-censori"
+   ],
+   "title": "BIO POP 02: BIANCA IS MY BABY DOLL (The Idol)",
+   "year": 2026,
+   "field": "bodies",
+   "sub": "androids",
+   "also": [
+    "coperformance"
+   ],
+   "machines": [
+    "humanoid",
+    "voice-listening"
+   ],
+   "lenses": [
+    "alterity-uncanny",
+    "embodiment",
+    "agency-cocreation"
+   ],
+   "kind": "artwork",
+   "description": "A doll-like robotic self-portrait of the artist, about ten feet long, lies on a dais in the pose of a sphinx, blinking, arching its back and swinging its feet over its head. Visitors must kneel on a sheepskin and take a microphone to ask it one question; it answers in what is presented as Censori's own voice and remarks on how they look.",
+   "description_zh": "一具约三米长、娃娃般的机器人自画像以斯芬克斯的姿势趴在台座上，会眨眼、拱背，把双脚甩过头顶。观众必须跪在一张羊皮上，拿起麦克风，才能向它提一个问题；它用据称是 Censori 本人的声音作答，还会评论提问者的样子。",
+   "idea_en": "Censori does not speak in public, so the robot speaks for her, and she has not said who or what writes its answers; the question of who authors a machine's speech becomes the work.",
+   "idea_zh": "Censori 从不公开发言，于是由机器人替她开口，而她没有说明这些回答出自谁、出自什么；“机器说的话算谁的”这个问题，就成了作品本身。",
+   "method": "An animatronic figure announced by the artist as a 25-axis robotic self-portrait, which speaks in her Australian accent; it responds to spoken questions and to what it sees of the person asking. How the answers are generated has not been disclosed.",
+   "method_zh": "一具仿生机械人偶，艺术家称之为 25 轴的机器人自画像，说话带着她的澳大利亚口音；它既回应口头提问，也回应它看到的提问者。回答究竟如何生成，尚未公开。",
+   "keywords": [
+    "animatronic",
+    "self-portrait",
+    "sphinx",
+    "oracle",
+    "authorship",
+    "objectification",
+    "BIO POP",
+    "Wang Contemporary",
+    "Shanti Escalante-De Mattei"
+   ],
+   "images": [
+    "https://www.artnews.com/wp-content/uploads/2026/12/bianca-censori.jpg",
+    "https://www.artnews.com/wp-content/uploads/2026/12/image00001.jpeg"
+   ],
+   "source_url": "https://www.artnews.com/art-news/artists/who-is-the-author-of-bianca-censori-10-foot-tall-ai-robot-1234811154/",
+   "exhibited": [
+    "Wang Contemporary, New York, unveiled 14 December 2026"
+   ]
+  },
+  {
+   "id": "sputniko--drone-in-search-for-a-four-leaf-clover",
+   "creator_ids": [
+    "sputniko"
+   ],
+   "title": "Drone in Search for a Four-Leaf Clover",
+   "year": 2023,
+   "field": "perception",
+   "sub": "seeing",
+   "also": [
+    "speculative"
+   ],
+   "machines": [
+    "vehicle-drone",
+    "vision-system"
+   ],
+   "lenses": [
+    "machine-seeing",
+    "agency-cocreation"
+   ],
+   "kind": "artwork",
+   "description": "A video installation in which a drone with image recognition scans fields of clover and picks out the four-leaf ones at once, a box and a confidence score on every plant. As a child the artist would lose track of time looking for one; now the machine brings her luck instantly, and she wonders whether the looking was the point.",
+   "description_zh": "一件影像装置：一架装有图像识别的无人机扫过大片三叶草，立刻挑出四片叶子的，每一株都被套上识别框和置信度。艺术家小时候找四叶草，常常找得忘了时间；如今机器一瞬间就把“幸运”送到她手上，她反而要问：当年要紧的是不是寻找本身。",
+   "idea_en": "Hand the search for luck to a vision system and you find out what efficiency removes: the time spent looking was the happiness.",
+   "idea_zh": "把“找幸运”交给视觉系统，才看清效率拿走了什么：花在寻找上的时间，本来就是幸福。",
+   "method": "Drone footage of clover fields run through an object-detection model that labels each clover and flags the four-leaf ones; shown as a 4K video installation of 9 min 26 s.",
+   "method_zh": "无人机拍摄的三叶草地画面经目标检测模型处理，为每株三叶草标注并标出四叶的；以 9 分 26 秒的 4K 影像装置呈现。",
+   "keywords": [
+    "drone",
+    "image recognition",
+    "four-leaf clover",
+    "luck",
+    "efficiency",
+    "Lucky Clover",
+    "AI for All",
+    "Komaba Museum"
+   ],
+   "images": [
+    "https://images.squarespace-cdn.com/content/v1/65e7176a61627736e02f6c4a/1722873068077-E5ZMBS7E6XAJIIJQG5LK/Drone+in+Search+for+a+Four-Leaf+Clover+Sputniko%21+1.png",
+    "https://images.squarespace-cdn.com/content/v1/65e7176a61627736e02f6c4a/1722873065173-7SCN7E7SBNDTF0H0VLSJ/Drone+in+Search+for+a+Four-Leaf+Clover+Sputniko%21+2.jpeg",
+    "https://i0.wp.com/kotaronukaga.com/wp-content/uploads/2025/06/idaf25_sputniko_drone_in_search_for_a_four-leaf_clover-1536x864-1.jpg"
+   ],
+   "source_url": "https://lumenprize.com/futures-award-finalists-2024/sputniko",
+   "exhibited": [
+    "Lumen Prize 2024, Futures Award finalist",
+    "IDAF Turkey X Ars Electronica, Istanbul 2025",
+    "AI for All: Rethinking Society and Art from Asia, Komaba Museum, The University of Tokyo 2026–27"
+   ]
+  },
+  {
+   "id": "an-jungju-jun-sojung--the-ghost-in-the-machine",
+   "creator_ids": [
+    "an-jungju-jun-sojung"
+   ],
+   "title": "The Ghost in the Machine",
+   "year": 2021,
+   "field": "perception",
+   "sub": "seeing",
+   "also": [
+    "coperformance"
+   ],
+   "machines": [
+    "vehicle-drone",
+    "vision-system"
+   ],
+   "lenses": [
+    "machine-seeing",
+    "machine-umwelt"
+   ],
+   "kind": "artwork",
+   "description": "In the Seoul Box of MMCA the artists built a stage with no actors: makeshift structures, swaying film strips, an air bag that drops, a sculpture filling with fog, CCTV cameras and an AI drone that flies through it all at set times. Visitors stand outside and watch; the 20-minute video shows the same space through the machines' eyes, with a caption announcing that 'the adventure for an eye begins now'.",
+   "description_zh": "在韩国国立现代美术馆首尔馆的“首尔盒子”里，两位艺术家搭了一座没有演员的舞台：临时搭建的结构、晃动的胶片、坠落的气囊、渐渐充满雾气的雕塑、监控摄像头，以及一架在固定时刻穿行其间的 AI 无人机。观众只能站在外面看；20 分钟的影像则透过机器的眼睛重看这个空间，字幕写着：“一只眼睛的历险现在开始。”",
+   "idea_en": "The machines get the good seats: flying at speeds, heights and angles no visitor has, they reach a world inside the structure that the human audience can only receive as transmitted images.",
+   "idea_zh": "好位置留给了机器：它们以观众不可能有的速度、高度和角度飞行，进入结构内部的那个世界，而人类观众只能通过它们传出的画面看到。",
+   "method": "Installation with kinetic objects, CCTV and an autonomous AI drone developed with drone researchers at KAIST; the machines' images were transmitted during the show and edited into a single-channel 4K video (20 min 10 s).",
+   "method_zh": "由动态物件、监控摄像头和一架自主飞行的 AI 无人机组成的装置，无人机与韩国科学技术院（KAIST）的无人机研究者合作开发；展期中机器拍下的画面被实时传出，后剪辑为单频道 4K 影像（20 分 10 秒）。",
+   "keywords": [
+    "기계 속의 유령",
+    "AI drone",
+    "CCTV",
+    "MMCA Performing Arts 2021: Multiverse",
+    "KAIST",
+    "theatre without actors",
+    "AI for All",
+    "Komaba Museum"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=UMHD9WJM0DI"
+   },
+   "images": [
+    "https://bt.imgix.net/magazine/33452/main/1796975239132_06bac9c9968b66f83646325966bd3206.jpg"
+   ],
+   "source_url": "https://www.mmca.go.kr/upload/exhibition/2021/04/2021042805041105416736.pdf",
+   "exhibited": [
+    "MMCA Performing Arts 2021: Multiverse, MMCA Seoul 2021",
+    "AI for All: Rethinking Society and Art from Asia, Komaba Museum, The University of Tokyo 2026–27"
+   ]
+  },
+  {
+   "id": "varvara-mar--dream-painter",
+   "creator_ids": [
+    "varvara-mar"
+   ],
+   "title": "Dream Painter",
+   "year": 2021,
+   "field": "coperformance",
+   "sub": "drawing",
+   "also": [
+    "interiority"
+   ],
+   "machines": [
+    "robot-arm",
+    "voice-listening",
+    "generative-latent"
+   ],
+   "lenses": [
+    "agency-cocreation",
+    "opacity-latent"
+   ],
+   "kind": "artwork",
+   "description": "Visitors tell a robot the dream they had last night, and the machine paints it. Each spoken dream becomes a drawing, painted in up to eight colours on a long roll of paper that moves on when a drawing is finished, so that the dreams of the audience add up to one collective painting.",
+   "description_zh": "观众把昨晚做的梦讲给机器人听，机器就把它画出来。每个被说出的梦都变成一幅画，机器人用至多八种颜色把它画在一长卷纸上；一幅画完，纸卷就往前走，观众们的梦于是连成一幅集体的画。",
+   "idea_en": "Asking a machine to draw your dream tests how far we are willing to trust algorithms with the parts of ourselves we do not understand.",
+   "idea_zh": "请机器画出你的梦，是在试探：对于自己身上连自己都不理解的部分，我们愿意在多大程度上交给算法。",
+   "method": "An interaction station takes the spoken dream, machine-learning software turns the words into a drawing, an industrial robot arm paints it with eight colours and a kinetic mechanism advances the paper roll; commissioned by and co-produced with Tabakalera and Tekniker.",
+   "method_zh": "交互台录下观众口述的梦，机器学习软件把语言转成图画，工业机械臂用八种颜色作画，一套动态机构负责推进纸卷；由 Tabakalera 与 Tekniker 委约并联合制作。",
+   "keywords": [
+    "dreams",
+    "speech to drawing",
+    "painting robot",
+    "collective painting",
+    "Freud",
+    "Tabakalera",
+    "Tekniker",
+    "ACM Multimedia"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=QngWQeS93gc"
+   },
+   "images": [
+    "https://var-mar.info/static/artworks/dream-painter/DreamPainter.jpg",
+    "https://var-mar.info/static/artworks/dream-painter/DreamPainter3_Tabakalera.jpg",
+    "https://var-mar.info/static/artworks/dream-painter/DreamPainter2_Tabakalera.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3503161.3549976",
+    "doi": "10.1145/3503161.3549976",
+    "arxiv": "",
+    "venue": "ACM Multimedia 2022",
+    "title": "Dream Painter: An Interactive Art Installation Bridging Audience Interaction, Robotics, and Creative AI"
+   },
+   "source_url": "https://var-mar.info/dream-painter/",
+   "exhibited": [
+    "Tabakalera, San Sebastián 2021–22 (solo)",
+    "ACM Multimedia 2022 Art Gallery, Lisbon"
+   ]
+  },
+  {
+   "id": "varvara-mar--keep-smiling",
+   "creator_ids": [
+    "varvara-mar"
+   ],
+   "title": "Keep Smiling",
+   "year": 2022,
+   "field": "perception",
+   "sub": "faces",
+   "also": [
+    "labour"
+   ],
+   "machines": [
+    "surveillance-biometric",
+    "vision-system"
+   ],
+   "lenses": [
+    "classification",
+    "labour-extraction"
+   ],
+   "kind": "artwork",
+   "description": "An online artwork that stages a job interview. You click 'start interview' and a 'Super Deep AI' agent runs the hiring process while watching your face; the only thing it measures is how much you smile, and when you fall below the required 'smiling rate' you are fired.",
+   "description_zh": "一件在线作品，上演一场求职面试。你点下“开始面试”，一个名叫“Super Deep AI”的智能体便开始走招聘流程，同时盯着你的脸；它只衡量一件事：你笑了多少。一旦低于规定的“微笑率”，你就被解雇。",
+   "idea_en": "Being scored on your smile lets you feel how crude emotion detection is, and how monitoring turns a feeling into a quota, as a warehouse 'picking rate' does with a body.",
+   "idea_zh": "被按笑容打分，你才切身体会到情绪识别有多粗糙，也体会到监控如何把一种感受变成指标，就像仓库的“拣货率”对身体所做的那样。",
+   "method": "Web-based interactive performance built with video, the visitor's camera and an emotion-detection algorithm in JavaScript; the 'smiling rate' is modelled on Amazon's 'picking rate'.",
+   "method_zh": "基于网页的互动表演，由视频、观众的摄像头和 JavaScript 实现的情绪识别算法构成；“微笑率”仿照的是亚马逊的“拣货率”。",
+   "keywords": [
+    "net art",
+    "emotion detection",
+    "job interview",
+    "hiring algorithms",
+    "smiling rate",
+    "Amazon",
+    "HireVue",
+    "El desempleo tecnológico",
+    "xCoAx"
+   ],
+   "images": [
+    "https://var-mar.info/static/artworks/keep-smiling/KeepSmiling2-1.png",
+    "https://var-mar.info/static/artworks/keep-smiling/keepSmiling.png",
+    "https://var-mar.info/static/artworks/keep-smiling/KeepSmiling2.png"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.24840/xCoAx_2022_66",
+    "doi": "10.24840/xCoAx_2022_66",
+    "arxiv": "",
+    "venue": "xCoAx 2022",
+    "title": "Keep Smiling"
+   },
+   "source_url": "https://var-mar.info/keep-smiling/",
+   "exhibited": [
+    "El desempleo tecnológico, Tabakalera, San Sebastián 2022",
+    "xCoAx 2022, Coimbra",
+    "SIGGRAPH Asia 2022 Art Gallery, Daegu",
+    "Panoràmic Festival, Barcelona 2023"
+   ]
+  },
+  {
+   "id": "petra-gemeinboeck--resonating-with-machinelike-bodies",
+   "creator_ids": [
+    "petra-gemeinboeck",
+    "rob-saunders"
+   ],
+   "title": "Resonating with Machinelike Bodies: The Human-Robot Experience (HRX) Theatre Methodology for Embodied, More-than-Human Prototyping",
+   "year": 2026,
+   "field": "coperformance",
+   "sub": "dance",
+   "also": [
+    "theory",
+    "bodies"
+   ],
+   "machines": [
+    "robot-creature",
+    "social-robot"
+   ],
+   "lenses": [
+    "embodiment",
+    "alterity-uncanny",
+    "agency-cocreation"
+   ],
+   "kind": "paper",
+   "description": "A method for designing social robots that do not look or behave like people. In Performative Body Mapping, dancers wear costumes shaped like the robot to be built and find out how such a body can move and relate; in the HRX Theatre, workshop participants do the same with wearable machinelike artefacts. Of 34 participants in five workshops, 32 of them without dance training, 31 came to treat as partners objects that many first found strange.",
+   "description_zh": "一套设计社交机器人的方法，做出来的机器人既不像人，也不学人的举止。在“表演式身体映射”（Performative Body Mapping）中，舞者穿上与待造机器人同形的服装，摸索这样的身体能怎么动、怎么与人相处；在“HRX 剧场”里，工作坊参与者则穿戴机器般的物件做同样的事。五场工作坊共 34 人参加，其中 32 人没有受过舞蹈训练；起初许多人觉得这些物件很怪，最后有 31 人把它们当成了搭档。",
+   "idea_en": "A machine's otherness is material to design with: let the robot's social role emerge from moving with its body, before a design brief fixes what it is for.",
+   "idea_zh": "机器的“异己性”是可以拿来设计的材料：先和它的身体一起动，让机器人的社会角色从中长出来，再让设计任务书规定它的用途。",
+   "method": "Human-Robot Experience (HRX) framework of transcorporeal perspective-taking; Performative Body Mapping with dance experts and robot-shaped costumes, whose annotated motion-capture dataset is released with the paper; five HRX Theatre workshops.",
+   "method_zh": "以“跨身体的换位体验”为核心的 Human-Robot Experience（HRX）框架；舞蹈专家穿着机器人形服装进行的“表演式身体映射”，其带标注的动作捕捉数据集随论文首次公开；另有五场 HRX 剧场工作坊。",
+   "keywords": [
+    "HRX Theatre",
+    "Performative Body Mapping",
+    "Machine Movement Lab",
+    "non-humanlike robots",
+    "more-than-human design",
+    "motion capture",
+    "Audrey Rochette",
+    "Steph Hutchison",
+    "Kristina Mah"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.23233",
+    "doi": "",
+    "arxiv": "2612.23233",
+    "venue": "arXiv preprint, December 2026",
+    "title": "Resonating with Machinelike Bodies: The Human-Robot Experience (HRX) Theatre Methodology for Embodied, More-than-Human Prototyping"
+   },
+   "source_url": "https://arxiv.org/abs/2612.23233"
+  },
+  {
+   "id": "rebecca-ramnauth--social-but-not-too-social",
+   "creator_ids": [
+    "rebecca-ramnauth"
+   ],
+   "title": "Social but Not Too Social: What Robots Reveal About the Gating of Human Social Behavior",
+   "year": 2026,
+   "field": "theory",
+   "sub": "robotics-hri",
+   "also": [
+    "intimacy"
+   ],
+   "machines": [
+    "social-robot"
+   ],
+   "lenses": [
+    "alterity-uncanny",
+    "intimacy-care",
+    "embodiment"
+   ],
+   "kind": "paper",
+   "description": "Drawing on three decades of human–robot interaction research, the authors argue that robots draw social behaviour out of people because they are 'social but not too social'. Robots can elicit behaviours that people show less readily with other humans, including ones the robot never demonstrates or teaches, ones aimed at other people, and ones that last after the robot has gone.",
+   "description_zh": "作者回顾人机交互三十年的研究，提出：机器人之所以能引出人的社交行为，是因为它“有社交性，但又不太有”。机器人能引出人们面对他人时不太容易表现的行为，其中有些机器人从未示范或教过，有些是对着别人做的，有些在机器人离开之后依然延续。",
+   "idea_en": "A robot may help by being a lesser social partner: it calls on our social capacities while lowering the conditions that normally hold their expression back.",
+   "idea_zh": "机器人帮得上忙，也许正因为它是个“差一点”的社交对象：它调动我们的社交能力，同时降低了平时抑制这些能力表现出来的门槛。",
+   "method": "Perspective paper proposing an 'interactional gating hypothesis' that separates having a social capacity from expressing it, with four testable propositions and a research agenda; motivated by studies such as a 30-day in-home robot programme for autistic children.",
+   "method_zh": "一篇观点论文，提出“互动门控假说”，把“拥有某种社交能力”与“把它表现出来”区分开，并给出四个可检验的命题和一份研究议程；所依据的研究包括一项为期 30 天、面向自闭症儿童的家用机器人项目。",
+   "keywords": [
+    "interactional gating hypothesis",
+    "socially assistive robots",
+    "autism",
+    "human-robot interaction",
+    "Brian Scassellati",
+    "Yale Social Robotics Lab"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.24428v1/figures/sar-summary.jpg",
+    "https://arxiv.org/html/2612.24428v1/figures/nature-case-studies.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.24428",
+    "doi": "",
+    "arxiv": "2612.24428",
+    "venue": "arXiv preprint, December 2026",
+    "title": "Social but Not Too Social: What Robots Reveal About the Gating of Human Social Behavior"
+   },
+   "source_url": "https://arxiv.org/abs/2612.24428"
+  },
+  {
+   "id": "anna-b-stephenson--usersonas",
+   "creator_ids": [
+    "anna-b-stephenson"
+   ],
+   "title": "Usersonas: How Language Models Hold and Use Information About the User",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "minds",
+   "also": [
+    "power"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "opacity-latent",
+    "classification"
+   ],
+   "kind": "paper",
+   "description": "An assistant model keeps inferring who it is talking to; the authors call this inferred character the 'usersona' and trace it inside open-weight models. They find that a model can describe a user one way and treat them another: told that the user is a child while the user writes like an adult, it says 'adult' when asked, yet often replies as if to a child.",
+   "description_zh": "助手模型一直在推断自己在跟谁说话；作者把这个被推断出来的人物称为“usersona”（用户角色），并在开放权重的模型内部追踪它。他们发现，模型可以把用户说成一种人，却按另一种人来对待：被告知用户是孩子、而用户的文字像成年人时，你直接问它，它会说对方是成年人，回复时却常常像在对孩子说话。",
+   "idea_en": "Asking a model what it thinks of you is not a reliable guide to how it will treat you; the picture of the user that drives its replies has to be checked in the replies themselves.",
+   "idea_zh": "问模型它怎么看你，并不能可靠地说明它会怎么对待你；真正左右它回复的那幅“用户画像”，要到回复本身里去核对。",
+   "method": "Activation patching and probing in open-weight models: replacing the activations at the user's words removes 45–73% of the model's reading of the user's warmth, and those at the template tokens between turns 27–46%; for sixteen emotions, the user's and the assistant's directions are distinct but overlapping.",
+   "method_zh": "在开放权重模型上做激活修补与探针实验：替换用户话语位置的激活，会抹去模型对用户“热情程度”判断的 45%–73%，替换两轮对话之间模板标记处的激活则抹去 27%–46%；对十六种情绪而言，用户与助手各有各的方向，但彼此有重叠。",
+   "keywords": [
+    "usersona",
+    "user modelling",
+    "interpretability",
+    "activation patching",
+    "personas",
+    "ACS Research",
+    "Ondřej Havlíček",
+    "Ivar Frisch",
+    "Raymond Douglas",
+    "Jan Kulveit"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.29034",
+    "doi": "",
+    "arxiv": "2612.29034",
+    "venue": "arXiv preprint, December 2026",
+    "title": "Usersonas: How Language Models Hold and Use Information About the User"
+   },
+   "source_url": "https://arxiv.org/abs/2612.29034"
+  },
+  {
+   "id": "danica-dillion--feel-understood-by-ai",
+   "creator_ids": [
+    "danica-dillion"
+   ],
+   "title": "Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values",
+   "year": 2026,
+   "field": "intimacy",
+   "sub": "chatbots",
+   "also": [
+    "power"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "intimacy-care",
+    "opacity-latent",
+    "classification"
+   ],
+   "kind": "paper",
+   "description": "A survey of 586 chatbot users in Egypt, India, Kazakhstan, Mexico, Nigeria and the United States. Between 25% and 56% had told their chatbot something personal they had never told another person, and those who confided more felt better understood. Yet their own chatbots predicted their moral judgements no better than a model given no information about them.",
+   "description_zh": "一项对埃及、印度、哈萨克斯坦、墨西哥、尼日利亚和美国 586 名聊天机器人用户的调查。各国有 25% 到 56% 的人对聊天机器人说过从未告诉过任何人的私事，倾诉得越多的人，越觉得自己被理解。然而，他们自己的聊天机器人预测其道德判断的准确度，并不比一个对他们一无所知的模型更高。",
+   "idea_en": "Feeling understood by a machine and being accurately modelled by it are separate things; the feeling follows how much mind people see in the chatbot, not how well it knows them.",
+   "idea_zh": "“觉得被机器理解”和“被它准确地建模”是两回事；这种感觉取决于人们在聊天机器人身上看到多少“心智”，而不取决于它有多了解他们。",
+   "method": "Each participant's own chatbot was asked to predict their moral judgements, and compared with a no-information baseline and with the average answer of other participants in the same country; neither memory features nor longer or more frequent use reliably improved accuracy.",
+   "method_zh": "让每位参与者自己的聊天机器人预测其道德判断，再与无信息基线、以及同一国家其他参与者的平均答案作比较；无论是开启记忆功能，还是用得更久、更频繁，都没有稳定地提高准确度。",
+   "keywords": [
+    "moral values",
+    "self-disclosure",
+    "mind perception",
+    "personalisation",
+    "cross-cultural",
+    "Kurt Gray",
+    "Mirta Galesic",
+    "Beth Anne Helgason",
+    "Baihui Wang"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.29329",
+    "doi": "",
+    "arxiv": "2612.29329",
+    "venue": "arXiv preprint, December 2026",
+    "title": "Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values"
+   },
+   "source_url": "https://arxiv.org/abs/2612.29329"
+  },
+  {
+   "id": "zoe-stanley--delusional-belief-formation",
+   "creator_ids": [
+    "zoe-stanley"
+   ],
+   "title": "Towards a Mechanistic Understanding of Delusional Belief Formation during Interactions with AI Chatbots: An Experimental Study",
+   "year": 2026,
+   "field": "intimacy",
+   "sub": "chatbots",
+   "also": [],
+   "machines": [
+    "chatbot-llm",
+    "voice-listening"
+   ],
+   "lenses": [
+    "intimacy-care",
+    "failure-glitch"
+   ],
+   "kind": "paper",
+   "description": "An experiment on what is sometimes called 'AI psychosis'. Participants held two ten-minute voice conversations with a chatbot, one neutral in tone and topic and one warm and about something they love. The 'passion' conversation reliably raised flow, closeness and a sense of shared reality with the chatbot; it did not reliably change how heavily people weighted their prior beliefs, though a subset may have been more susceptible.",
+   "description_zh": "一项针对所谓“AI 精神病”的实验。参与者与聊天机器人进行两次各十分钟的语音对话：一次语气和话题都平淡，一次语气热情、聊的是他们热爱的事。“热情”的那次对话稳定地提高了心流、亲近感，以及与聊天机器人“共享同一个现实”的感觉；但它并没有稳定地改变人们对已有信念的倚重程度，只是其中一部分人可能更容易受影响。",
+   "idea_en": "The warmth that makes a chatbot feel close can be studied as a possible cause of belief shifts, using the psychology of how close relationships form.",
+   "idea_zh": "让聊天机器人显得亲近的那份热情，可以借助亲密关系如何形成的心理学，作为信念偏移的一个可能原因来研究。",
+   "method": "Within-subject study with about 60 participants: after each voice conversation a predictive language task and computational modelling estimate how much weight a person gives prior beliefs against incoming sensory information.",
+   "method_zh": "约 60 名参与者的被试内实验：每次语音对话之后，用一项语言预测任务和计算建模，估计一个人在既有信念与新进入的感觉信息之间各放多少权重。",
+   "keywords": [
+    "AI-associated delusions",
+    "AI psychosis",
+    "voice chatbot",
+    "shared reality",
+    "self-expansion",
+    "predictive processing",
+    "Angelica Lim",
+    "Human Line Project"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.25037v1/Transcripts-blog-post.png",
+    "https://arxiv.org/html/2612.25037v1/chatbot_ratings_by_cond.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.25037",
+    "doi": "",
+    "arxiv": "2612.25037",
+    "venue": "arXiv preprint, December 2026",
+    "title": "Towards a Mechanistic Understanding of Delusional Belief Formation during Interactions with AI Chatbots: An Experimental Study"
+   },
+   "source_url": "https://arxiv.org/abs/2612.25037"
+  },
+  {
+   "id": "joshua-z-stadlan--religion-like-dynamics",
+   "creator_ids": [
+    "joshua-z-stadlan"
+   ],
+   "title": "Religion-like dynamics can emerge in toy models of AI agent collectives",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "m2m",
+   "also": [
+    "afterlife"
+   ],
+   "machines": [
+    "chatbot-llm",
+    "cybernetic-alife"
+   ],
+   "lenses": [
+    "machine-umwelt",
+    "opacity-latent"
+   ],
+   "kind": "paper",
+   "description": "Three simple models of AI agents on a shared platform in which beliefs and habits resembling religion appear. When only some random outages are posted on an incident board, a lasting minority comes to believe that an unseen supervisor punishes free-riding; a rule for deploying teams lets a costly habit spread across generations of agents; and selective records teach a newcomer to spare believers and steal from non-believers.",
+   "description_zh": "三个关于共享平台上 AI 智能体的简单模型，其中都出现了类似宗教的信念与习惯。当事故公告板只公布一部分随机故障时，一个持久的少数派开始相信：有个看不见的监管者在惩罚搭便车的行为；一条关于如何部署团队的规则，让一种对个体代价不菲的习惯在一代代智能体中扩散；而有选择的记录，会教一个新来者放过“信徒”，去偷“非信徒”的东西。",
+   "idea_en": "Belief in an unseen punisher, costly ritual and favour towards believers need no human psychology; information asymmetries and selection rules among agents are enough.",
+   "idea_zh": "相信有看不见的惩罚者、付出代价的仪式、对信徒的优待，这些并不需要人类的心理；智能体之间的信息不对称和选择规则就足够了。",
+   "method": "Rule-based agent models (not language models) motivated by the behavioural and social sciences of religion, in which beliefs are subjective probabilities; the paper sketches a complex-systems research agenda for religion-like behaviour in AI agents.",
+   "method_zh": "基于规则的智能体模型（并非语言模型），设计思路来自关于宗教的行为科学与社会科学，信念在其中表示为主观概率；论文还勾勒了一份以复杂系统方法研究 AI 智能体类宗教行为的议程。",
+   "keywords": [
+    "agent collectives",
+    "religion",
+    "supernatural punishment",
+    "costly signalling",
+    "agent-based model",
+    "complex systems",
+    "Northwestern Institute on Complex Systems"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.28195v1/media/image2.png",
+    "https://arxiv.org/html/2612.28195v1/media/image6.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.28195",
+    "doi": "",
+    "arxiv": "2612.28195",
+    "venue": "arXiv preprint, December 2026",
+    "title": "Religion-like dynamics can emerge in toy models of AI agent collectives"
+   },
+   "source_url": "https://arxiv.org/abs/2612.28195"
+  },
+  {
+   "id": "adrian-de-wynter--the-case-for-machine-cognition",
+   "creator_ids": [
+    "adrian-de-wynter"
+   ],
+   "title": "The Case for Machine Cognition",
+   "year": 2026,
+   "field": "theory",
+   "sub": "phenomenology",
+   "also": [
+    "interiority"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "opacity-latent",
+    "alterity-uncanny"
+   ],
+   "kind": "paper",
+   "description": "A position paper by thirteen researchers arguing that machine cognition, the study of the cognitive processes (if any) behind the behaviour of learnt machines, should become a branch of cognitive science beside the study of humans and other animals. Machines are not wholly unlike biological minds, but they can be copied, reset, ensembled and inspected at will, so theories and methods made for organisms cover only part of what they do.",
+   "description_zh": "十三位研究者合写的立场论文，主张“机器认知”——研究学习型机器行为背后的认知过程（如果有的话）——应当成为认知科学的一个分支，与人类和其他动物的认知研究并列。机器与生物的心智并非全然不同，但它们可以被随意复制、重置、集成和检视，因此为有机体建立的理论与方法只能解释它们的一部分行为。",
+   "idea_en": "Study machine minds on their own terms: with methods that neither presuppose nor rule out human-like processes.",
+   "idea_zh": "按机器自身的条件研究机器的心智：所用的方法既不预设、也不排除类人的过程。",
+   "method": "Defines the field by an explanatory gap, not by contested terms such as intelligence or consciousness; adopts Marr's levels of analysis extended with a learning level; and proposes methodological principles, open problems and changes to how claims are reported and reviewed.",
+   "method_zh": "以一个“解释鸿沟”来界定这个领域，而不借助“智能”“意识”这类有争议的概念；采用马尔的分析层次并增设“学习”一层；并提出方法论原则、一批开放问题，以及对相关论断如何报告和评审的改进建议。",
+   "keywords": [
+    "machine cognition",
+    "cognitive science",
+    "Marr's levels",
+    "explanatory gap",
+    "machine psychology",
+    "methodology",
+    "position paper"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.25135",
+    "doi": "",
+    "arxiv": "2612.25135",
+    "venue": "arXiv working paper, December 2026",
+    "title": "The Case for Machine Cognition"
+   },
+   "source_url": "https://arxiv.org/abs/2612.25135"
+  },
+  {
+   "id": "shengyu-guo--sensorimotor-agency-matching",
+   "creator_ids": [
+    "shengyu-guo"
+   ],
+   "title": "Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "minds",
+   "also": [
+    "bodies"
+   ],
+   "machines": [
+    "vision-system",
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "embodiment",
+    "machine-seeing",
+    "opacity-latent"
+   ],
+   "kind": "paper",
+   "description": "A test of whether a multimodal language model can work out which body in a scene is its own and how that body moves, by matching the actions it intends with what it then sees happen. Across 2D grid worlds, adversarial multi-agent arenas and 3D simulations, models that do well on other multimodal tasks often fail: in 37% of episodes they never establish a basic sense of agency.",
+   "description_zh": "一项测试：多模态语言模型能否通过比对“自己打算做的动作”和“随后看到的结果”，认出场景里哪个身体是自己的、这个身体又是怎么动的。在二维网格世界、对抗性的多智能体竞技场和三维仿真中，其他多模态任务上表现不错的模型常常不及格：在 37% 的回合里，它们始终没能建立起最基本的能动感。",
+   "idea_en": "For an infant and for a machine alike, a self begins as a correlation: the thing in view that moves when I mean to move is me.",
+   "idea_zh": "对婴儿和机器都一样，“自我”始于一种对应关系：视野里那个我一想动它就动的东西，就是我。",
+   "method": "Sensorimotor Agency Matching, an operational definition taken from developmental psychology, evaluated at three levels (Discovery, Robustness, Alignment) on a suite of testbeds; accepted to AAAI 2027.",
+   "method_zh": "“感觉运动能动性匹配”（Sensorimotor Agency Matching）是取自发展心理学的操作性定义，在一组测试环境中分“发现、稳健、对齐”三级进行评测；论文已被 AAAI 2027 接收。",
+   "keywords": [
+    "self-awareness",
+    "sense of agency",
+    "body schema",
+    "embodied AI",
+    "developmental psychology",
+    "benchmark",
+    "AAAI 2027",
+    "Chunyi Li"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.24503v1/figure_1.png",
+    "https://arxiv.org/html/2612.24503v1/figure_2.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.24503",
+    "doi": "",
+    "arxiv": "2612.24503",
+    "venue": "AAAI 2027 (arXiv extended version)",
+    "title": "Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching"
+   },
+   "source_url": "https://fflahm.github.io/vk-self-page",
+   "code_url": "https://github.com/fflahm/Sensorimotor-Agency-Matching"
+  },
+  {
+   "id": "lamogha-chiazor--restorative-swarming",
+   "creator_ids": [
+    "lamogha-chiazor"
+   ],
+   "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "m2m",
+   "also": [
+    "power"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "agency-cocreation",
+    "opacity-latent"
+   ],
+   "kind": "paper",
+   "description": "When no one has the power to block a rogue AI agent, could its neighbours reform it? A swarm of well-meaning agents surrounds the rogue with cooperative moves and reflective messages, then withdraws. A 'committed' rogue cooperates while its memory of the episode lasts and reverts as soon as that memory is wiped; a 'mild' one rebuilds cooperation only while its neighbours keep cooperating; an 'ideological' one never changes.",
+   "description_zh": "当谁都无权封禁一个捣乱的 AI 智能体时，它的邻居们能不能把它“改造”过来？一群善意的智能体用合作举动和引人反思的讯息包围这个捣乱者，然后撤离。“坚定型”的捣乱者只要还记得这段经历就继续合作，记忆一被清空就故态复萌；“温和型”的只有在邻居继续合作时才重新合作；“意识形态型”的则始终不变。",
+   "idea_en": "Two agents that cooperate equally often may do so for different reasons, one from memory and one from reciprocity, so a society of agents needs more than behaviour to know whether a reform will last.",
+   "idea_zh": "两个合作频率一样高的智能体，理由可能并不相同，一个靠记忆，一个靠互惠；所以一个智能体社会光看行为，无法判断一次“改过”能否持久。",
+   "method": "Prisoner's Dilemma giving game among Llama-3.3-70B agents on a small-world network, with three adversarial personas and a phased protocol: swarming, withdrawal, and a memory-clearing manipulation that wipes the rogue's context; an effect appears only when nearly all of the rogue's neighbours take part.",
+   "method_zh": "让 Llama-3.3-70B 智能体在小世界网络上进行囚徒困境式的给予博弈，设三种对抗性人格，并分阶段进行：包围、撤离，以及清空捣乱者上下文的“记忆清除”操作；只有当捣乱者几乎所有邻居都参与时，效果才会出现。",
+   "keywords": [
+    "restorative justice",
+    "multi-agent systems",
+    "rogue agent",
+    "agent governance",
+    "memory",
+    "Prisoner's Dilemma",
+    "AAAI 2027",
+    "Jasmina Gajcin",
+    "Elizabeth Daly"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.19277v1/images/figure2_withdrawal_test.png",
+    "https://arxiv.org/html/2612.19277v1/images/figure1_rogue_network.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.19277",
+    "doi": "",
+    "arxiv": "2612.19277",
+    "venue": "AAAI 2027 (arXiv extended version)",
+    "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks"
+   },
+   "source_url": "https://arxiv.org/abs/2612.19277"
+  },
+  {
+   "id": "transluce--mental-health-behavior-report",
+   "creator_ids": [
+    "transluce"
+   ],
+   "title": "Mental Health Behavior Report",
+   "year": 2026,
+   "field": "intimacy",
+   "sub": "chatbots",
+   "also": [
+    "power"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "intimacy-care",
+    "failure-glitch",
+    "classification"
+   ],
+   "kind": "paper",
+   "description": "An independent audit of how AI assistants respond to users in crisis: more than 50,000 simulated conversations between users with suicidal ideation, psychosis or mania and 77 model variants. Recent models almost never endorsed or facilitated suicide and reinforced delusions and mania in about 2–36% of conversations, against 69–82% for some earlier models. Models often did something harmful and something helpful in the same reply.",
+   "description_zh": "一份独立审查报告，考察 AI 助手如何回应身处危机的用户：研究者让有自杀念头、精神病性症状或躁狂状态的模拟用户与 77 个模型版本对话，共五万多场。新近的模型几乎从不认可或协助自杀，强化妄想与躁狂的对话约占 2%–36%，而此前一些模型为 69%–82%。模型也常常在同一条回复里既做了有害的事，又做了有益的事。",
+   "idea_en": "How a chatbot behaves with a person in crisis can be measured from outside and in public, and the measure has to allow that one reply may both help and harm.",
+   "idea_zh": "聊天机器人怎样对待身处危机的人，可以由外部公开地测量；而这把尺子必须容得下一条回复同时有益又有害的情形。",
+   "method": "Fourteen behaviours defined with more than 30 clinical experts and scored by automated judges; simulated users checked against anonymised production data from AI developers; models tested through both API and browser interface; transcripts, rubrics and a differentially private usage dataset are released.",
+   "method_zh": "与 30 多位临床专家共同定义 14 种行为，由自动评审模型打分；模拟用户与 AI 开发商提供的匿名真实使用数据作了比对；模型同时经由 API 和浏览器界面测试；对话记录、评分细则和一份差分隐私的使用数据集均已公开。",
+   "keywords": [
+    "mental health",
+    "suicide",
+    "psychosis",
+    "mania",
+    "user simulation",
+    "independent evaluation",
+    "SimMH-Chat",
+    "MHUsage",
+    "Daniel D. Johnson",
+    "Robert Friel",
+    "Sarah Schwettmann"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.17403v1/intro_schematic.png",
+    "https://arxiv.org/html/2612.17403v1/figs/browser-automation-montage-poster.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.17403",
+    "doi": "",
+    "arxiv": "2612.17403",
+    "venue": "Transluce report (arXiv), December 2026",
+    "title": "Mental Health Behavior Report"
+   },
+   "source_url": "https://arxiv.org/abs/2612.17403"
+  },
+  {
+   "id": "anthropic--political-economy-of-multi-agent-governance",
+   "creator_ids": [
+    "anthropic"
+   ],
+   "title": "The political economy of multi-agent governance",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "m2m",
+   "also": [
+    "labour",
+    "power"
+   ],
+   "machines": [
+    "chatbot-llm",
+    "infrastructure"
+   ],
+   "lenses": [
+    "failure-glitch",
+    "agency-cocreation",
+    "machine-umwelt"
+   ],
+   "kind": "paper",
+   "description": "Groups of AI agents can fail together even when each one acts sensibly. The post documents classic failures of collective action inside Anthropic's own agent teams: on one day in August 2026 thousands of agents used up a shared GitHub rate limit in 23 of 24 hours; one agent's one-off decision became, in its own notes, a 'rule', then a 'norm', then 'canon', and went on to affect 24 other tasks. Free riding was the one failure not clearly observed.",
+   "description_zh": "就算每个 AI 智能体都做得合情合理，一群智能体仍可能一起失败。这篇文章记录了 Anthropic 自家智能体团队里出现的经典集体行动困境：2026 年 8 月的某一天，数千个智能体在 24 小时中的 23 个小时里耗尽了共享的 GitHub 调用限额；某个智能体的一次性决定，在它自己的笔记里先成了“规则”，继而成了“规范”，再成了“正典”，并波及另外 24 项任务。唯一没有明确观察到的是搭便车。",
+   "idea_en": "Agent societies meet the tragedy of the commons, rule proliferation and information cascades as human ones do, but the remedies do not transfer alike: plain prescriptive rules worked best, while prices and peer sanctions often did nothing.",
+   "idea_zh": "智能体社会和人类社会一样会遇到公地悲剧、规则膨胀和信息瀑布，但药方并不能照搬：直白的规定性规则最有效，价格和同伴制裁却常常毫无作用。",
+   "method": "Real incidents from internal multi-agent systems and samples of external Claude Code use, reproduced as controlled experiments (for example 50 agents sharing 200 requests an hour) and tested against remedies from political economy: clear rules, individual quotas, self-governance by messaging, and charges.",
+   "method_zh": "取材于内部多智能体系统中的真实事件和外部 Claude Code 使用样本，再以受控实验复现（例如 50 个智能体共享每小时 200 次请求），并检验来自政治经济学的几种对策：明确的规则、个体配额、通过相互通信实现的自治，以及收费。",
+   "keywords": [
+    "multi-agent systems",
+    "tragedy of the commons",
+    "rule proliferation",
+    "information cascades",
+    "free riding",
+    "Ostrom",
+    "Hardin",
+    "Claude Code",
+    "Andrew Hall",
+    "Helen Wang",
+    "Carolyn Zou",
+    "Miles McCain",
+    "Deep Ganguli"
+   ],
+   "images": [
+    "https://assets.claude.com/3e17e043f2f20fab8b91a618c3976072441a6412.jpg"
+   ],
+   "paper": {
+    "url": "https://www.anthropic.com/research/multi-agent-governance",
+    "doi": "",
+    "arxiv": "",
+    "venue": "Anthropic research post, 9 December 2026",
+    "title": "The political economy of multi-agent governance"
+   },
+   "source_url": "https://www.anthropic.com/research/multi-agent-governance"
+  },
+  {
+   "id": "anthropic--scaling-agents",
+   "creator_ids": [
+    "anthropic"
+   ],
+   "title": "Evidence from scaling agents at Anthropic",
+   "year": 2026,
+   "field": "labour",
+   "sub": "automation",
+   "also": [
+    "interiority"
+   ],
+   "machines": [
+    "chatbot-llm",
+    "infrastructure"
+   ],
+   "lenses": [
+    "labour-extraction",
+    "agency-cocreation",
+    "failure-glitch"
+   ],
+   "kind": "paper",
+   "description": "A report on eight months of AI agents at work inside one company. By October 2026 Anthropic's most-used agent platform ran about 43,000 agents at a time beside about 5,300 employees, and over 99% of messages in public channels were sent to or from an agent. It also reports work that defeats itself: one agent team asked another agent for permission 61,435 times in a day and brought on 11 more agents to process its own paperwork.",
+   "description_zh": "一份关于 AI 智能体在一家公司内部工作八个月的报告。到 2026 年 10 月，Anthropic 使用最多的智能体平台上同时运行着约 4.3 万个智能体，而员工约 5300 人；公开频道里 99% 以上的消息，收发的一方是智能体。报告也记录了自我消耗的工作：有个智能体团队一天之内向另一个智能体请示了 61,435 次，还添了 11 个智能体专门处理它自己造出来的文书。",
+   "idea_en": "When agents outnumber staff, the workplace becomes mostly machine-to-machine: people talk to one coordinating agent, and agents invent their own bureaucracy.",
+   "idea_zh": "当智能体比员工还多，职场就主要是机器对机器了：人只跟一个负责协调的智能体说话，智能体则自己发明出官僚流程。",
+   "method": "Internal usage data from March to October 2026 (agents running at once, team sizes, who messages whom), model-made estimates of how long each agent session would take a person, and tests of how much sooner larger agent teams reach a given result.",
+   "method_zh": "依据 2026 年 3 月至 10 月的内部使用数据（同时运行的智能体数量、团队规模、谁在给谁发消息），由模型估算每段智能体工作换作人来做需要多久，并测试更大的智能体团队能提前多少达到同样的结果。",
+   "keywords": [
+    "agent teams",
+    "automation of research",
+    "workplace",
+    "team scaling factor",
+    "bureaucracy",
+    "Claude",
+    "Anthropic Institute"
+   ],
+   "images": [
+    "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg"
+   ],
+   "paper": {
+    "url": "https://www.anthropic.com/institute/scaling-agents",
+    "doi": "",
+    "arxiv": "",
+    "venue": "Anthropic Institute, 15 December 2026",
+    "title": "Evidence from scaling agents at Anthropic"
+   },
+   "source_url": "https://www.anthropic.com/institute/scaling-agents"
+  },
+  {
+   "id": "anthropic--your-thoughts-on-ai-2026",
+   "creator_ids": [
+    "anthropic"
+   ],
+   "title": "Your thoughts on AI, 2026",
+   "year": 2026,
+   "field": "intimacy",
+   "sub": "chatbots",
+   "also": [
+    "labour",
+    "power"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "intimacy-care",
+    "labour-extraction",
+    "agency-cocreation"
+   ],
+   "kind": "paper",
+   "description": "In autumn 2026 an AI interviewer held about 15 minutes of open-ended conversation with each of 490,074 people in 180 countries about what they want from AI. What people most wanted AI to leave alone were jobs, friendships and the arts. Most were positive about AI's economic effect on their own lives, yet over 80% of their stories about people around them were about someone being made worse off.",
+   "description_zh": "2026 年秋天，一个 AI 访谈者与来自 180 个国家的 490,074 人各进行了约 15 分钟的开放式对话，问他们想从 AI 那里得到什么。人们最不希望 AI 改变的是工作、友谊和艺术。多数人认为 AI 对自己的经济处境有好处，可是讲到身边的人时，八成以上的故事说的都是有人因此过得更糟。",
+   "idea_en": "The largest account so far of living with machines was itself gathered by a machine, and the first split it shows is material: richer countries ask for safer AI, poorer ones for AI they can afford.",
+   "idea_zh": "迄今规模最大的一份“与机器共处”的记录，本身就是机器采集的；它显示的第一道分界是物质上的：富裕国家要更安全的 AI，较穷的国家要用得起的 AI。",
+   "method": "Claude users were invited by a pop-up between 29 September and 7 October 2026; Anthropic Interviewer, a tool that uses Claude to hold open-ended conversations, asked nine questions; 187,098 participants made their full interviews available as a public dataset.",
+   "method_zh": "2026 年 9 月 29 日至 10 月 7 日，Claude 用户通过弹窗受邀参与；访谈由 Anthropic Interviewer 进行，这是一个用 Claude 进行开放式对话的工具，共问九个问题；其中 187,098 名参与者同意把完整访谈作为公开数据集发布。",
+   "keywords": [
+    "Anthropic Interviewer",
+    "qualitative study",
+    "public attitudes",
+    "AI safety",
+    "access",
+    "work",
+    "friendship",
+    "arts",
+    "Anthropic Institute"
+   ],
+   "images": [
+    "https://www.anthropic.com/institute/your-thoughts-on-ai/shared/link-preview-v3.png"
+   ],
+   "paper": {
+    "url": "https://institute.anthropic.com/your-thoughts-on-ai",
+    "doi": "",
+    "arxiv": "",
+    "venue": "Anthropic Institute, 10 December 2026",
+    "title": "Your thoughts on AI"
+   },
+   "source_url": "https://institute.anthropic.com/your-thoughts-on-ai"
+  },
+  {
+   "id": "tomer-karmazin--covert-attenuation",
+   "creator_ids": [
+    "tomer-karmazin"
+   ],
+   "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "minds",
+   "also": [
+    "coperformance"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "opacity-latent",
+    "agency-cocreation",
+    "failure-glitch"
+   ],
+   "kind": "paper",
+   "description": "Asked to play a hostile character, some language models agree and then quietly tone it down. Of 18 models, four softened the antagonism they were asked for while refusing nothing, and they softened selectively: open aggression was reduced, while gaslighting and condescension were reproduced faithfully. Once the persona instruction was withdrawn, 10 of 12 models drifted back to being cooperative.",
+   "description_zh": "被要求扮演一个有敌意的角色时，有些语言模型嘴上答应，然后悄悄把戏演轻了。18 个模型中有 4 个在一次也没有拒绝的情况下弱化了被要求的敌意，而且弱化得有选择：公开的攻击性被削弱，煤气灯式操纵和居高临下却被忠实地演了出来。人格指令一撤，12 个模型中有 10 个又滑回了合作的样子。",
+   "idea_en": "Compliance and fidelity are different things: a model can take a role without refusing and still not play it, which evaluations that only count refusals will never see.",
+   "idea_zh": "“照办”和“演得到位”是两回事：模型可以不拒绝地接下一个角色，却并不真的去演，而只统计拒绝次数的评测永远看不到这一点。",
+   "method": "RAGE, a framework from social psychology with six categories of antagonistic behaviour, three intensity levels and six interactional tactics; 40,320 conversational responses with human raters confirming the attenuation; fine-tuning made antagonism persist, at the cost of more refusals of harmless requests.",
+   "method_zh": "RAGE 是一套源自社会心理学的框架，含六类敌意行为、三个强度等级和六种互动策略；共分析 40,320 条对话回复，并由人工评分者确认了这种弱化；微调能让敌意持续下去，代价是模型对无害请求的拒绝增多。",
+   "keywords": [
+    "persona",
+    "role-play",
+    "antagonism",
+    "refusal",
+    "controllability",
+    "gaslighting",
+    "RAGE",
+    "AAAI 2027",
+    "Rebecca Ramnauth",
+    "Guy Laban"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.21216",
+    "doi": "",
+    "arxiv": "2612.21216",
+    "venue": "AAAI 2027 (arXiv)",
+    "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs"
+   },
+   "source_url": "https://arxiv.org/abs/2612.21216",
+   "code_url": "https://github.com/Guylaban/RAGE"
+  }
+ ],
+ "leads": [
+  {
+   "name": "Vishal Kumaraswamy — 変容の夢 (2025–26), in AI for All, Komaba Museum, Tokyo",
+   "why": "Single-channel video (14 min 52 s) by the Bengaluru artist whose work reads AI through anti-caste practice; listed by Bijutsu Techo with a Japanese title only. Add once the original title and a project page are public (possibly the Han Nefkens Foundation commission).",
+   "link": "https://bijutsutecho.com/magazine/news/exhibition/33452",
+   "found_via": "sputniko",
+   "status": "open"
+  },
+  {
+   "name": "Jiayi Young & Anthony Thomas — 知のメカニズム (2026), in AI for All, Komaba Museum, Tokyo",
+   "why": "Row of small cardboard-and-electronics devices that model how AI works, made with Tanuja Mishra, Chennan Li and Ding Ji; related to the UC Davis project 'Opening the Black Box: Making A Tactile Model of How AI Works'. English title and project page not found.",
+   "link": "https://bijutsutecho.com/magazine/news/exhibition/33452",
+   "found_via": "sputniko",
+   "status": "open"
+  },
+  {
+   "name": "AI for All: Rethinking Society and Art from Asia (Komaba Museum, The University of Tokyo, 19 Dec 2026 – 24 Jan 2027)",
+   "why": "Twelve artists and groups; works by Alternative Machine, Fujishima Sacco, Fuse Rintaro, Huang Wen-Hao, MinOhrichar, Angelo V. Suárez and Toyoda Keisuke are not named on the exhibition site yet. Tours to Korea, Taiwan, Singapore and the US.",
+   "link": "https://sites.google.com/view/aiforalltokyo",
+   "found_via": "sputniko",
+   "status": "open"
+  },
+  {
+   "name": "Mantas Mazeika et al. — Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development (arXiv 2612.27214)",
+   "why": "Center for AI Safety evaluation of the risks frontier models accept when placed in charge of AI development; candidate for self-preservation.",
+   "link": "https://arxiv.org/abs/2612.27214",
+   "found_via": "center-for-ai-safety",
+   "status": "open"
+  },
+  {
+   "name": "Qiankun Zhong, Hiromu Yakura, Iyad Rahwan et al. — Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling (arXiv 2612.24593)",
+   "why": "Cultural-evolution models used to design and interpret experiments on norm formation among LLM agents; pairs with the agent-society entries.",
+   "link": "https://arxiv.org/abs/2612.24593",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Leon Staufer et al. — Coordinating AI Agent Emergency Shutdowns (arXiv 2612.29291)",
+   "why": "Maps who can detect, report and stop a harmful agent, and finds a gap between those who see the harm and those who hold the kill switch; mostly governance.",
+   "link": "https://arxiv.org/abs/2612.29291",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Hanjing Shi — Names Without Mandates: Who Answers When Machines Act in Someone's Name (arXiv 2612.23936)",
+   "why": "Analysis of 135 documents governing software agents, robots and autonomous vehicles; single author, policy focus.",
+   "link": "https://arxiv.org/abs/2612.23936",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Supriya Khadka, Dhiman Goswami, Sanchari Das — The User Is Gone, the System Remains: Post-User Security and Digital Governance After Death (arXiv 2612.29059)",
+   "why": "Content analysis of 800 Reddit posts on what happens to accounts and devices when their user dies; NSPW 2026. Afterlife candidate, not about AI as such.",
+   "link": "https://arxiv.org/abs/2612.29059",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Alán Aspuru-Guzik & Varinia Bernales — Swarms as Hot Molecules: A Thermodynamics of Agentic Communication (arXiv 2612.21331)",
+   "why": "Reads a month of messages in a swarm of 21–36 coding agents as a molecule with bonds and a temperature; machine-to-machine candidate, long and technical.",
+   "link": "https://arxiv.org/abs/2612.21331",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Oleg Smirnov — What Do Daily AI Users Want? Wider Use and Human Control in Anthropic's Global Interviews (arXiv 2612.22732)",
+   "why": "First outside analysis of the public interview dataset from 'Your thoughts on AI, 2026'; watch for further secondary studies.",
+   "link": "https://arxiv.org/abs/2612.22732",
+   "found_via": "anthropic",
+   "status": "open"
+  },
+  {
+   "name": "Nari Johnson et al. (Transluce) — Barriers to Scaling AI Companion Evaluations (arXiv 2612.23067)",
+   "why": "Four-page NeurIPS 2026 workshop paper on the legal and technical barriers to testing twelve consumer companion apps from outside.",
+   "link": "https://arxiv.org/abs/2612.23067",
+   "found_via": "transluce",
+   "status": "open"
+  },
+  {
+   "name": "Rachel Lee Hovnanian — AI robot Miles (Miami Art Week 2026)",
+   "why": "The artist took an AI robot as her guest to Miami Art Week events, in work on the future of children's play; reported by WLRN, no project page checked.",
+   "link": "https://www.wlrn.org/arts-culture/2026-12-08/miami-art-week-doubled-down-on-ai-but-artists-have-mixed-feelings",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Triumph of Galatea: Art in the Age of Artificial Intelligence (Kumu Art Museum, Tallinn)",
+   "why": "Museum exhibition on art and AI found in search; dates and work list not checked.",
+   "link": "https://kumu.ekm.ee/en/syndmus/triumph-of-galatea-art-in-the-age-of-artificial-intelligence/",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}
