@@ -1,0 +1,42 @@
+{
+ "sacco-fujishima--the-third-voice": {
+  "zh": "第三种声音",
+  "src": "translated"
+ },
+ "jiayi-young--the-machinery-of-knowing": {
+  "zh": "认知的机械",
+  "src": "translated"
+ },
+ "vishal-kumaraswamy--dreams-of-transformation": {
+  "zh": "变形之梦",
+  "src": "translated"
+ },
+ "nozomu-kubota--not-safe-for-whom": {
+  "zh": "对谁不安全？",
+  "src": "translated"
+ },
+ "alternative-machine--openlife": {
+  "zh": "OpenLife",
+  "src": "keep"
+ },
+ "atsushi-masumori--llm-agents-survival-instinct": {
+  "zh": "大语言模型智能体会表现出求生本能吗？一项糖域式模拟中的实证研究",
+  "src": "translated"
+ },
+ "alternative-machine--plantbot": {
+  "zh": "Plantbot",
+  "src": "keep"
+ },
+ "openai--staying-in-the-loop": {
+  "zh": "留在回路之中：衡量人类对智能体参与的 AI 研究的监督",
+  "src": "translated"
+ },
+ "tobias-bradford--imposter-machine": {
+  "zh": "冒充者机器",
+  "src": "translated"
+ },
+ "natalie-shapira--agents-of-chaos": {
+  "zh": "混沌的智能体",
+  "src": "translated"
+ }
+}

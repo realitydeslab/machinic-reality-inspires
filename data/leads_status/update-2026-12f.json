@@ -1,0 +1,34 @@
+{
+ "Vishal Kumaraswamy — 変容の夢 (2025–26), in AI for All, Komaba Museum, Tokyo": {
+  "status": "added",
+  "work_ids": [
+   "vishal-kumaraswamy--dreams-of-transformation"
+  ],
+  "note": "The exhibition site now gives the original title, dreams of transformation, and a description (read 2026-12-20); image verified at Bijutsu Techo.",
+  "pass": "2026-12f"
+ },
+ "Jiayi Young & Anthony Thomas — 知のメカニズム (2026), in AI for All, Komaba Museum, Tokyo": {
+  "status": "added",
+  "work_ids": [
+   "jiayi-young--the-machinery-of-knowing"
+  ],
+  "note": "English title The Machinery of Knowing and a full description are on the exhibition site (read 2026-12-20); collaborators are spelled there as Tanuja Mishra, Qiannan Li and Zhi Ding.",
+  "pass": "2026-12f"
+ },
+ "AI for All: Rethinking Society and Art from Asia (Komaba Museum, The University of Tokyo, 19 Dec 2026 – 24 Jan 2027)": {
+  "status": "added",
+  "work_ids": [
+   "sacco-fujishima--the-third-voice",
+   "jiayi-young--the-machinery-of-knowing",
+   "vishal-kumaraswamy--dreams-of-transformation",
+   "nozomu-kubota--not-safe-for-whom"
+  ],
+  "note": "Artist pages with titles and descriptions went up with the opening (read 2026-12-20). Four works added and the exhibition is now a collection (ai-for-all-2026). The works by Alternative Machine, Fuse Rintaro, MinOhrichar, Huang Wen-Hao, NOIZ and Angelo V. Suárez are separate leads in latest-2026-12f.",
+  "pass": "2026-12f"
+ },
+ "Triumph of Galatea: Art in the Age of Artificial Intelligence (Kumu Art Museum, Tallinn)": {
+  "status": "open",
+  "note": "Checked 2026-12-20: ran 13 Feb – 9 Aug 2026 in Kumu's contemporary art gallery as the opening show of the museum's 20th year; the page names Jens Settergren's Prototype (IV) (2022). Full work list still to be read.",
+  "pass": "2026-12f"
+ }
+}

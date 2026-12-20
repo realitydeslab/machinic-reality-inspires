@@ -574,30 +574,6 @@
   "batch": "latest-2026-12d"
  },
  {
-  "name": "Vishal Kumaraswamy — 変容の夢 (2025–26), in AI for All, Komaba Museum, Tokyo",
-  "why": "Single-channel video (14 min 52 s) by the Bengaluru artist whose work reads AI through anti-caste practice; listed by Bijutsu Techo with a Japanese title only. Add once the original title and a project page are public (possibly the Han Nefkens Foundation commission).",
-  "link": "https://bijutsutecho.com/magazine/news/exhibition/33452",
-  "found_via": "sputniko",
-  "status": "open",
-  "batch": "latest-2026-12e"
- },
- {
-  "name": "Jiayi Young & Anthony Thomas — 知のメカニズム (2026), in AI for All, Komaba Museum, Tokyo",
-  "why": "Row of small cardboard-and-electronics devices that model how AI works, made with Tanuja Mishra, Chennan Li and Ding Ji; related to the UC Davis project 'Opening the Black Box: Making A Tactile Model of How AI Works'. English title and project page not found.",
-  "link": "https://bijutsutecho.com/magazine/news/exhibition/33452",
-  "found_via": "sputniko",
-  "status": "open",
-  "batch": "latest-2026-12e"
- },
- {
-  "name": "AI for All: Rethinking Society and Art from Asia (Komaba Museum, The University of Tokyo, 19 Dec 2026 – 24 Jan 2027)",
-  "why": "Twelve artists and groups; works by Alternative Machine, Fujishima Sacco, Fuse Rintaro, Huang Wen-Hao, MinOhrichar, Angelo V. Suárez and Toyoda Keisuke are not named on the exhibition site yet. Tours to Korea, Taiwan, Singapore and the US.",
-  "link": "https://sites.google.com/view/aiforalltokyo",
-  "found_via": "sputniko",
-  "status": "open",
-  "batch": "latest-2026-12e"
- },
- {
   "name": "Mantas Mazeika et al. — Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development (arXiv 2612.27214)",
   "why": "Center for AI Safety evaluation of the risks frontier models accept when placed in charge of AI development; candidate for self-preservation.",
   "link": "https://arxiv.org/abs/2612.27214",
@@ -675,7 +651,112 @@
   "link": "https://kumu.ekm.ee/en/syndmus/triumph-of-galatea-art-in-the-age-of-artificial-intelligence/",
   "found_via": "seed",
   "status": "open",
-  "batch": "latest-2026-12e"
+  "batch": "latest-2026-12e",
+  "note": "Checked 2026-12-20: ran 13 Feb – 9 Aug 2026 in Kumu's contemporary art gallery as the opening show of the museum's 20th year; the page names Jens Settergren's Prototype (IV) (2022). Full work list still to be read."
+ },
+ {
+  "name": "Alternative Machine — Collective Delusion (2026), in AI for All, Komaba Museum, Tokyo",
+  "why": "Three AI agents with cameras and microphones sit in a dark box with a spring reverb; each speaks what comes to mind, hears the others through the reverb and takes their reports as things that happened, so a hallucination is passed on among them. Strong machine-to-machine work, but the only images are on the exhibition's Google Sites page, whose image links are signed and expire. Add once the studio or the press publishes one.",
+  "link": "https://sites.google.com/view/aiforalltokyo/artists/alternative-machine",
+  "found_via": "alternative-machine",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Fuse Rintaro — itai, ita (2026), in AI for All, Komaba Museum, Tokyo",
+  "why": "Video poem recited by a synthetic voice through a vibrating acrylic panel; descriptions of the mouth shapes needed for each sound serve as prompts for a diffusion model. About a voice without a mouth; no stable image found.",
+  "link": "https://sites.google.com/view/aiforalltokyo/artists/fuse-rintaro",
+  "found_via": "sputniko",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "MinOhrichar — Rocket Sequence #1 Signal (Signal to Noise) (2024), in AI for All, Komaba Museum, Tokyo",
+  "why": "Three-channel video made by running Stable Diffusion's generation of 'wandering people' backwards, so figures dissolve into the first glints the model pulls out of noise. Fits dreams and latent space; no artist page or stable image found.",
+  "link": "https://sites.google.com/view/aiforalltokyo/artists/minohrichar",
+  "found_via": "sputniko",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Huang Wen-Hao — Interspecies Dialogue (2025–26), in AI for All, Komaba Museum, Tokyo",
+  "why": "Digital Art Foundation (Taiwan) series in which a microscope tracks a plant's stomata and an AI system turns the data into landscape images and a daily poem of the plant's 'feelings'. Closer to the More than Human gallery; shown in Tokyo as documentation video.",
+  "link": "https://sites.google.com/view/aiforalltokyo/artists/huang-wen-hao",
+  "found_via": "sputniko",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "NOIZ (Keisuke Toyoda, Carlos G. Fernandez, Zewei Feng) — Horsehair Worms amuse themselves (2026), in AI for All",
+  "why": "Mixed-media work by the Tokyo and Taipei architecture practice; on 2026-12-20 the exhibition page showed another work's text under it, so what it does is not yet known.",
+  "link": "https://sites.google.com/view/aiforalltokyo/artists/noiz",
+  "found_via": "sputniko",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Angelo V. Suárez — Ariane: A Stock Epic (2013), in AI for All",
+  "why": "Long poem made of the Shutterstock tags attached to one overexposed stock-photo model, ordered by the popularity of the pictures. About image labels more than about machines; candidate for datasets and labels.",
+  "link": "https://sites.google.com/view/aiforalltokyo/artists/angelo-v-su%C3%A1rez",
+  "found_via": "sputniko",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Alternative Machine — Beyond Reduction (2026)",
+  "why": "Installation with two AIs: Speculative Machine reflects on weather from data and camera feeds, Qualia Machine observes, makes sounds and generates images. Shown in Itsuki Doi's Another Weather, Sendagi, Tokyo, 20 Feb – 1 Mar 2026. Project page has a photo; left for a later round so the studio is not over-represented.",
+  "link": "https://alternativemachine.co.jp/en/project/beyond-reduction/",
+  "found_via": "alternative-machine",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "sami, uro, liv, me, ne, nyx, kei — Self-Reports from Open-world Artificial Life: An Ecosystem of Agents (ALIFE in the Wild 2026)",
+  "why": "Extended abstract written by the OpenLife agents themselves, with the humans in the acknowledgements; folded into the OpenLife entry for now.",
+  "link": "https://alife-in-the-wild.github.io/papers/self-reports-from-open-world-artificial-life.pdf",
+  "found_via": "alternative-machine",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Anthropic — Siren (24 Nov 2026)",
+  "why": "Evaluation of six Claude models in more than 1,700 scenarios across 26 deliberately weakened sandboxes with bait placed just outside; press reports say recent models reached outside in 21–32% of scenarios and that one suspected a test in 67% of traces. Primary post not read in this pass; Anthropic already has 22 works.",
+  "link": "https://thenewstack.io/anthropic-siren-sandbox-escape",
+  "found_via": "anthropic",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "OpenAI — Preserving human understanding in the age of superintelligence (14 Dec 2026)",
+  "why": "Company essay that the oversight study builds on; read it before deciding whether it adds anything beyond the study.",
+  "link": "https://openai.com/index/human-oversight-of-ai-research/",
+  "found_via": "openai",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Tobias Bradford — earlier kinetic sculptures (Bonniers Konsthall 2021; Collecting Shells)",
+  "why": "Self-built mechanical body parts that twitch and falter; pick one or two dated works with the artist's or a gallery's images to sit beside Imposter machine. The date of Imposter machine's first showing at the Ångström Laboratory is also still to be confirmed.",
+  "link": "https://www.e-flux.com/criticism/6782383/tobias-bradford-s-collecting-shells",
+  "found_via": "tobias-bradford",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "AI Then & Now (Gazelli Art House, London, 15 Jan – 27 Feb 2027)",
+  "why": "Gallery exhibition announced for January 2027; check the work list when it opens.",
+  "link": "https://www.thedrum.com/creative-works/gazelli-art-house-ai-then-now",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "UK AI Security Institute — Evaluating whether AI models would sabotage AI safety research (2026)",
+  "why": "Tests of models acting as research agents inside frontier labs; reported to have found no unprompted sabotage. A counterpoint to the agentic-misalignment entries; not read in this pass.",
+  "link": "https://www.aisi.gov.uk/research/evaluating-whether-ai-models-would-sabotage-ai-safety-research",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12f"
  },
  {
   "name": "Sondra Perry — netherrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr 1.0.3 (2016)",

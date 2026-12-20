@@ -26,6 +26,7 @@ alexandra-daisy-ginsberg | Alexandra Daisy Ginsberg | 2 works
 ali-ladak | Ali Ladak | 1 works
 alicia-framis | Alicia Framis | 1 works
 allison-koenecke | Allison Koenecke | 1 works
+alternative-machine | Alternative Machine | 2 works
 alvin-lucier | Alvin Lucier | 1 works
 amanda-wasielewski | Amanda Wasielewski | 1 works
 amazon | Amazon | 1 works
@@ -63,6 +64,7 @@ arthur-ganson | Arthur Ganson | 3 works
 arvida-bystrom | Arvida Byström | 1 works
 arvind-narayanan | Arvind Narayanan | 1 works
 atm-mizanur-rahman | ATM Mizanur Rahman | 1 works
+atsushi-masumori | Atsushi Masumori | 3 works
 auger-loizeau | Auger-Loizeau | 1 works
 automato-farm | automato.farm | 5 works
 avi-schiffmann | Avi Schiffmann | 1 works
@@ -350,6 +352,7 @@ jennifer-rhee | Jennifer Rhee | 1 works
 jennifer-walshe | Jennifer Walshe | 2 works
 jia-deng | Jia Deng | 1 works
 jiabao-li | Jiabao Li | 5 works
+jiayi-young | Jiayi Young | 1 works
 jibo-inc | Jibo, Inc. | 1 works
 jill-magid | Jill Magid | 2 works
 jill-walker-rettberg | Jill Walker Rettberg | 1 works
@@ -580,6 +583,7 @@ nadine-lessio | Nadine Lessio | 1 works
 nam-june-paik | Nam June Paik | 4 works
 nan-hu | Nan Hu | 1 works
 nasa-jpl | NASA Jet Propulsion Laboratory | 1 works
+natalie-shapira | Natalie Shapira | 1 works
 nate-soares | Nate Soares | 1 works
 nathaniel-rochester | Nathaniel Rochester | 1 works
 navid-navab | Navid Navab | 1 works
@@ -603,10 +607,10 @@ norbert-wiener | Norbert Wiener | 2 works
 norman-white | Norman White | 2 works
 notabugsplat | #NotABugSplat collective | 1 works
 nouf-aljowaysir | Nouf Aljowaysir | 2 works
-nozomu-kubota | Nozomu Kubota | 1 works
+nozomu-kubota | Nozomu Kubota | 2 works
 nye-thompson | Nye Thompson | 2 works
 oio | oio | 1 works
-openai | OpenAI | 3 works
+openai | OpenAI | 4 works
 oriza-hirata | Oriza Hirata | 3 works
 orlan | ORLAN | 1 works
 ory-laboratory | Ory Laboratory | 1 works
@@ -714,6 +718,7 @@ ryan-white | Ryan White | 1 works
 ryat-yezbick | Ryat Yezbick | 1 works
 ryota-kanai | Ryota Kanai | 1 works
 saber-zerhoudi | Saber Zerhoudi | 1 works
+sacco-fujishima | Sacco Fujishima | 1 works
 safiya-umoja-noble | Safiya Umoja Noble | 1 works
 saki-maruyama | Saki Maruyama | 3 works
 sam-andy-zuchero | Sam and Andy Zuchero | 1 works
@@ -804,7 +809,7 @@ tabita-rezaire | Tabita Rezaire | 1 works
 tactical-tech | Tactical Tech | 1 works
 takahiro-yamaguchi | Takahiro Yamaguchi (yang02) | 3 works
 takanori-shibata | Takanori Shibata | 1 works
-takashi-ikegami | Takashi Ikegami | 5 works
+takashi-ikegami | Takashi Ikegami | 8 works
 takayuki-todo | Takayuki Todo | 2 works
 tao-ye | Tao Ye | 1 works
 te-hiku-media | Te Hiku Media | 1 works
@@ -823,6 +828,7 @@ thomas-metzinger | Thomas Metzinger | 1 works
 timnit-gebru | Timnit Gebru | 1 works
 timo-arnall | Timo Arnall | 1 works
 timo-toots | Timo Toots | 1 works
+tobias-bradford | Tobias Bradford | 1 works
 tobias-rees | Tobias Rees | 1 works
 tod-machover | Tod Machover | 1 works
 tom-b-brown | Tom B. Brown | 1 works
@@ -858,6 +864,7 @@ vilem-flusser | Vilém Flusser | 1 works
 vincent-fournier | Vincent Fournier | 1 works
 vinzenz-aubry | Vinzenz Aubry | 1 works
 virginia-eubanks | Virginia Eubanks | 1 works
+vishal-kumaraswamy | Vishal Kumaraswamy | 1 works
 vladan-joler | Vladan Joler | 5 works
 w-grey-walter | W. Grey Walter | 2 works
 w-ross-ashby | W. Ross Ashby | 2 works

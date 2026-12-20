@@ -1827,6 +1827,45 @@
   "note": "Overview and analysis pages read 2026-12-19; added."
  },
  {
+  "name": "Vishal Kumaraswamy — 変容の夢 (2025–26), in AI for All, Komaba Museum, Tokyo",
+  "why": "Single-channel video (14 min 52 s) by the Bengaluru artist whose work reads AI through anti-caste practice; listed by Bijutsu Techo with a Japanese title only. Add once the original title and a project page are public (possibly the Han Nefkens Foundation commission).",
+  "link": "https://bijutsutecho.com/magazine/news/exhibition/33452",
+  "found_via": "sputniko",
+  "status": "covered",
+  "batch": "latest-2026-12e",
+  "work_ids": [
+   "vishal-kumaraswamy--dreams-of-transformation"
+  ],
+  "note": "The exhibition site now gives the original title, dreams of transformation, and a description (read 2026-12-20); image verified at Bijutsu Techo."
+ },
+ {
+  "name": "Jiayi Young & Anthony Thomas — 知のメカニズム (2026), in AI for All, Komaba Museum, Tokyo",
+  "why": "Row of small cardboard-and-electronics devices that model how AI works, made with Tanuja Mishra, Chennan Li and Ding Ji; related to the UC Davis project 'Opening the Black Box: Making A Tactile Model of How AI Works'. English title and project page not found.",
+  "link": "https://bijutsutecho.com/magazine/news/exhibition/33452",
+  "found_via": "sputniko",
+  "status": "covered",
+  "batch": "latest-2026-12e",
+  "work_ids": [
+   "jiayi-young--the-machinery-of-knowing"
+  ],
+  "note": "English title The Machinery of Knowing and a full description are on the exhibition site (read 2026-12-20); collaborators are spelled there as Tanuja Mishra, Qiannan Li and Zhi Ding."
+ },
+ {
+  "name": "AI for All: Rethinking Society and Art from Asia (Komaba Museum, The University of Tokyo, 19 Dec 2026 – 24 Jan 2027)",
+  "why": "Twelve artists and groups; works by Alternative Machine, Fujishima Sacco, Fuse Rintaro, Huang Wen-Hao, MinOhrichar, Angelo V. Suárez and Toyoda Keisuke are not named on the exhibition site yet. Tours to Korea, Taiwan, Singapore and the US.",
+  "link": "https://sites.google.com/view/aiforalltokyo",
+  "found_via": "sputniko",
+  "status": "covered",
+  "batch": "latest-2026-12e",
+  "work_ids": [
+   "sacco-fujishima--the-third-voice",
+   "jiayi-young--the-machinery-of-knowing",
+   "vishal-kumaraswamy--dreams-of-transformation",
+   "nozomu-kubota--not-safe-for-whom"
+  ],
+  "note": "Artist pages with titles and descriptions went up with the opening (read 2026-12-20). Four works added and the exhibition is now a collection (ai-for-all-2026). The works by Alternative Machine, Fuse Rintaro, MinOhrichar, Huang Wen-Hao, NOIZ and Angelo V. Suárez are separate leads in latest-2026-12f."
+ },
+ {
   "name": "Tomás Laurenzo — Memoirs of the Blind (2018)",
   "why": "Installation that captures and shows visitors only when the face detector sees their eyes closed; in the machine-vision database; laurenzo.net/projects/memoirs-of-the-blind/.",
   "link": "https://laurenzo.net/projects/memoirs-of-the-blind/",

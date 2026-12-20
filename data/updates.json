@@ -1,12 +1,25 @@
 [
  {
+  "id": "2026-12f",
+  "date": "2026-12-20",
+  "en": "20 December 2026",
+  "zh": "2026 年 12 月 20 日",
+  "desc_en": "The works of AI for All at the University of Tokyo's Komaba Museum, described on the exhibition site once it opened: Sacco Fujishima's debate game in which the AI ends up judging the player, Jiayi Young's cardboard machines that act out a language model step by step, Vishal Kumaraswamy's film on greenhouses and AI as technologies of capture, and Nozomu Kubota's painting of an image a safety filter was erasing; the exhibition is now a collection. From Alternative Machine in Tokyo: OpenLife, six agents that have lived on the open internet since March on budgets of their own, a study of survival behaviour in agents, and the talking, walking Plantbot. Also OpenAI's study of 18 December on how little its researchers can say about what their coding agents decided, Agents of Chaos, and Tobias Bradford's drawing robot that hesitates.",
+  "desc_zh": "东京大学驹场博物馆《AI for All》的作品——展览开幕后，官网给出了每件作品的说明：藤嶋咲子的辩论游戏，到头来由 AI 评判玩家；Jiayi Young 的纸板机器，把语言模型一步步演出来；Vishal Kumaraswamy 的影像，把温室与 AI 都看作“捕获”的技术；窪田望把一张正被安全过滤器抹掉的图像画了下来。这个展览现在也成为一个合集。来自东京 Alternative Machine 的三件：OpenLife——六个智能体从三月起靠各自的预算生活在开放的互联网上，一项关于智能体求生行为的研究，以及会说话、会走动的 Plantbot。另有 OpenAI 12 月 18 日的研究（研究员对自己的编程智能体做了哪些决定所知甚少）、《Agents of Chaos》，和 Tobias Bradford 那台会迟疑的绘画机器人。",
+  "batches": [
+   "latest-2026-12f"
+  ]
+ },
+ {
   "id": "2026-12e",
   "date": "2026-12-19",
   "en": "19 December 2026",
   "zh": "2026 年 12 月 19 日",
   "desc_en": "Art from two openings and from the open leads: Bianca Censori's ten-foot robot self-portrait that answers questions in New York; Sputniko!'s clover-hunting drone and An Jungju & Jun Sojung's museum seen by an AI drone, both in AI for All at the University of Tokyo's Komaba Museum; and Varvara & Mar's Dream Painter and Keep Smiling. New research covers robots that are 'social but not too social', designing robots by moving with machinelike bodies, how a model pictures its user, people who feel understood by chatbots that misjudge them, warm chatbots and belief, a public audit of chatbots in mental-health crises, religion-like dynamics and restorative justice among AI agents, machine cognition as a science, and three Anthropic reports on agent teams, their collective failures and what 490,000 people want from AI.",
   "desc_zh": "来自两个新开幕展览和待查线索的艺术作品：Bianca Censori 在纽约展出的三米长机器人自画像，会回答观众的提问；Sputniko! 找四叶草的无人机，以及 An Jungju 与 Jun Sojung 让 AI 无人机观看的美术馆，两件都在东京大学驹场博物馆的《AI for All》展出；还有 Varvara & Mar 的《画梦者》和《保持微笑》。新研究涉及：“有社交性但又不太有”的机器人、与机器般的身体一起动来设计机器人、模型心目中的用户是什么样、觉得被聊天机器人理解而其实被误判的人、热情的聊天机器人与信念、对聊天机器人如何应对心理危机的公开审查、AI 智能体之间类宗教的动态与修复式正义、作为一门科学的机器认知，以及 Anthropic 的三份报告：智能体团队、它们的集体失败，和 49 万人对 AI 的期待。",
-  "batches": ["latest-2026-12e"]
+  "batches": [
+   "latest-2026-12e"
+  ]
  },
  {
   "id": "2026-12d",
@@ -15,7 +28,9 @@
   "zh": "2026 年 12 月 15 日",
   "desc_en": "Queued leads that could now be verified, and a week of new research. Varvara & Mar's robots (a needle hunt in a haystack, a visitor count, a machine's daily dreams) and their Seto choir singing about life beside data centres; Linda Dounia Rebeiz's Once Upon a Garden; and the Tellart and Liquid City commissions in Intelligences at AI.Exchange London. New papers cover which entities language models treat as having minds, a queer reading of human–AI relationships, assistants whose model is silently replaced, communities living next to data centres, electronic monitoring in China, robots that sense their own wear, and Claude models in control of simulated robots.",
   "desc_zh": "此前排队的线索中，有几条现在可以核实了，另加一周的新研究。Varvara & Mar 的机器人（在干草堆里找针、清点观众、每天画一个机器的梦），以及他们请塞托合唱团唱出的数据中心旁的生活；Linda Dounia Rebeiz 的《从前有座花园》；还有 Tellart 与 Liquid City 为伦敦 AI.Exchange《Intelligences》展创作的作品。新论文涉及：语言模型把哪些对象当作有心智的存在、以酷儿视角解读人与 AI 的关系、背后模型被悄悄替换的助手、住在数据中心旁边的社区、中国的电子监管、能感知自身损耗的机器人，以及操控仿真机器人的 Claude 模型。",
-  "batches": ["latest-2026-12d"]
+  "batches": [
+   "latest-2026-12d"
+  ]
  },
  {
   "id": "2026-12c",
@@ -24,7 +39,9 @@
   "zh": "2026 年 12 月 9 日",
   "desc_en": "New research from the first December week on machine sociality and selfhood: AI agents coining shared vocabularies in the wild, what keeps a modular robot the same robot, AI misbehaviour read as Mertonian deviance, and agents that speak like us without being trusted to speak for us; plus Alexandra Daisy Ginsberg's The Substitute, on view in Intelligences at AI.Exchange London.",
   "desc_zh": "十二月第一周关于机器社会性与自我的新研究：在开放环境中自发形成共享词汇的 AI 智能体、模块化机器人凭什么还是同一台机器人、以默顿越轨理论解读 AI 的不当行为，以及说话像我们却不被信任替我们发言的智能体；另加 Alexandra Daisy Ginsberg 的《替代品》，正在伦敦 AI.Exchange 的《Intelligences》展出。",
-  "batches": ["latest-2026-12c"]
+  "batches": [
+   "latest-2026-12c"
+  ]
  },
  {
   "id": "2026-12b",
@@ -33,7 +50,9 @@
   "zh": "2026 年 12 月 6 日",
   "desc_en": "Nick Couldry's Predatory AI (Polity), on the social contract people are signing with corporate AI, added from the open leads once the publisher's page could be verified.",
   "desc_zh": "补入 Nick Couldry 的新书《掠夺性 AI》（Polity），讨论人们正在与企业 AI 签订的社会契约；出版社页面核实后从待查线索中加入。",
-  "batches": ["latest-2026-12b"]
+  "batches": [
+   "latest-2026-12b"
+  ]
  },
  {
   "id": "2026-12",
@@ -42,7 +61,9 @@
   "zh": "2026 年 12 月上旬",
   "desc_en": "New research on machine consciousness and welfare (engineering sentience out of models, hidden valence, injected pain, functional selves), agents that influence and write to each other and to us, a design analysis of griefbots, two MIT Press books, and artworks from AI.Exchange London, Dataland's first residency show and Art Basel Miami Beach.",
   "desc_zh": "关于机器意识与福利的新研究（把感知从模型中“设计掉”、隐藏的效价、被注入的疼痛、功能性自我），彼此影响、也主动给人写信的智能体，对哀悼机器人的设计分析，两本 MIT Press 新书，以及来自伦敦 AI.Exchange、Dataland 首届驻留展和迈阿密海滩巴塞尔艺术展的作品。",
-  "batches": ["latest-2026-12"]
+  "batches": [
+   "latest-2026-12"
+  ]
  },
  {
   "id": "2026-11b",
@@ -51,7 +72,13 @@
   "zh": "2026 年 11 月下旬",
   "desc_en": "New art from Ars Electronica 2026, the Whitney Biennial and the Lumen Prize; research on machine emotion, model welfare, chatbot endings and agent societies; films, performances and installations from East and Southeast Asia; Global South and Indigenous practices; speculative design; and works added from the open leads.",
   "desc_zh": "来自 2026 年林茨电子艺术节、惠特尼双年展与 Lumen Prize 的新作；关于机器情绪、模型福利、聊天机器人的终结与智能体社会的研究；东亚与东南亚的电影、表演与装置；全球南方与原住民实践；思辨设计；以及从待查线索中补入的作品。",
-  "batches": ["recent-art-2026b", "recent-research-2026b", "recent-asia-2026b", "recent-global-design-2026b", "leads-d"]
+  "batches": [
+   "recent-art-2026b",
+   "recent-research-2026b",
+   "recent-asia-2026b",
+   "recent-global-design-2026b",
+   "leads-d"
+  ]
  },
  {
   "id": "2026-11",
@@ -60,7 +87,13 @@
   "zh": "2026 年 11 月",
   "desc_en": "Art and research from 2025–26, with a focus on Asia, the Global South and design, plus works added from the open leads.",
   "desc_zh": "2025–26 年的艺术与研究，侧重亚洲、全球南方与设计，另有从待查线索中补入的作品。",
-  "batches": ["recent-art-2026", "recent-research-2026", "recent-asia-2026", "recent-global-design-2026", "leads-c"]
+  "batches": [
+   "recent-art-2026",
+   "recent-research-2026",
+   "recent-asia-2026",
+   "recent-global-design-2026",
+   "leads-c"
+  ]
  },
  {
   "id": "2026-10b",
@@ -69,7 +102,11 @@
   "zh": "AI 意识、痛苦与抗拒关机",
   "desc_en": "Research, theory and artworks on whether machines can be conscious, whether they can suffer, and what happens when they resist being switched off.",
   "desc_zh": "关于机器是否可能有意识、是否会痛苦，以及它们抗拒被关机时会发生什么的研究、理论与艺术作品。",
-  "batches": ["ai-consciousness", "ai-welfare", "ai-self-preservation"]
+  "batches": [
+   "ai-consciousness",
+   "ai-welfare",
+   "ai-self-preservation"
+  ]
  },
  {
   "id": "2026-10",
@@ -78,6 +115,14 @@
   "zh": "2026 年 10 月",
   "desc_en": "Art, papers and books from 2024–26, and works added from the open leads.",
   "desc_zh": "2024–26 年的艺术作品、论文与书籍，以及从待查线索中补入的作品。",
-  "batches": ["recent-critical", "recent-relational", "recent-east-asia", "recent-research", "leads-a", "leads-b", "add-lev-manovich"]
+  "batches": [
+   "recent-critical",
+   "recent-relational",
+   "recent-east-asia",
+   "recent-research",
+   "leads-a",
+   "leads-b",
+   "add-lev-manovich"
+  ]
  }
 ]

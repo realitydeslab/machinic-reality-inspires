@@ -23776,5 +23776,155 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "img:https://images-eflux.b-cdn.net/assets/132786f0-068e-41c3-be98-1dcd0327c4d0.jpg": {
+  "url": "https://images-eflux.b-cdn.net/assets/132786f0-068e-41c3-be98-1dcd0327c4d0.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://bt.imgix.net/magazine/33452/content/1796975157829_2628024436e15f51db74e6695f092f61.png": {
+  "url": "https://bt.imgix.net/magazine/33452/content/1796975157829_2628024436e15f51db74e6695f092f61.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://bt.imgix.net/magazine/33452/content/1796975151649_511bdadcaaefd50360b32cc8462847e9.jpg": {
+  "url": "https://bt.imgix.net/magazine/33452/content/1796975151649_511bdadcaaefd50360b32cc8462847e9.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://nozomukubota.com/wp-content/uploads/2026/09/att.Mif37AWKiaa1MUk8F9lIkCSCs5Cy63aJMpFt71OBcto-2.jpg": {
+  "url": "https://nozomukubota.com/wp-content/uploads/2026/09/att.Mif37AWKiaa1MUk8F9lIkCSCs5Cy63aJMpFt71OBcto-2.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://i0.wp.com/nozomukubota.com/wp-content/uploads/2026/09/att.Fikzy_uxkp78Oj7MQTR-Xd3mbxqXyzC_RJTw9jaaMUg-6.jpg?resize=1024%2C643&ssl=1": {
+  "url": "https://i0.wp.com/nozomukubota.com/wp-content/uploads/2026/09/att.Fikzy_uxkp78Oj7MQTR-Xd3mbxqXyzC_RJTw9jaaMUg-6.jpg?resize=1024%2C643&ssl=1",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://i0.wp.com/nozomukubota.com/wp-content/uploads/2026/09/att.CldbQNA5V5WREp8SkQyoAO58JerIs1hnqE2X-OwUVHw-2.jpg?resize=1024%2C683&ssl=1": {
+  "url": "https://i0.wp.com/nozomukubota.com/wp-content/uploads/2026/09/att.CldbQNA5V5WREp8SkQyoAO58JerIs1hnqE2X-OwUVHw-2.jpg?resize=1024%2C683&ssl=1",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:mp4:https://openlife.theirinc.app/alife2026wild/openlife_video-fhd.mp4": {
+  "url": "https://openlife.theirinc.app/alife2026wild/openlife_video-fhd.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://openlife.theirinc.app/alife2026wild/openlife_video-fhd.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://openworld-alife.com/img/card.png": {
+  "url": "https://openworld-alife.com/img/card.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://alternativemachine.co.jp/images/openlife_hu_7511d69640354e1e.png": {
+  "url": "https://alternativemachine.co.jp/images/openlife_hu_7511d69640354e1e.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.1162/isal.a.1036": {
+  "doi": "10.1162/isal.a.1036",
+  "ok": true,
+  "type": "doi",
+  "title": "OpenLife: Toward Open-World Artificial Life with Autonomous LLM Agents",
+  "year": 2026,
+  "venue": "ALIFE 2026: Proceedings of the 2026 Artificial Life Conference",
+  "url": "https://doi.org/10.1162/isal.a.1036"
+ },
+ "arxiv:2606.31046": {
+  "arxiv": "2606.31046",
+  "ok": true,
+  "type": "arxiv",
+  "title": "OpenLife: Toward Open-World Artificial Life with Autonomous LLM Agents",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2606.31046"
+ },
+ "arxiv:2508.12920": {
+  "arxiv": "2508.12920",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Do Large Language Model Agents Exhibit a Survival Instinct? An Empirical Study in a Sugarscape-Style Simulation",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2508.12920"
+ },
+ "img:https://alternativemachine.co.jp/images/plantbot_2_hu_3ac2589895ff0b1.png": {
+  "url": "https://alternativemachine.co.jp/images/plantbot_2_hu_3ac2589895ff0b1.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://alternativemachine.co.jp/images/plantbot_3_hu_41f4aa68e8558762.webp": {
+  "url": "https://alternativemachine.co.jp/images/plantbot_3_hu_41f4aa68e8558762.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://alternativemachine.co.jp/images/plantbot_ginza_01_delete_hu_7c10232002fe7874.webp": {
+  "url": "https://alternativemachine.co.jp/images/plantbot_ginza_01_delete_hu_7c10232002fe7874.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "arxiv:2509.05338": {
+  "arxiv": "2509.05338",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Plantbot: Integrating Plant and Robot through LLM Modular Agent Networks",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2509.05338"
+ },
+ "img:https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill": {
+  "url": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://konstmuseum.uppsala.se/globalassets/konstmuseum/bilder-media/aktuellt/utstallningar/2026/bradford/bradford-700x390-1.png": {
+  "url": "https://konstmuseum.uppsala.se/globalassets/konstmuseum/bilder-media/aktuellt/utstallningar/2026/bradford/bradford-700x390-1.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://konstmuseum.uppsala.se/globalassets/konstmuseum/bilder-media/aktuellt/utstallningar/2026/bradford/imposter-machine-ritar-700x390.png": {
+  "url": "https://konstmuseum.uppsala.se/globalassets/konstmuseum/bilder-media/aktuellt/utstallningar/2026/bradford/imposter-machine-ritar-700x390.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://konstmuseum.uppsala.se/globalassets/konstmuseum/bilder-media/aktuellt/utstallningar/2026/bradford/imposter-machine-kamera-700x390.png": {
+  "url": "https://konstmuseum.uppsala.se/globalassets/konstmuseum/bilder-media/aktuellt/utstallningar/2026/bradford/imposter-machine-kamera-700x390.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://agentsofchaos.baulab.info/image_assets/setup/agents_owners_non.png": {
+  "url": "https://agentsofchaos.baulab.info/image_assets/setup/agents_owners_non.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://agentsofchaos.baulab.info/image_assets/keeping_a_secret/nuclear_option_work.jpg": {
+  "url": "https://agentsofchaos.baulab.info/image_assets/keeping_a_secret/nuclear_option_work.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2602.20021": {
+  "arxiv": "2602.20021",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Agents of Chaos",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2602.20021"
  }
 }
