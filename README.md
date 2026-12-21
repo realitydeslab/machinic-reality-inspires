@@ -53,6 +53,7 @@ Open this folder in [Claude Code](https://claude.com/claude-code) and run:
 | `python3 tools/validate_orgs.py --all` | Check the Resources & Links records |
 | `python3 tools/build_data.py [--recheck]` | Merge batches, verify every link, write `data/entries.*`, catalogs and `llms.txt` |
 | `python3 tools/build_seo.py` | Search and AI-crawler files from `data/entries.json` (no network): static catalogue and JSON-LD in `index.html`, `sitemap.xml`, `robots.txt`, `llms-full.txt`. Runs at the end of `build_data.py` |
+| `python3 tools/indexnow.py` | Optional, after a publish is live: send the sitemap URLs to Bing, Yandex, Seznam and Naver via IndexNow (key file `3270cca7e9ed6df965bbdca2cbdec689.txt` at the root) |
 | `python3 tools/audit_titles.py` | List same-title works across batches (possible duplicates) |
 | `tools/publish.sh "<message>"` | Validate all, rebuild, refuse on errors or unexpected removals, commit and push |
 
