@@ -4,12 +4,32 @@
 
 921 creators, 1219 works (Machine Perception (159), Machine Bodies & Behaviour (150), Machine Interiority (210), Intimacy, Care & Companionship (86), Memory, Death & Afterlives (90), Labour & Infrastructure (114), Classification, Power & Justice (104), Co-performance & Hybrid Bodies (139), Speculative & Critical Design (62), Theory & Foundations (105)), 369 with papers, 533 people, institutions & websites, updated 2026-12-20. Bilingual (English / Simplified Chinese).
 
+Built by Reality Design Lab (https://reality.design). How to cite: Reality Design Lab, Machinic Reality Inspire, https://machinic.reality.design/ (updated 2026-12-20). Link to a single work with https://machinic.reality.design/#w=<work id> (work ids are in the raw data).
+
 ## Full catalog
 
-- [English catalog](https://machinic.reality.design/catalog.md): every field and sub-category with all works, then all creators
+- [English catalog](https://machinic.reality.design/catalog.md): every field and sub-category with all works (idea, what it is, how it works, paper, video, images, project page), then all creators
 - [Chinese catalog](https://machinic.reality.design/catalog.zh.md): 中文版完整目录
-- [Raw data (JSON)](https://machinic.reality.design/data/entries.json)
+- [llms-full.txt](https://machinic.reality.design/llms-full.txt): the English catalog as one plain-text file
+
+## Fields
+
+- [Machine Perception / 机器感知](https://machinic.reality.design/#view=perception): How machines see, hear and sort the world, and what it is like to be seen, heard and labelled by them.
+- [Machine Bodies & Behaviour / 机器身体与行为](https://machinic.reality.design/#view=bodies): Robots and kinetic machines as bodies that move, react, perform, tire and fail in front of us.
+- [Machine Interiority / 机器的内在](https://machinic.reality.design/#view=interiority): Speculating on what it is like to be a machine: its affects, dreams, beliefs, world and voice.
+- [Intimacy, Care & Companionship / 亲密、照护与陪伴](https://machinic.reality.design/#view=intimacy): Machines that live with us, care for us, love us or are loved: and the dependence and labour this hides.
+- [Memory, Death & Afterlives / 记忆、死亡与数字来世](https://machinic.reality.design/#view=afterlife): Griefbots, data doubles and machines that remember, mourn, die or are mourned.
+- [Labour & Infrastructure / 劳动与基础设施](https://machinic.reality.design/#view=labour): The humans, minerals, energy and violence behind “artificial” intelligence.
+- [Classification, Power & Justice / 分类、权力与正义](https://machinic.reality.design/#view=power): Bias, surveillance and prediction, and the counter-archives and other intelligences that resist them.
+- [Co-performance & Hybrid Bodies / 人机共演与混成身体](https://machinic.reality.design/#view=coperformance): Human and machine bodies fused or performing together: prostheses, telepresence, dance, theatre, music and drawing.
+- [Speculative & Critical Design / 思辨与批判设计](https://machinic.reality.design/#view=speculative): Designed objects, fictions and prototypes that question how we will live with machines.
+- [Theory & Foundations / 理论与奠基](https://machinic.reality.design/#view=theory): The texts, experiments and research that frame machine phenomenology and critical AI.
 
 ## Website
 
-- [https://machinic.reality.design](https://machinic.reality.design): images and videos, paper links, filters by field, machine, lens and type, starring and SKILL.md export
+- [https://machinic.reality.design](https://machinic.reality.design/): images and videos, paper links, filters by field, machine, lens and type, starring and SKILL.md export; the HTML also carries a static list of every work
+
+## Optional
+
+- [Raw data (JSON)](https://machinic.reality.design/data/entries.json): every work, creator and resource with all fields, in English and Chinese
+- [Sitemap](https://machinic.reality.design/sitemap.xml)

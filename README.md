@@ -26,9 +26,13 @@ What is it like to be a machine? A bilingual (English / 中文) gallery of the m
 
 ## For AI assistants
 
-- [`llms.txt`](llms.txt): index
+- [`llms.txt`](llms.txt): index · [`llms-full.txt`](llms-full.txt): the English catalog in one file
 - [`catalog.md`](catalog.md) / [`catalog.zh.md`](catalog.zh.md): full catalog in English / Chinese
 - [`data/entries.json`](data/entries.json): raw data
+- The HTML of `index.html` carries a static list of every work (title, creators, year, idea, link) and JSON-LD, so crawlers that do not run JavaScript see the whole catalogue; link to one work with `https://machinic.reality.design/#w=<work id>`.
+- [`robots.txt`](robots.txt) allows search engines and AI crawlers; [`sitemap.xml`](sitemap.xml) lists the site.
+
+How to cite: Reality Design Lab, *Machinic Reality Inspire*, https://machinic.reality.design/ (with the date of the update you used).
 
 ## Maintain it with AI
 
@@ -48,6 +52,7 @@ Open this folder in [Claude Code](https://claude.com/claude-code) and run:
 | `python3 tools/validate.py data/raw/<file>.json` (or `--all`) | Check a batch: bilingual fields, taxonomy ids (field, sub, machines, lenses), duplicates |
 | `python3 tools/validate_orgs.py --all` | Check the Resources & Links records |
 | `python3 tools/build_data.py [--recheck]` | Merge batches, verify every link, write `data/entries.*`, catalogs and `llms.txt` |
+| `python3 tools/build_seo.py` | Search and AI-crawler files from `data/entries.json` (no network): static catalogue and JSON-LD in `index.html`, `sitemap.xml`, `robots.txt`, `llms-full.txt`. Runs at the end of `build_data.py` |
 | `python3 tools/audit_titles.py` | List same-title works across batches (possible duplicates) |
 | `tools/publish.sh "<message>"` | Validate all, rebuild, refuse on errors or unexpected removals, commit and push |
 

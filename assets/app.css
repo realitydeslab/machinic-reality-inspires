@@ -427,3 +427,16 @@ html[lang="zh-CN"] .title { font-size: clamp(20px, 7.2vw, 128px); letter-spacing
   .filters { position: static; backdrop-filter: none; -webkit-backdrop-filter: none; background: var(--bg); }
   .player::backdrop { backdrop-filter: none; }
 }
+
+/* Static, JavaScript-free copy of the catalogue for crawlers and no-JS readers (written by tools/build_seo.py); hidden once the app runs */
+.js .seo-static { display: none; }
+html:not(.js) .filters, html:not(.js) main, html:not(.js) .masthead__tools, html:not(.js) .player { display: none; }
+.seo-static { padding: 8px clamp(16px, 4vw, 56px) 40px; max-width: 110ch; }
+.seo-static h2 { font-size: 24px; font-weight: 400; margin: 24px 0 12px; }
+.seo-static h3 { font-size: 20px; font-weight: 400; margin: 32px 0 6px; }
+.seo-static h4 { font-size: 15px; font-weight: 500; margin: 18px 0 6px; }
+.seo-static p, .seo-static li { color: var(--muted); }
+.seo-static ul { padding-left: 18px; }
+.seo-static li a:first-child { color: var(--ink); }
+.seo-static [lang="zh-Hans"] { color: var(--muted); }
+.seo-about { flex-basis: 100%; margin: 0 0 6px; max-width: 110ch; line-height: 1.6; }
