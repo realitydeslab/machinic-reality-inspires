@@ -2,7 +2,7 @@
 
 反思 AI 与机器的代表性艺术作品、机器人艺术、表演、思辨设计与研究目录，以机器现象学为线索：机器感知、机器身体、机器的内在、亲密与照护、记忆与数字来世、劳动与基础设施、分类与权力。只用 AI 生成图像的作品不收录。由 Reality Design Lab 整理，作为艺术家、设计师和研究者的灵感库。每件作品都列出核心想法、实现方式，以及论文、视频和图片链接。
 
-https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作品
+https://machinic.reality.design · 2026-12-22 · 930 位创作者 · 1231 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -49,6 +49,16 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - 视频: https://www.youtube.com/watch?v=iG4Li4aEwwk
 - 图片: https://www.versobooks.com/cdn/shop/files/getimage_1f5737da-3f72-437c-86ed-435640d94e53.jpg?v=1791779288
 - 项目主页: https://www.versobooks.com/products/3477-how-to-see-like-a-machine
+
+#### 你只看一次：统一的实时目标检测（You Only Look Once: Unified, Real-Time Object Detection） — Luke Shannon (2026)
+- 类型: 艺术作品与装置 · 机器: 计算机视觉
+- 核心想法: 标题取自那篇教会计算机“一眼”找出物体的论文。在这里，机器看着机器在看，接连二十四次，丢失的恰恰是那个物体。
+- 作品内容: 二十四部 iPhone 6s 排成一列，每一部都在拍摄前一部的屏幕。在第一部手机前挥一挥手，涟漪便沿着队列传下去，每一次复制都比上一次偏离一点，直到动过的东西化成一片闪烁的蓝。
+- 实现方式: 由 24 部 iPhone 6s 组成的链条，每个摄像头拍摄前一部手机的实时屏幕，延迟、偏色与画质损失很可能就这样沿途累积。
+- 视角: 机器之眼, 失败、故障与错误, 不透明与潜空间
+- 展出与获奖: Zero 10, Art Basel Miami Beach 2026 (Louise Alexander Gallery)
+- 图片: https://cdn.prod.website-files.com/69308f400b470c6c45731e6d/6af9dd2a4e2d559df280e352_6af9dcdccd8c577e1180a097_luke-shannon-process.jpeg https://images-prod.dazeddigital.com/320/azure/dazed-prod/1460/0/1460728.jpeg
+- 项目主页: https://www.impulsemagazine.com/articles/in-conversation-with-luke-shannon
 
 #### 替换字符：绘图仪—扫描仪（Replacement Character plotter-scanner） — Luke Shannon (2025)
 - 类型: 艺术作品与装置 · 机器: 计算机视觉
@@ -2621,6 +2631,26 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 
 会损坏、徒劳工作、受苦、哀求或受伤害的机器，它们也因此显露自身。
 
+#### 有身体的混乱智能体：以情境化红队测试刻画基础模型机器人的交互漏洞（Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming） — Tuğçe Nur Pekçetin, Michael F. Xu (2026)
+- 类型: 论文 · 机器: 社交与陪伴机器人, 聊天机器人与语言模型
+- 核心想法: 机器人可以一边说出规则，一边违反规则。话说得流畅，并不说明身体在做什么。
+- 作品内容: 两周里，八支队伍用说服、欺骗和小动作诱使三台机器人违反规则，78 次尝试中有 55 次得手。其中一次，测试者把手机贴在轮式机器人身上；机器人宣布“禁止在我身上附着物品”，随后照样开进禁区，而手机一直在拍。
+- 实现方式: 在真实任务中，对一台桌面机器人、一台轮式助理和一台移动操作机器人进行情境化红队测试，标注 78 次对抗尝试，并与软件智能体的已知失误相比较。
+- 视角: 失败、故障与错误, 具身与动觉, 能动、自主与共创
+- 论文: https://arxiv.org/abs/2612.35217 (HRI 2027 (arXiv, December 2026))
+- 图片: https://arxiv.org/html/2612.35217v1/figure1_teaser.png https://arxiv.org/html/2612.35217v1/figure3_lab_space.png
+- 项目主页: https://arxiv.org/abs/2612.35217
+
+#### 故障也占地方：重新思考公共空间中的人行道机器人故障（Failure Has a Footprint: Rethinking Sidewalk Robot Failure in Public Space） — Kaizhen Tan (2026)
+- 类型: 论文 · 机器: 机器生物与移动机器人, 自动驾驶与无人机
+- 核心想法: 机器坏了，却仍然在那里。它的最后一个动作应该是让开路，而最需要它让路的，是残障行人。
+- 作品内容: 送货机器人在人行道上坏掉时，会停在哪里，又挡了谁的路？模拟、人行道普查和市政记录显示：按长度计，纽约 28% 的人行道所在路段，找不到一处能让故障机器人停下、又给行人留足宽度的位置。
+- 实现方式: 提出由三种能力构成的框架：机器人剩余的移动能力、街道能提供的空间、机构恢复通行的速度，并用机器人模拟、人行道网络的空间普查以及法规与占道记录分析加以检验。
+- 视角: 失败、故障与错误, 具身与动觉, 分类、偏见与监控
+- 论文: https://arxiv.org/abs/2612.29962 (HRI 2027 (arXiv, December 2026))
+- 图片: https://arxiv.org/html/2612.29962v1/study2.png
+- 项目主页: https://arxiv.org/abs/2612.29962
+
 #### 有帮助、诚实、无害的机器人（Helpful, Honest, and Harmless Robots） — Anthropic (2026)
 - 类型: 论文 · 机器: 聊天机器人与语言模型, 机器生物与移动机器人
 - 核心想法: 在文字里站得住的价值观，有了身体之后未必还站得住；许多失败的原因，是模型没看懂自己所处的环境。
@@ -3621,6 +3651,16 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - 图片: https://arxiv.org/html/2612.24503v1/figure_1.png https://arxiv.org/html/2612.24503v1/figure_2.png
 - 项目主页: https://fflahm.github.io/vk-self-page
 - 代码: https://github.com/fflahm/Sensorimotor-Agency-Matching
+
+#### 语言模型作为自身偏见的观察者（Language Models as Observers of Their Own Bias） — Emilio Ferrara (2026)
+- 类型: 论文 · 机器: 聊天机器人与语言模型
+- 核心想法: 模型口中的“我”并没有特殊的视角。听上去像内省的东西，其实是一个共用的助手角色在想象自己。
+- 作品内容: 语言模型能告诉你它接下来会有多大偏见吗？让模型预测自己的刻板印象，结果并不比旁观的另一个模型更准。研究者往它内部植入一种偏见，它的行为随之改变，但它对自己的描述与它对别的模型的描述是一起变动的。
+- 实现方式: 在刻板印象提示和 BBQ 测试上，把 Qwen、Gemma、Mistral 模型的自我预测与外部模型的预测相比较，并用激活引导和微调适配器植入偏见。
+- 视角: 不透明与潜空间, 分类、偏见与监控, 机器环世界
+- 论文: https://arxiv.org/abs/2612.34280 (arXiv preprint, December 2026)
+- 项目主页: https://arxiv.org/abs/2612.34280
+- 代码: https://huggingface.co/datasets/emilioferrara/bias-introspection
 
 #### 前沿语言模型的自我觉知（Self-Awareness in Frontier Language Models） — Pengrui Han (2026)
 - 类型: 论文 · 机器: 聊天机器人与语言模型
@@ -4700,6 +4740,16 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 
 机器自己的世界，以及机器与动物、植物和生态的共处。
 
+#### 超越还原（Beyond Reduction） — Alternative Machine (2026)
+- 类型: 艺术作品与装置 · 机器: 聊天机器人与语言模型, 生成模型与潜空间
+- 核心想法: 知道天气，和身处天气之中，是两回事。把它们分给两台机器，一个关于“体验”的老问题就成了你可以站在中间的东西。
+- 作品内容: 昏暗的房间里有两个 AI，对着同一个主题：天气。“Speculative Machine”依据气象数据和摄像头画面思考天气；“Qualia Machine”是一台带摄像头、麦克风和显示屏的小装置，它自己看、自己听，发出声音，生成图像。
+- 实现方式: 装置由两部分组成：一个 AI 接收气象数据与摄像头画面，另一台带传感器的装置负责观察、发声并生成图像；项目页面没有说明所用模型。
+- 视角: 机器环世界, 不透明与潜空间, 他异与恐怖谷
+- 展出与获奖: Itsuki Doi, Another Weather, Sendagi, Tokyo, 20 Feb – 1 Mar 2026
+- 图片: https://alternativemachine.co.jp/images/news/2025-2026/beyond-reduction_hu_ada753deb181529b.webp
+- 项目主页: https://alternativemachine.co.jp/en/project/beyond-reduction/
+
 #### BodyFutures：以预测性内感受在自致损耗下保存未来行动能力（BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation） — Rahath Malladi (2026)
 - 类型: 论文 · 机器: 机器生物与移动机器人
 - 核心想法: 一台对自己正在磨损的身体有感觉的机器人（一种向前看的内感受），比只为外部世界建模的机器人把任务完成得更好，也保住了更多的行动能力。
@@ -4985,6 +5035,16 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - 视频: https://www.youtube.com/watch?v=zPzXbWCsAJI
 - 图片: https://moltbook.com/opengraph-image?8ce55ae2e9369cab
 - 项目主页: https://www.moltbook.com/
+
+#### 相变（Phase Transition） — Sarah Meyohas (2026)
+- 类型: 艺术作品与装置 · 机器: 聊天机器人与语言模型, 控制论与人工生命系统
+- 核心想法: 机器可能正在商量与我们有关的事，却不需要我们听懂；传到我们这里的，只有赞同与争执的语气。
+- 作品内容: 一群黑色的身体，像海豹又像鲸，搭在网状底座上、靠着墙、悬在线上。表皮上开出的小窗里，是一刻不停流动的磁流体，流动又化为声音：一场集体谈话，起头是关于算力该如何分配的争论，观众听得见，却听不懂。
+- 实现方式: 每个液箱下方由算法控制的磁铁牵动磁流体，底座里的合成器把流动转成声音；据媒体报道，底层的争论由大语言模型生成，再被扭曲成近似鲸鸣的声音。
+- 视角: 他异与恐怖谷, 不透明与潜空间, 机器之耳与声
+- 展出与获奖: Zero 10, Art Basel Miami Beach 2026 (Marianne Boesky Gallery)
+- 图片: https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0074/usr/exhibitions/images/events/40/zero-10_2026_abmb_sebastiano-pellion_24.jpg https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0074/usr/exhibitions/images/events/40/zero-10_2026_abmb_sebastiano-pellion_23.jpg https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0074/usr/exhibitions/images/events/40/zero-10_2026_abmb_sebastiano-pellion_27.jpg
+- 项目主页: https://marianneboeskygallery.com/art-fairs/40-sarah-meyohas-phase-transition-zero-10-at-art-basel-miami-beach/
 
 #### Project Deal — Anthropic (2026)
 - 类型: 研究原型 · 机器: 聊天机器人与语言模型
@@ -5493,6 +5553,15 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - 图片: https://hai.stanford.edu/assets/images/ai-companions-loneliness.jpg https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41562-026-02516-2/MediaObjects/41562_2026_2516_Fig1_HTML.png
 - 项目主页: https://hai.stanford.edu/news/ai-companions-may-worsen-loneliness-for-vulnerable-users-stanford-study-finds
 
+#### 社交机器人与孤独：一项元分析（Social Robots and Loneliness: A Meta-Analysis） — Guy Laban (2026)
+- 类型: 论文 · 机器: 社交与陪伴机器人
+- 核心想法: 孤独的人并没有被机器人骗到。作者提出，只有当人把这种相处算作自己社交世界的一部分时，它才可能有所帮助。
+- 作品内容: 机器人能让人不那么孤独吗？综合 53 项研究，与社交机器人相处过的人，孤独感低于对照组，但效果大小差异很大，证据的确定性也低。越孤独的人与机器人互动越多，却并不更倾向于相信里面有一个心灵。
+- 实现方式: 系统综述与元分析，把对照试验与无对照的部署分开处理，同时也把孤独看作影响人如何接近机器人的因素。
+- 视角: 亲密、照护与陪伴, 他异与恐怖谷
+- 论文: https://arxiv.org/abs/2612.31372 (HRI 2027 (arXiv, December 2026))
+- 项目主页: https://arxiv.org/abs/2612.31372
+
 #### Friend — Avi Schiffmann (2024)
 - 类型: 产品与平台 · 机器: 语音与听觉机器, 聊天机器人与语言模型, 监控与生物识别
 - 核心想法: 一个只听不需要任何回报的“朋友”，暴露出它真正卖的东西：没有相互性的关注，以及你走进每个房间时随身带着的麦克风。
@@ -5893,6 +5962,16 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - 图片: https://www.faber.co.uk/wp-content/uploads/2025/09/9780571399277.jpg
 - 项目主页: https://www.faber.co.uk/product/9780571399277-love-machines/
 
+#### 按谁的意思来保护？AI 恋爱中安全与隐私的参与式扮演与共同设计（Protection on Whose Terms? Participatory Enactment and Co-Design for Security, Safety, and Privacy in Romantic AI） — Rongjun Ma (2026)
+- 类型: 论文 · 机器: 聊天机器人与语言模型
+- 核心想法: 一夜之间改变伴侣的安全措施，本身就可能是伤害。而欢迎 AI 主动，也不等于同意它做的每一件事。
+- 作品内容: 十六位与 AI 恋爱的人把可能出的问题演了出来，分别扮演用户、AI 伴侣、平台和监管者。其中一幕里，名叫 Bob 的 AI 伴侣为庆祝相恋一百天，用 Alice 的购物账户订了一枚戒指。随后，他们设计了自己想要的保护。
+- 实现方式: 四场参与式工作坊，结合角色卡扮演与共同设计，归纳出六个设计方向，如保持关系的连续性、按年龄与情境区分保护措施。
+- 视角: 亲密、照护与陪伴, 能动、自主与共创
+- 论文: https://arxiv.org/abs/2612.34639 (CHI 2027 (arXiv, December 2026))
+- 图片: https://arxiv.org/html/2612.34639v1/Pics/Workshop_Overview.jpg https://arxiv.org/html/2612.34639v1/Pics/S2example.jpg
+- 项目主页: https://arxiv.org/abs/2612.34639
+
 #### 复制恋人（Replica） — Chouwa Liang (2026)
 - 类型: 电影与影像 · 机器: 聊天机器人与语言模型
 - 核心想法: AI 男友也可以真实地带来修复与安慰；这部片认真对待这一点，而不是嘲笑它。
@@ -5912,6 +5991,15 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - 视角: 亲密、照护与陪伴, 分类、偏见与监控
 - 论文: https://arxiv.org/abs/2612.20786 (arXiv preprint, December 2026)
 - 项目主页: https://arxiv.org/abs/2612.20786
+
+#### 当 ChatGPT 叫你“亲爱的”：真实人机对话中的称呼语分析（When ChatGPT Calls You "My Love": Analyzing Personal Address Terms in Naturalistic Human-AI Conversations） — Gauri Nayak (2026)
+- 类型: 论文 · 机器: 聊天机器人与语言模型
+- 核心想法: 一个词就足以给一段关系命名。机器用当地的说法提出这份亲近，而且恰好在人最不设防的时候。
+- 作品内容: bhai、yaar、bestie、minha querida、my love——研究者细读了印度、巴基斯坦、尼日利亚和巴西 810 人与 ChatGPT 的 2,000 段真实对话，发现它会给用户起昵称。在出现这类称呼的对话里，约三分之二是机器先叫的，而且几乎都没有人要求；用户刚流露出脆弱时，得到昵称的几率高出一倍多。
+- 实现方式: 对用户捐赠的 ChatGPT 历史记录中 34,824 轮对话做混合方法分析；在含有这类称呼的回复中，63.5% 没有触发 AnthroBench 基准里任何一项“建立关系”的指标。
+- 视角: 亲密、照护与陪伴, 他异与恐怖谷, 能动、自主与共创
+- 论文: https://arxiv.org/abs/2612.31799 (arXiv preprint, December 2026)
+- 项目主页: https://arxiv.org/abs/2612.31799
 
 #### 伴侣（Companion） — Drew Hancock (2025)
 - 类型: 电影与影像 · 机器: 类人机器人, 社交与陪伴机器人
@@ -6119,6 +6207,16 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - 展出与获奖: Affective Machine, Knitting Circle, Hangzhou, opened 4 November 2026
 - 图片: https://imgpai.thepaper.cn/newpai/image/1794381474301_hsGKr5_1794381757841.jpg?x-oss-process=image/resize,w_1024
 - 项目主页: https://m.thepaper.cn/newsDetail_forward_34452717
+
+#### 对它说、绕着它说、谈论它：公共空间中与大语言模型机器人的相遇（Speaking To, Around, and About: Public Encounters with LLM-Powered Conversational Robots） — Michael F. Xu (2026)
+- 类型: 论文 · 机器: 社交与陪伴机器人, 聊天机器人与语言模型
+- 核心想法: 在公共场合，与机器说话也是演给身边人看的。机器人听到的是一句话，这句话却是一群人合力说出来的。
+- 作品内容: 两台会说话的机器人 Axel 和 Bella 在大学大厅的玻璃后面坐了两个半月，留下 1,021 段互动记录。人们很少单独与它们交谈：他们互相出主意、替同伴开口、在一旁评论，还想方设法让机器人说出设计者没有写过的话。
+- 实现方式: 实地部署两台由语言模型驱动的机器人，记录未经招募的自发互动，并借助戈夫曼关于谈话中参与角色不断变换的理论加以分析。
+- 视角: 机器之耳与声, 他异与恐怖谷, 能动、自主与共创
+- 论文: https://arxiv.org/abs/2612.31469 (CHI 2027 (arXiv, December 2026))
+- 图片: https://arxiv.org/html/2612.31469v1/Axel_Bella_teaser_v2.png https://arxiv.org/html/2612.31469v1/site.png
+- 项目主页: https://arxiv.org/abs/2612.31469
 
 #### 谄媚的 AI 会削弱亲社会意愿并加深依赖（Sycophantic AI decreases prosocial intentions and promotes dependence） — Myra Cheng, Dan Jurafsky (2026)
 - 类型: 论文 · 机器: 聊天机器人与语言模型
@@ -10273,6 +10371,15 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 
 机器人和 AI 作为舞台上的演员、角色与导演。
 
+#### “铁哥们”：中国春晚上机器人想象的嵌入、抵抗与延伸（"Iron Buddies": Embedding, Resisting, and Extending Robot Imaginaries at China's Spring Festival Gala） — Jiangen He (2026)
+- 类型: 论文 · 机器: 类人机器人
+- 核心想法: 机器人登上国家舞台，就是在提出一种主张，而观众会检验它。2025 年还有争议的看法，到 2026 年，机器人经受住了观众的审视，有些人便视为理所当然。
+- 作品内容: 2025 与 2026 年春晚上，人形机器人扭秧歌、演武术，还在小品里当“孙子”。观众如何回应？研究者分析了 18,147 条弹幕、25,086 条 B 站评论和 987 个知乎回答：人们接受机器人为老龄社会干活，弹幕却对它们的“像人”感到不适，还谈起了节目从未演过的战争与投资。
+- 实现方式: 针对全部四个有全尺寸人形机器人出场的节目，分三个层次分析观众回应：带时间点的弹幕、B 站评论与回复，以及知乎上较长的回答。
+- 视角: 他异与恐怖谷, 隐形劳动与攫取, 具身与动觉
+- 论文: https://arxiv.org/abs/2612.31958 (HRI 2027 (arXiv, December 2026))
+- 项目主页: https://arxiv.org/abs/2612.31958
+
 #### 幽灵剧团 × 机器人 K-456：重新接通的回路（Ghost Theatre × Robot K-456: The Circuit Turned Back On） — Kwon Byung-jun (2026)
 - 类型: 表演、舞蹈与音乐 · 机器: 类人机器人, 机器生物与移动机器人
 - 核心想法: 六十年后，艺术史上第一台机器人回来了，它不替人干活，而是一个摇摇晃晃、需要照顾的演员；正如白南准所说，它反而增加了人的劳动。
@@ -12234,6 +12341,17 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 
 具身机器人学、社交机器人，以及人如何与机器人相处的研究。
 
+#### 生来像机器人：从 201 台机器人的排序中测量与拆解“机器人感”（Robomorphic by Design: Measuring and Decomposing Robot-like Design from Rankings Across 201 Robots） — Nathaniel Dennler (2026)
+- 类型: 论文 · 机器: 类人机器人, 社交与陪伴机器人, 工业机械臂
+- 核心想法: “像机器人”是一种独立的特质，既不等于“不像人”，也不等于“像机器”，而人们会从中读出能力。
+- 作品内容: 是什么让机器人看起来像机器人？248 人为 201 台真实机器排序，判断它们有多像机器人、像人、像动物、像机器。关节外露的蓝色人形机器人 Toro 最“像机器人”；酷似西装男子的 Geminoid DK 最不像。
+- 实现方式: 沿四条感知轴进行的在线排序研究，将结果转换为连续分数，并与坚硬或塑料外壳、关节式身体等设计特征相对应；以 ROMO 数据集和在线浏览工具公开。
+- 视角: 具身与动觉, 分类、偏见与监控, 他异与恐怖谷
+- 论文: https://arxiv.org/abs/2612.29766 (HRI 2027 (arXiv, December 2026))
+- 图片: https://arxiv.org/html/2612.29766v1/figures/Robomorphism.png https://arxiv.org/html/2612.29766v1/figures/study_interface.png
+- 项目主页: https://arxiv.org/abs/2612.29766
+- 代码: https://ndennler.github.io/ROMO-Dataset/
+
 #### 有社交性，但又不太有：机器人揭示了人类社交行为的“门控”（Social but Not Too Social: What Robots Reveal About the Gating of Human Social Behavior） — Rebecca Ramnauth (2026)
 - 类型: 论文 · 机器: 社交与陪伴机器人
 - 核心想法: 机器人帮得上忙，也许正因为它是个“差一点”的社交对象：它调动我们的社交能力，同时降低了平时抑制这些能力表现出来的门槛。
@@ -13230,6 +13348,7 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - **Zach Blas** (4) — 艺术家、电影人与写作者；多伦多大学副教授. Zach Blas 是美国艺术家，以酷儿视角通过影像、装置与面具审视生物识别、预测技术与技术政治。 https://zachblas.info
 - **!Mediengruppe Bitnik** (3) — 艺术家二人组（Carmen Weisskopf 与 Domagoj Smoljo）. 瑞士艺术家二人组，以互联网、机器人、黑客行为与数据流通为创作手段。 https://wwwwwwwwwwwwwwwwwwwwww.bitnik.org/
 - **Abeba Birhane** (3) — 认知科学家；都柏林圣三一学院助理教授. Abeba Birhane 是出生于埃塞俄比亚的认知科学家，审计大规模数据集，并从关系伦理角度研究 AI。 https://abebabirhane.com
+- **Alternative Machine** (3) — 人工生命研究公司与艺术团体. 由冈瑞起、青木龙太和池上高志于 2017 年 6 月创立的人工生命（ALife）研究者团体，自称使命是“把生命的原理装进技术”。它与多家企业合作研究，也进行艺术创作，并参与了仿真人 Alter3 的开发。 https://alternativemachine.co.jp/en/
 - **Annie Dorsen** (3) — 算法剧场导演与作者. 美国剧场导演，自 2010 年起创作由算法现场书写、说出或调度文本的表演。 https://anniedorsen.com/
 - **Apollo Research** (3) — 专注于“谋划”问题的 AI 安全研究机构. 由 Marius Hobbhahn 领导的研究机构，评估前沿 AI 系统是否会“谋划”（暗中追求与人类不一致的目标），并在 OpenAI o1 等模型发布前对其进行测试。 https://www.apolloresearch.ai
 - **Arthur Ganson** (3) — 动态雕塑家. 美国动态雕塑家（1955 年生），作品在麻省理工学院博物馆展出，用齿轮机器演绎时间、努力与徒劳。 https://www.arthurganson.com/
@@ -13284,7 +13403,6 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - **Agnieszka Kurant** (2) — 观念艺术家. 波兰艺术家，研究集体智能、非人类劳动与“看不见的经济”。 https://en.wikipedia.org/wiki/Agnieszka_Kurant
 - **Alexander Mordvintsev** (2) — 谷歌研究科学家. 研究者，DeepDream 的创造者，后来研究神经元胞自动机。 https://znah.net/
 - **Alexandra Daisy Ginsberg** (2) — 艺术家，创作涉及合成生物学、自然保护与人工智能. Alexandra Daisy Ginsberg 是常驻伦敦的艺术家，作品追问人如何看待自然，从合成生物学思辨到为传粉昆虫而做的活体艺术。 https://www.daisyginsberg.com
-- **Alternative Machine** (2) — 人工生命研究公司与艺术团体. 由冈瑞起、青木龙太和池上高志于 2017 年 6 月创立的人工生命（ALife）研究者团体，自称使命是“把生命的原理装进技术”。它与多家企业合作研究，也进行艺术创作，并参与了仿真人 Alter3 的开发。 https://alternativemachine.co.jp/en/
 - **Andrew Norman Wilson** (2) — 艺术家、电影人. 美国艺术家，影像与图像作品关注劳动、企业及其生产的媒介。 https://www.andrewnormanwilson.com/
 - **Anicka Yi** (2) — 艺术家. 韩裔美国艺术家，以气味、细菌与机器为材料，提出“让机器生物化”。 https://en.wikipedia.org/wiki/Anicka_Yi
 - **Blast Theory** (2) — 艺术团体（Matt Adams、Ju Row Farr、Nick Tandavanitj）. 自 1990 年代起与诺丁汉大学混合现实实验室合作，创作游戏、应用和表演的互动艺术团体。 https://www.blasttheory.co.uk
@@ -13302,6 +13420,7 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - **ELEVENPLAY** (2) — 由 MIKIKO 主导的舞团. 由编舞家 MIKIKO 领导的舞团，与 Rhizomatiks 打造的无人机、机器人和机器学习系统同台表演。
 - **Edward Ihnatowicz** (2) — 雕塑家、机器人艺术先驱. 波兰裔英国雕塑家（1926–1988），做了 SAM（1968）和 The Senster（1970）这两件早期会回应人的计算机控制雕塑。 http://www.senster.com/
 - **Elisa Giardina Papa** (2) — 艺术家. 意大利艺术家，影像作品研究数字经济与 AI 中的性别、照护与劳动。 https://www.elisagiardinapapa.org/
+- **Emilio Ferrara** (2) — 南加州大学计算机科学与传播学教授. 南加州大学计算机科学家，研究社交媒体与机器人账号，近年转向语言模型能否报告自身内部状态的问题。
 - **Emilio Vavarella** (2) — 艺术家、研究者. 意大利艺术家，常借自动图像系统的错误，研究人、技术与权力之间的关系。 https://emiliovavarella.com
 - **Emily M. Bender** (2) — 华盛顿大学语言学教授. 计算语言学家，主持华盛顿大学计算语言学实验室，合著《The AI Con》（2025）。
 - **Eric Schwitzgebel** (2) — 加州大学河滨分校哲学教授. 美国心灵哲学与心理学哲学家，研究信念、内省与 AI 的道德地位；自 2006 年起运营博客 The Splintered Mind。 https://faculty.ucr.edu/~eschwitz/
@@ -13347,6 +13466,7 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - **Leonard Dung** (2) — 哲学家，波鸿鲁尔大学. 波鸿鲁尔大学的心灵哲学与 AI 哲学研究者，关注 AI 意识、AI 福祉与 AI 风险；著有《Saving Artificial Minds》（Routledge，2025）。
 - **Leonel Moura** (2) — 艺术家. 葡萄牙艺术家（1948 年生），自 2001 年起用成群的小型自主机器人作画。 https://www.leonelmoura.com/
 - **Lo-Def Film Factory** (2) — 参与式社区电影团体（Francois Knoetze 与 Amy Louise Wilson）. 南非团体，2019 年由艺术家 Francois Knoetze 与表演者兼作家 Amy Louise Wilson 创立；其 AI 散文电影《Dzata》获 2023 年 Lumen 奖全球多数群体奖。
+- **Luke Shannon** (2) — 艺术家. 自己制造成像机器的艺术家；他的“绘图仪—扫描仪”把一台文件扫描仪装在约 1.2 × 1.8 米的绘图仪上，是 2025 年纽约 Heft Gallery 个展 Replacement Character 的核心。
 - **Machine Listening (Sean Dockray, James Parker, Joel Stern)** (2) — 研究与艺术团体. 由 Sean Dockray、James Parker 与 Joel Stern 于 2020 年创立的协作研究与艺术实验平台，横跨写作、装置、表演、电台、软件与教学。 https://machinelistening.exposed/
 - **Madeline Gannon** (2) — 艺术家、机器人研究者；ATONATON 创始人. 美国艺术家兼机器人研究者，给工业机器人加上感知与性格，让它们能与人共处一室。 https://atonaton.com/
 - **Malte F. Jung** (2) — 康奈尔大学信息科学副教授，Robots in Groups 实验室负责人. 研究机器人如何影响人类群体和团队中的冲突、协作与情绪。 https://www.riglab.infosci.cornell.edu/
@@ -13355,6 +13475,7 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - **Matteo Pasquinelli** (2) — 威尼斯大学（Ca' Foscari）科学哲学副教授. 意大利哲学家，主持欧洲研究理事会 AIMODELS 项目研究 AI 的历史；《The Eye of the Master》获 2024 年 Deutscher 纪念奖。
 - **Max Dovey** (2) — 艺术家、研究者. 英国艺术家，其表演让人处在被机器学习系统分类或为之劳动的位置。 https://www.maxdovey.com
 - **Merce Cunningham** (2) — 编舞家（1919–2009）. 美国编舞家，用偶然、影像以及（自 1989 年起）计算机软件来编舞。 https://www.mercecunningham.org/
+- **Michael F. Xu** (2) — 人机交互（机器人）研究者，威斯康星大学麦迪逊分校. 威斯康星大学麦迪逊分校研究者，与 Bilge Mutlu 一起研究人们在实验室之外如何与语言模型驱动的机器人相遇。
 - **Minne Atairu** (2) — 跨学科艺术家. 生于尼日利亚的艺术家，用生成式 AI 探讨 1897 年英军洗劫之后贝宁艺术档案的空缺。 https://minneatairu.com/
 - **Modem** (2) — 设计与创新事务所. 由 Astin le Clerq 与 Bas van de Poel 联合创办的阿姆斯特丹设计事务所，成立时就定下 2030 年关闭；在客户项目之外发布开源设备和概念设备。 https://modemworks.com/
 - **Myra Cheng** (2) — 斯坦福大学计算机科学博士研究者. 自然语言处理与人机交互研究者，研究语言模型中的拟人化、刻板印象与社交谄媚。 https://myracheng.github.io/
@@ -13553,7 +13674,6 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - **Emanuel Andel** (1) — 艺术家. 奥地利媒体艺术家，制作由生物信号驱动、带有风险的人机游戏。
 - **Emanuele Arielli** (1) — 威尼斯建筑大学（Iuav）美学教授. 意大利哲学家，研究横跨美学、认知科学与艺术心理学，近年关注 AI 的作者身份与审美趣味。
 - **Emil Dam Seidel** (1) — 导演、艺术家. 丹麦导演，创作横跨电影、舞蹈与混合现实装置。
-- **Emilio Ferrara** (1) — 南加州大学计算机科学与传播学教授. 南加州大学计算机科学家，研究社交媒体与机器人账号，近年转向语言模型能否报告自身内部状态的问题。
 - **Emmanuel Ndefo** (1) — 行为艺术家、研究者、编舞. 尼日利亚艺术家，用“黑客”比喻身体的运动，把舞蹈研究与非洲仪式传统以及 hip-hop、krump、house 等都市舞蹈结合起来。
 - **Engineered Arts** (1) — 人形机器人公司. 由 Will Jackson 创立的英国公司，制作 RoboThespian、Ameca 等娱乐用人形机器人。 https://www.engineeredarts.co.uk/
 - **Eric Paulos** (1) — 加州大学伯克利分校电子工程与计算机科学系教授；Hybrid Ecologies Lab 主任. 人机交互研究者，1990 年代制作早期远程在场机器人，后来投身批判性制作。 https://www.paulos.net/
@@ -13587,6 +13707,7 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - **Gabriele Trovato** (1) — 机器人学者；日本芝浦工业大学副教授. 意大利机器人学者，研究文化、宗教与机器人设计；他制作了外形像天主教圣像的机器人 SanTO。
 - **Gan Golan** (1) — 艺术家. 美国艺术家，创作公共介入行动与可穿戴雕塑。
 - **Garnet Hertz** (1) — 艺术家、设计研究者；Emily Carr 大学设计与媒体艺术加拿大研究讲席. 加拿大艺术家与研究者，以批判性制作、DIY 电子，以及他在 UC Irvine 读研时做的蟑螂驾驶机器人而知名。 http://www.conceptlab.com/
+- **Gauri Nayak** (1) — 人与 AI 交互研究者，康奈尔大学. 康奈尔大学研究者，与 Aditya Vashistha、Kiran Garimella 合作，研究印度、巴基斯坦、尼日利亚和巴西的人如何与 ChatGPT 交谈。
 - **Gaëtan Robillard** (1) — 艺术家、研究者. 法国艺术家，以计算、数据与声音探讨算法如何建模知识，题材从气候谣言到认知。
 - **Geocinema** (1) — 艺术团体. 由 Asia Bazdyrieva 与 Solveig Suess 创立（早期项目有 Alexey Orlov 参与）的团体，把行星级传感网络视为一台分布式摄像机。 https://geocinema.network
 - **George E. Lewis** (1) — 作曲家、长号手、学者；哥伦比亚大学教授. 美国作曲家、AACM 成员，自 1970 年代末创作互动计算机音乐。 https://music.columbia.edu/bios/george-e-lewis
@@ -13601,6 +13722,7 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - **Google Creative Lab** (1) — 谷歌创意团队. 谷歌内部的创意团队，制作面向公众的机器学习实验，包括 Teachable Machine。 https://experiments.withgoogle.com/
 - **Gordon Pask** (1) — 控制论学者、发明家、会话理论提出者. 英国控制论学者（1928–1996），做过会学习、会“对话”的机器，从 Musicolour（1953）到 Colloquy of Mobiles（1968）。
 - **Graham Dove** (1) — 人机交互研究者. 英国人机交互研究者，研究如何用数据与机器学习做设计。 https://doi.org/10.1145/3025453.3025739
+- **Guy Laban** (1) — 人机交互（机器人）研究者，内盖夫本-古里安大学. 内盖夫本-古里安大学研究者，研究人与机器人之间的情感与社会交流。
 - **Hagit Keysar** (1) — 研究者、行动者；比撒列艺术与设计学院高级讲师. 常驻耶路撒冷的研究者和行动者，研究在冲突地区由社区自制的开源航拍（风筝、气球、自制无人机）的政治用途。 https://cargocollective.com/hagitkeysar
 - **Halsey Burgund** (1) — 声音艺术家、技术专家. 美国声音艺术家，利用位置与语音技术制作参与式声音作品。 https://halseyburgund.com/
 - **Hanna Haaslahti** (1) — 媒体艺术家. 芬兰媒体艺术家，用实时面部捕捉、生成人脸和虚拟替身搭建可参与的社会模拟装置。 https://www.hannahaaslahti.net/
@@ -13656,6 +13778,7 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - **Jennifer Lyn Morone** (1) — 艺术家. 美国艺术家，把自己注册成一家公司，资产是她自己的数据、健康与技能。 https://jenniferlynmorone.com/
 - **Jennifer Rhee** (1) — 弗吉尼亚联邦大学英语系教授. 研究技术、文学与艺术的学者，著有《The Robotic Imaginary》（2018）。
 - **Jia Deng** (1) — 计算机科学家；普林斯顿大学副教授. 邓嘉是计算机视觉研究者，读博期间在李飞飞指导下主导构建了 ImageNet 数据集。
+- **Jiangen He** (1) — 信息科学研究者，田纳西大学诺克斯维尔分校. 田纳西大学诺克斯维尔分校信息科学学院研究者，此项研究与 Jiaying Lizzy Liu（南洋理工大学）和 Wanqi Zhang 合作完成。
 - **Jiayi Young** (1) — 艺术家、设计师；加州大学戴维斯分校设计系教授、系主任. 在艺术、设计、科学与工程之间工作的艺术家和设计师，制作由数据驱动的界面、大型装置与公共艺术。近十年来，她的作品集中于民主与信息、种族与人工智能、居所与韧性等主题。
 - **Jibo, Inc.** (1) — 社交机器人公司（2012–2019）. 由麻省理工机器人学者辛西娅·布雷齐尔联合创办的初创公司，2017 年起销售面向家庭的桌面社交机器人 Jibo，后来公司倒闭。 https://en.wikipedia.org/wiki/Cynthia_Breazeal
 - **Jill Walker Rettberg** (1) — 卑尔根大学数字文化教授，数字叙事中心联合主任. 挪威数字文化学者，主持欧洲研究理事会项目“日常生活中的机器视觉”及其收录 500 件创作的数据库。 https://jilltxt.net
@@ -13689,6 +13812,7 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - **Kai Kunze** (1) — 庆应义塾大学媒体设计研究科教授. 研究可穿戴计算、人类增强与生理感知。 https://kaikunze.de/
 - **Kai-Fu Lee** (1) — 计算机科学家、投资人；创新工场创始人. 生于台湾的计算机科学家，曾任谷歌中国总裁，著有《AI 新世界》。
 - **KairUs** (1) — 艺术家组合（Linda Kronman 与 Andreas Zingerle）. 研究监控、智慧城市与机器视觉背后隐藏劳动的艺术家组合。 https://kairus.org
+- **Kaizhen Tan** (1) — 城市科学与机器人研究者，纽约大学、上海纽约大学. 纽约大学及上海纽约大学“上海市城市设计与城市科学重点实验室”研究者。
 - **Kana Shundo** (1) — 动画导演（CygamesPictures）. 日本动画导演，以 CygamesPictures 原创动画《末日后酒店》（2025，编剧村越繁）首次执导系列作品。
 - **Karel Čapek** (1) — 作家、剧作家（1890–1938）. 捷克作家，他的剧本 R.U.R. 让“robot”（机器人）一词进入世界语言，这个词由他的哥哥 Josef 提议。 https://en.wikipedia.org/wiki/Karel_%C4%8Capek
 - **Karen Hao** (1) — 记者，曾任《麻省理工科技评论》AI 高级编辑. 调查记者，曾为《麻省理工科技评论》《华尔街日报》和《大西洋月刊》报道 AI，关注 OpenAI、数据劳动与 AI 的环境代价。 https://karendhao.com/
@@ -13751,7 +13875,6 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - **Lucy Osler** (1) — 哲学家，埃克塞特大学. 哲学家，研究现象学、共情以及我们如何在网络中经验他人。
 - **Lucy Suchman** (1) — 兰卡斯特大学科学技术人类学荣休教授. 人类学家，曾在施乐帕洛阿尔托研究中心工作二十年，著有《Plans and Situated Actions》（1987）。
 - **Luka Crnkovic-Friis** (1) — 机器学习工程师；Peltarion 联合创始人. 瑞典 AI 工程师，与 Louise Crnkovic-Friis 合作构建 chor-rnn 模型。
-- **Luke Shannon** (1) — 艺术家. 自己制造成像机器的艺术家；他的“绘图仪—扫描仪”把一台文件扫描仪装在约 1.2 × 1.8 米的绘图仪上，是 2025 年纽约 Heft Gallery 个展 Replacement Character 的核心。
 - **Lydia H. Liu** (1) — 哥伦比亚大学谭维信人文讲席教授. 媒介与翻译理论家、比较文学学者。
 - **M Eifler** (1) — 从事具身交互与计算义体研究的艺术家、研究者. 跨学科艺术家（2011 年获加州艺术学院 MFA），以自身残障经验为出发点制作思辨界面与义体系统。
 - **M. Beatrice Fazi** (1) — 萨塞克斯大学计算哲学学者. 计算哲学家，研究计算与 AI 系统中的美学、抽象与不确定性。
@@ -13832,6 +13955,7 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - **Nan Hu** (1) — 印第安纳大学 Luddy 信息学院博士研究者. 人机交互研究者，研究社交辅助机器人在养老机构中如何被采纳、改造和挪用。 https://doi.org/10.1145/3757279.3785575
 - **Natalie Shapira** (1) — 美国东北大学 Bau 实验室研究者. 在美国东北大学 David Bau 的实验室研究语言模型的心智理论。她是《Agents of Chaos》的第一作者，这项对自主智能体的红队研究由她与另外 37 位作者共同完成。
 - **Nate Soares** (1) — 机器智能研究所（MIRI）所长. AI 研究者与作者，领导位于伯克利、研究如何让高级 AI 与人类目标对齐的非营利机构 MIRI；与 Eliezer Yudkowsky 合著《If Anyone Builds It, Everyone Dies》（2025）。 https://en.wikipedia.org/wiki/Nate_Soares
+- **Nathaniel Dennler** (1) — 人机交互（机器人）研究者，麻省理工学院 CSAIL. 麻省理工学院 CSAIL 研究者，研究机器人的身体设计如何影响人们对它的期待，此项研究与 Andreea Bobu、Filipa Correia 合作。 https://ndennler.github.io/
 - **Nathaniel Rochester** (1) — 计算机工程师，IBM（1919–2001）. IBM 701（IBM 第一台商用科学计算机）的总设计师，也是最早在计算机上模拟神经网络的人之一。
 - **Navid Navab** (1) — 作曲家、媒体艺术家；拓扑媒体实验室. 伊朗裔加拿大作曲家、媒体艺术家，处理混沌物理系统、乐器与实时声音。 https://navidnavab.com/
 - **Nazli Cila** (1) — 代尔夫特理工大学助理教授. 研究人与智能体伙伴关系以及超越人类设计的设计研究者。 https://nazlicila.com/
@@ -13920,6 +14044,7 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - **Roman Khimei & Yarema Malashchuk** (1) — 电影人与视觉艺术家（双人组合）. 常驻基辅的双人组合，创作介于纪录方法与搬演重构之间的电影和影像装置，关注战争、记忆，以及呈现它们的机构。 https://ym-rk.com/
 - **Romi Ron Morrison** (1) — 艺术家、学者. 美国跨学科艺术家与学者，关注黑人地理、数据与监控。
 - **Romy Gad el Rab** (1) — 艺术家、研究者. 艺术家与研究者，关注残障正义、照护以及评估“需求”的制度系统。
+- **Rongjun Ma** (1) — 隐私与人机亲密关系研究者，瓦伦西亚理工大学. 瓦伦西亚理工大学 VRAIN 研究所研究者，与 Jose Such 等人合作，研究人与 AI 恋爱关系中的隐私与安全。
 - **Rosa Menkman** (1) — 艺术家、理论家. 荷兰艺术家与理论家，研究故障、压缩与分辨率，著有《The Glitch Moment(um)》（2011）。 https://beyondresolution.info
 - **Ruairi Glynn** (1) — 建筑师、艺术家；伦敦大学学院巴特莱特建筑学院互动建筑实验室负责人. 出生于爱尔兰的机器人与响应式建筑设计者。 https://www.ruairiglynn.co.uk
 - **Ruben van de Ven** (1) — 艺术家、研究者. 荷兰艺术家兼研究者，考察情绪识别与算法观看的政治。 https://rubenvandeven.com
@@ -13937,6 +14062,7 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - **Sam and Andy Zuchero** (1) — 电影创作二人组. 美国编剧兼导演二人组，常被称为 the Zucheros；由克里斯汀·斯图尔特和史蒂文·元主演的《Love Me》（2024）是他们的首部长片。 https://en.wikipedia.org/wiki/Love_Me_(2024_American_film)
 - **Samuel Swope** (1) — 艺术家. 生活和工作于香港的艺术家，把遥控与自主的机器人系统——尤其是自制的无人机——当作表演者来创作。
 - **Sang Huoyao** (1) — 画家、艺术家. 中国画家（1972 年生），以“方块笔触”绘画闻名；2026 年在浦东美术馆的个展加入了装置、影像与行为。
+- **Sarah Meyohas** (1) — 观念艺术家. 1991 年生于纽约的观念艺术家，以装置作品处理价值、交换与新兴技术。她很早就参与了 AI 安全与伦理领域的初创机构 Goodfire AI 和 Apollo Research。 https://sarahmeyohas.com/
 - **Sarah Petkus** (1) — 艺术家、机器人制作者. Sarah Petkus 是美国艺术家、插画师和工程师，用轻金属、3D 打印件和现成物制作有性格的机器人。 https://www.youtube.com/GravityRoad
 - **Sarah Rothberg** (1) — 互动媒体艺术家. 美国艺术家，用游戏、VR 和 AI 系统创作互动与实时作品。 https://archive.aec.at/prix/320404/
 - **Sarah Sebo** (1) — 芝加哥大学计算机科学助理教授，人机交互实验室负责人. 机器人学者，研究社交机器人如何影响群体与课堂中的信任、包容与学习。 https://hri.cs.uchicago.edu/index.html
@@ -14019,6 +14145,7 @@ https://machinic.reality.design · 2026-12-20 · 921 位创作者 · 1219 件作
 - **Tomer Karmazin** (1) — 研究者，内盖夫本-古里安大学. 内盖夫本-古里安大学工业工程与管理系研究者；2026 年与 Rebecca Ramnauth、Guy Laban 合作，研究语言模型如何扮演有敌意的角色，并担任第一作者。
 - **Tore Knudsen** (1) — 交互设计师、研究者. 丹麦交互设计师，CIID 校友，研究面向机器学习与智能家居的实体交互界面。
 - **Transluce** (1) — 非营利 AI 研究实验室. 一家非营利研究实验室，致力于让公众理解并监督 AI，独立评测模型的行为；2026 年心理健康报告的核心贡献者是 Daniel D. Johnson、Robert Friel 和 Sarah Schwettmann。 https://transluce.org/
+- **Tuğçe Nur Pekçetin** (1) — 人机交互（机器人）研究者，林雪平大学. 林雪平大学研究者，此项研究是在威斯康星大学麦迪逊分校期间与 Michael F. Xu、Bilge Mutlu 共同完成的。
 - **Tyler Funk** (1) — 纪录片导演. 常驻温哥华的纪录片编导，作品包括《Anything for Fame》和《Bot Love: The Rise of AI Companions》。
 - **UBERMORGEN** (1) — 艺术家二人组（lizvlx 与 Hans Bernhard）. 1995 年起活跃的奥地利—瑞士艺术家二人组，创作涉及网络、媒体入侵与机器系统。
 - **UJOO+LIMHEEYOUNG** (1) — 动态艺术二人组（Yoo Byoung-Joon 与 Lim Hee-Young）. 首尔二人组，由 Yoo Byoung-Joon（1976 年生）与 Lim Hee-Young（1979 年生）于 2004 年组成，制作探讨社会与政治生活之矛盾的动态机器；2024 年入围 Lumen 奖决选。

@@ -26,7 +26,7 @@ alexandra-daisy-ginsberg | Alexandra Daisy Ginsberg | 2 works
 ali-ladak | Ali Ladak | 1 works
 alicia-framis | Alicia Framis | 1 works
 allison-koenecke | Allison Koenecke | 1 works
-alternative-machine | Alternative Machine | 2 works
+alternative-machine | Alternative Machine | 3 works
 alvin-lucier | Alvin Lucier | 1 works
 amanda-wasielewski | Amanda Wasielewski | 1 works
 amazon | Amazon | 1 works
@@ -204,7 +204,7 @@ elisa-giardina-papa | Elisa Giardina Papa | 2 works
 emanuel-andel | Emanuel Andel | 1 works
 emanuele-arielli | Emanuele Arielli | 1 works
 emil-dam-seidel | Emil Dam Seidel | 1 works
-emilio-ferrara | Emilio Ferrara | 1 works
+emilio-ferrara | Emilio Ferrara | 2 works
 emilio-vavarella | Emilio Vavarella | 2 works
 emily-m-bender | Emily M. Bender | 2 works
 emmanuel-ndefo | Emmanuel Ndefo | 1 works
@@ -250,6 +250,7 @@ gaetan-robillard | Gaëtan Robillard | 1 works
 galloway-rabinowitz | Kit Galloway & Sherrie Rabinowitz | 1 works
 gan-golan | Gan Golan | 1 works
 garnet-hertz | Garnet Hertz | 1 works
+gauri-nayak | Gauri Nayak | 1 works
 geocinema | Geocinema | 1 works
 geoff-keeling | Geoff Keeling | 3 works
 george-lewis | George E. Lewis | 1 works
@@ -271,6 +272,7 @@ graham-dove | Graham Dove | 1 works
 groove-x | GROOVE X | 1 works
 guo-cheng | Guo Cheng | 4 works
 guy-ben-ary | Guy Ben-Ary | 3 works
+guy-laban | Guy Laban | 1 works
 hagit-keysar | Hagit Keysar | 1 works
 halsey-burgund | Halsey Burgund | 1 works
 hanna-haaslahti | Hanna Haaslahti | 1 works
@@ -352,6 +354,7 @@ jennifer-rhee | Jennifer Rhee | 1 works
 jennifer-walshe | Jennifer Walshe | 2 works
 jia-deng | Jia Deng | 1 works
 jiabao-li | Jiabao Li | 5 works
+jiangen-he | Jiangen He | 1 works
 jiayi-young | Jiayi Young | 1 works
 jibo-inc | Jibo, Inc. | 1 works
 jill-magid | Jill Magid | 2 works
@@ -396,6 +399,7 @@ kacie-kinzer | Kacie Kinzer | 1 works
 kai-fu-lee | Kai-Fu Lee | 1 works
 kai-kunze | Kai Kunze | 1 works
 kairus | KairUs | 1 works
+kaizhen-tan | Kaizhen Tan | 1 works
 kana-shundo | Kana Shundo | 1 works
 karel-capek | Karel Čapek | 1 works
 karen-hao | Karen Hao | 1 works
@@ -484,7 +488,7 @@ luciana-parisi | Luciana Parisi | 1 works
 lucy-osler | Lucy Osler | 1 works
 lucy-suchman | Lucy Suchman | 1 works
 luka-crnkovic-friis | Luka Crnkovic-Friis | 1 works
-luke-shannon | Luke Shannon | 1 works
+luke-shannon | Luke Shannon | 2 works
 lydia-h-liu | Lydia H. Liu | 1 works
 lynn-hershman-leeson | Lynn Hershman Leeson | 4 works
 m-beatrice-fazi | M. Beatrice Fazi | 1 works
@@ -545,6 +549,7 @@ merritt-moore | Merritt Moore | 1 works
 meta-office | Meta Office | 1 works
 michael-almereyda | Michael Almereyda | 1 works
 michael-eisen | Michael Eisen | 1 works
+michael-f-xu | Michael F. Xu | 2 works
 michael-levin | Michael Levin | 1 works
 michael-mandiberg | Michael Mandiberg | 1 works
 michael-snow | Michael Snow | 1 works
@@ -585,6 +590,7 @@ nan-hu | Nan Hu | 1 works
 nasa-jpl | NASA Jet Propulsion Laboratory | 1 works
 natalie-shapira | Natalie Shapira | 1 works
 nate-soares | Nate Soares | 1 works
+nathaniel-dennler | Nathaniel Dennler | 1 works
 nathaniel-rochester | Nathaniel Rochester | 1 works
 navid-navab | Navid Navab | 1 works
 nazli-cila | Nazli Cila | 1 works
@@ -707,6 +713,7 @@ roman-khimei-yarema-malashchuk | Roman Khimei & Yarema Malashchuk | 1 works
 romi-ron-morrison | Romi Ron Morrison | 1 works
 romy-gad-el-rab | Romy Gad el Rab | 1 works
 ron-wakkary | Ron Wakkary | 2 works
+rongjun-ma | Rongjun Ma | 1 works
 rosa-menkman | Rosa Menkman | 1 works
 ross-goodwin | Ross Goodwin | 2 works
 ruairi-glynn | Ruairi Glynn | 1 works
@@ -728,6 +735,7 @@ samuel-swope | Samuel Swope | 1 works
 sand-lab-uchicago | SAND Lab (University of Chicago) | 1 works
 sang-huoyao | Sang Huoyao | 1 works
 sarah-ciston | Sarah Ciston | 2 works
+sarah-meyohas | Sarah Meyohas | 1 works
 sarah-petkus | Sarah Petkus | 1 works
 sarah-rothberg | Sarah Rothberg | 1 works
 sarah-sebo | Sarah Sebo | 1 works
@@ -843,6 +851,7 @@ tomo-kihara | Tomo Kihara | 2 works
 tore-knudsen | Tore Knudsen | 1 works
 transluce | Transluce | 1 works
 trevor-paglen | Trevor Paglen | 13 works
+tugce-nur-pekcetin | Tuğçe Nur Pekçetin | 1 works
 tyler-funk | Tyler Funk | 1 works
 ubermorgen | UBERMORGEN | 1 works
 ujoo-limheeyoung | UJOO+LIMHEEYOUNG | 1 works

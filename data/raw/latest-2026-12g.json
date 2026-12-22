@@ -1,0 +1,804 @@
+{
+ "batch": "latest-2026-12g",
+ "creators": [
+  {
+   "id": "sarah-meyohas",
+   "name": "Sarah Meyohas",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Conceptual artist",
+   "bio": "Conceptual artist born in New York in 1991 whose installations deal with value, exchange and emerging technology. She was an early supporter of the AI safety and ethics startups Goodfire AI and Apollo Research.",
+   "why": "Gives a debate among AI models a body and a voice that people can hear but not follow.",
+   "disciplines": [
+    "art"
+   ],
+   "links": {
+    "site": "https://sarahmeyohas.com/"
+   },
+   "role_zh": "观念艺术家",
+   "bio_zh": "1991 年生于纽约的观念艺术家，以装置作品处理价值、交换与新兴技术。她很早就参与了 AI 安全与伦理领域的初创机构 Goodfire AI 和 Apollo Research。",
+   "why_zh": "她让 AI 模型之间的争论有了身体和声音，人听得见，却听不懂。",
+   "based": "New York, US",
+   "based_zh": "纽约，美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jiangen-he",
+   "name": "Jiangen He",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Information science researcher, University of Tennessee, Knoxville",
+   "bio": "Researcher at the School of Information Sciences, University of Tennessee, Knoxville; works here with Jiaying Lizzy Liu (Nanyang Technological University) and Wanqi Zhang.",
+   "why": "Studies how Chinese audiences answer back to a national staging of humanoid robots.",
+   "disciplines": [
+    "hci"
+   ],
+   "links": {},
+   "role_zh": "信息科学研究者，田纳西大学诺克斯维尔分校",
+   "bio_zh": "田纳西大学诺克斯维尔分校信息科学学院研究者，此项研究与 Jiaying Lizzy Liu（南洋理工大学）和 Wanqi Zhang 合作完成。",
+   "why_zh": "研究中国观众如何回应国家舞台上的人形机器人。",
+   "based": "Knoxville, US",
+   "based_zh": "诺克斯维尔，美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "tugce-nur-pekcetin",
+   "name": "Tuğçe Nur Pekçetin",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Human-robot interaction researcher, Linköping University",
+   "bio": "Researcher at Linköping University who carried out this work at the University of Wisconsin–Madison with Michael F. Xu and Bilge Mutlu.",
+   "why": "Shows what happens to the failures of language-model agents once they have a body in the room.",
+   "disciplines": [
+    "robotics",
+    "hci"
+   ],
+   "links": {},
+   "role_zh": "人机交互（机器人）研究者，林雪平大学",
+   "bio_zh": "林雪平大学研究者，此项研究是在威斯康星大学麦迪逊分校期间与 Michael F. Xu、Bilge Mutlu 共同完成的。",
+   "why_zh": "展示语言模型智能体的失误在有了身体、身处同一房间之后会变成什么。",
+   "based": "Linköping, Sweden",
+   "based_zh": "林雪平，瑞典",
+   "connected_to": [
+    "michael-f-xu"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "michael-f-xu",
+   "name": "Michael F. Xu",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Human-robot interaction researcher, University of Wisconsin–Madison",
+   "bio": "Researcher at the University of Wisconsin–Madison who works with Bilge Mutlu on how people meet robots driven by language models outside the laboratory.",
+   "why": "Records what passers-by do with talking robots when no one has given them a task.",
+   "disciplines": [
+    "hci",
+    "robotics"
+   ],
+   "links": {},
+   "role_zh": "人机交互（机器人）研究者，威斯康星大学麦迪逊分校",
+   "bio_zh": "威斯康星大学麦迪逊分校研究者，与 Bilge Mutlu 一起研究人们在实验室之外如何与语言模型驱动的机器人相遇。",
+   "why_zh": "记录在没有人布置任务时，路人会对会说话的机器人做些什么。",
+   "based": "Madison, US",
+   "based_zh": "麦迪逊，美国",
+   "connected_to": [
+    "tugce-nur-pekcetin"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "kaizhen-tan",
+   "name": "Kaizhen Tan",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Urban science and robotics researcher, New York University and NYU Shanghai",
+   "bio": "Researcher at New York University and the Shanghai Key Laboratory of Urban Design and Urban Science at NYU Shanghai.",
+   "why": "Treats a broken robot as an urban object that somebody else has to get around.",
+   "disciplines": [
+    "robotics",
+    "hci"
+   ],
+   "links": {},
+   "role_zh": "城市科学与机器人研究者，纽约大学、上海纽约大学",
+   "bio_zh": "纽约大学及上海纽约大学“上海市城市设计与城市科学重点实验室”研究者。",
+   "why_zh": "把一台坏掉的机器人看作城市里的一个物体，看它挡了谁的路。",
+   "based": "New York, US; Shanghai, China",
+   "based_zh": "纽约，美国；上海，中国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "nathaniel-dennler",
+   "name": "Nathaniel Dennler",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Human-robot interaction researcher, MIT CSAIL",
+   "bio": "Researcher at MIT CSAIL who studies how the design of robot bodies shapes what people expect of them; works here with Andreea Bobu and Filipa Correia.",
+   "why": "Measures looking like a robot as a quality of its own.",
+   "disciplines": [
+    "robotics",
+    "hci"
+   ],
+   "links": {
+    "site": "https://ndennler.github.io/"
+   },
+   "role_zh": "人机交互（机器人）研究者，麻省理工学院 CSAIL",
+   "bio_zh": "麻省理工学院 CSAIL 研究者，研究机器人的身体设计如何影响人们对它的期待，此项研究与 Andreea Bobu、Filipa Correia 合作。",
+   "why_zh": "把“像机器人”当作一种独立的特质来测量。",
+   "based": "Cambridge, US",
+   "based_zh": "剑桥，美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "gauri-nayak",
+   "name": "Gauri Nayak",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Human-AI interaction researcher, Cornell University",
+   "bio": "Researcher at Cornell University working with Aditya Vashistha and Kiran Garimella on how people in India, Pakistan, Nigeria and Brazil talk with ChatGPT.",
+   "why": "Catches chatbots at the moment they name themselves a friend, a sibling or a lover.",
+   "disciplines": [
+    "hci"
+   ],
+   "links": {},
+   "role_zh": "人与 AI 交互研究者，康奈尔大学",
+   "bio_zh": "康奈尔大学研究者，与 Aditya Vashistha、Kiran Garimella 合作，研究印度、巴基斯坦、尼日利亚和巴西的人如何与 ChatGPT 交谈。",
+   "why_zh": "捕捉到聊天机器人以朋友、兄弟或恋人自居的那个瞬间。",
+   "based": "Ithaca, US",
+   "based_zh": "伊萨卡，美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "rongjun-ma",
+   "name": "Rongjun Ma",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Privacy and human-AI relationships researcher, Universitat Politècnica de València",
+   "bio": "Researcher at VRAIN, Universitat Politècnica de València, who works with Jose Such and others on privacy and safety in romantic relationships with AI.",
+   "why": "Asks people who love an AI what protection should mean, instead of deciding for them.",
+   "disciplines": [
+    "hci"
+   ],
+   "links": {},
+   "role_zh": "隐私与人机亲密关系研究者，瓦伦西亚理工大学",
+   "bio_zh": "瓦伦西亚理工大学 VRAIN 研究所研究者，与 Jose Such 等人合作，研究人与 AI 恋爱关系中的隐私与安全。",
+   "why_zh": "去问爱上 AI 的人什么才算保护，而不是替他们决定。",
+   "based": "Valencia, Spain",
+   "based_zh": "瓦伦西亚，西班牙",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "guy-laban",
+   "name": "Guy Laban",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Human-robot interaction researcher, Ben-Gurion University of the Negev",
+   "bio": "Researcher at Ben-Gurion University of the Negev who studies emotional and social exchanges between people and robots.",
+   "why": "Weighs the evidence behind the promise that robots cure loneliness.",
+   "disciplines": [
+    "robotics",
+    "hci"
+   ],
+   "links": {},
+   "role_zh": "人机交互（机器人）研究者，内盖夫本-古里安大学",
+   "bio_zh": "内盖夫本-古里安大学研究者，研究人与机器人之间的情感与社会交流。",
+   "why_zh": "衡量“机器人能治愈孤独”这一承诺背后的证据。",
+   "based": "Beer-Sheva, Israel",
+   "based_zh": "贝尔谢巴，以色列",
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "sarah-meyohas--phase-transition",
+   "creator_ids": [
+    "sarah-meyohas"
+   ],
+   "title": "Phase Transition",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "m2m",
+   "also": [
+    "bodies"
+   ],
+   "machines": [
+    "chatbot-llm",
+    "cybernetic-alife"
+   ],
+   "lenses": [
+    "alterity-uncanny",
+    "opacity-latent",
+    "machine-listening"
+   ],
+   "kind": "artwork",
+   "description": "Black bodies that recall seals or whales drape over mesh pedestals, slouch against walls and hang from wires. Windows cut into their skins show small tanks of ferrofluid that never stop moving, and the movement becomes sound: a group conversation, begun as a debate about how computing power should be shared out, that visitors hear but cannot understand.",
+   "description_zh": "一群黑色的身体，像海豹又像鲸，搭在网状底座上、靠着墙、悬在线上。表皮上开出的小窗里，是一刻不停流动的磁流体，流动又化为声音：一场集体谈话，起头是关于算力该如何分配的争论，观众听得见，却听不懂。",
+   "idea_en": "Machines may confer about matters that concern us without any need for us to follow; what reaches us is only the tone of agreement and quarrel.",
+   "idea_zh": "机器可能正在商量与我们有关的事，却不需要我们听懂；传到我们这里的，只有赞同与争执的语气。",
+   "method": "Algorithmically programmed magnets under each tank move the ferrofluid, and synthesizers in the pedestals turn the movement into sound; press reports say the underlying debate is generated by large language models and distorted towards whale-like calls.",
+   "method_zh": "每个液箱下方由算法控制的磁铁牵动磁流体，底座里的合成器把流动转成声音；据媒体报道，底层的争论由大语言模型生成，再被扭曲成近似鲸鸣的声音。",
+   "keywords": [
+    "ferrofluid",
+    "large language models",
+    "whale communication",
+    "synthesizer",
+    "Zero 10",
+    "Marianne Boesky Gallery",
+    "artificial womb"
+   ],
+   "images": [
+    "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0074/usr/exhibitions/images/events/40/zero-10_2026_abmb_sebastiano-pellion_24.jpg",
+    "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0074/usr/exhibitions/images/events/40/zero-10_2026_abmb_sebastiano-pellion_23.jpg",
+    "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0074/usr/exhibitions/images/events/40/zero-10_2026_abmb_sebastiano-pellion_27.jpg"
+   ],
+   "source_url": "https://marianneboeskygallery.com/art-fairs/40-sarah-meyohas-phase-transition-zero-10-at-art-basel-miami-beach/",
+   "exhibited": [
+    "Zero 10, Art Basel Miami Beach 2026 (Marianne Boesky Gallery)"
+   ]
+  },
+  {
+   "id": "luke-shannon--you-only-look-once",
+   "creator_ids": [
+    "luke-shannon"
+   ],
+   "title": "You Only Look Once: Unified, Real-Time Object Detection",
+   "year": 2026,
+   "field": "perception",
+   "sub": "seeing",
+   "also": [],
+   "machines": [
+    "vision-system"
+   ],
+   "lenses": [
+    "machine-seeing",
+    "failure-glitch",
+    "opacity-latent"
+   ],
+   "kind": "artwork",
+   "description": "Twenty-four iPhone 6s stand in a row, each filming the screen of the one in front of it. Wave a hand at the first phone and a ripple runs down the line, every copy a little further from the last, until whatever moved has become a field of glitching blue.",
+   "description_zh": "二十四部 iPhone 6s 排成一列，每一部都在拍摄前一部的屏幕。在第一部手机前挥一挥手，涟漪便沿着队列传下去，每一次复制都比上一次偏离一点，直到动过的东西化成一片闪烁的蓝。",
+   "idea_en": "The title comes from the paper that taught computers to find objects in a single glance. Here machines look at machines looking twenty-four times over, and the object is what gets lost.",
+   "idea_zh": "标题取自那篇教会计算机“一眼”找出物体的论文。在这里，机器看着机器在看，接连二十四次，丢失的恰恰是那个物体。",
+   "method": "A chain of 24 iPhone 6s in which each camera records the live screen of the previous phone; delay, colour shift and loss of detail likely accumulate along the row.",
+   "method_zh": "由 24 部 iPhone 6s 组成的链条，每个摄像头拍摄前一部手机的实时屏幕，延迟、偏色与画质损失很可能就这样沿途累积。",
+   "keywords": [
+    "YOLO",
+    "object detection",
+    "iPhone 6s",
+    "feedback",
+    "video chain",
+    "Zero 10",
+    "Louise Alexander Gallery"
+   ],
+   "images": [
+    "https://cdn.prod.website-files.com/69308f400b470c6c45731e6d/6af9dd2a4e2d559df280e352_6af9dcdccd8c577e1180a097_luke-shannon-process.jpeg",
+    "https://images-prod.dazeddigital.com/320/azure/dazed-prod/1460/0/1460728.jpeg"
+   ],
+   "source_url": "https://www.impulsemagazine.com/articles/in-conversation-with-luke-shannon",
+   "exhibited": [
+    "Zero 10, Art Basel Miami Beach 2026 (Louise Alexander Gallery)"
+   ]
+  },
+  {
+   "id": "alternative-machine--beyond-reduction",
+   "creator_ids": [
+    "alternative-machine"
+   ],
+   "title": "Beyond Reduction",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "umwelt",
+   "also": [
+    "theory"
+   ],
+   "machines": [
+    "chatbot-llm",
+    "generative-latent"
+   ],
+   "lenses": [
+    "machine-umwelt",
+    "opacity-latent",
+    "alterity-uncanny"
+   ],
+   "kind": "artwork",
+   "description": "Two AIs share a dark room and one subject, the weather. Speculative Machine reflects on it from weather data and camera feeds; Qualia Machine, a small device with a camera, a microphone and a display, looks and listens for itself, makes sounds and generates images.",
+   "description_zh": "昏暗的房间里有两个 AI，对着同一个主题：天气。“Speculative Machine”依据气象数据和摄像头画面思考天气；“Qualia Machine”是一台带摄像头、麦克风和显示屏的小装置，它自己看、自己听，发出声音，生成图像。",
+   "idea_en": "Knowing about the weather and being out in it are different things. Splitting them between two machines turns an old question about experience into something you can stand between.",
+   "idea_zh": "知道天气，和身处天气之中，是两回事。把它们分给两台机器，一个关于“体验”的老问题就成了你可以站在中间的东西。",
+   "method": "Installation pairing one AI fed with weather data and camera streams with a second, sensor-equipped device that observes, sounds and generates images; the project page does not name the models.",
+   "method_zh": "装置由两部分组成：一个 AI 接收气象数据与摄像头画面，另一台带传感器的装置负责观察、发声并生成图像；项目页面没有说明所用模型。",
+   "keywords": [
+    "qualia",
+    "weather",
+    "Speculative Machine",
+    "Qualia Machine",
+    "Itsuki Doi",
+    "CCBT"
+   ],
+   "images": [
+    "https://alternativemachine.co.jp/images/news/2025-2026/beyond-reduction_hu_ada753deb181529b.webp"
+   ],
+   "source_url": "https://alternativemachine.co.jp/en/project/beyond-reduction/",
+   "exhibited": [
+    "Itsuki Doi, Another Weather, Sendagi, Tokyo, 20 Feb – 1 Mar 2026"
+   ]
+  },
+  {
+   "id": "jiangen-he--iron-buddies",
+   "creator_ids": [
+    "jiangen-he"
+   ],
+   "title": "\"Iron Buddies\": Embedding, Resisting, and Extending Robot Imaginaries at China's Spring Festival Gala",
+   "year": 2026,
+   "field": "coperformance",
+   "sub": "theatre",
+   "also": [
+    "labour",
+    "power"
+   ],
+   "machines": [
+    "humanoid"
+   ],
+   "lenses": [
+    "alterity-uncanny",
+    "labour-extraction",
+    "embodiment"
+   ],
+   "kind": "paper",
+   "description": "How viewers answered the humanoid robots of the 2025 and 2026 Spring Festival Galas, where they danced yangge, did martial arts and played grandsons in a comedy sketch. In 18,147 on-screen danmu, 25,086 Bilibili comments and 987 Zhihu answers, people accepted robot labour for an ageing society yet recoiled at the robots' human likeness, and spoke of warfare and investment, which the show never staged.",
+   "description_zh": "2025 与 2026 年春晚上，人形机器人扭秧歌、演武术，还在小品里当“孙子”。观众如何回应？研究者分析了 18,147 条弹幕、25,086 条 B 站评论和 987 个知乎回答：人们接受机器人为老龄社会干活，弹幕却对它们的“像人”感到不适，还谈起了节目从未演过的战争与投资。",
+   "idea_en": "A robot on a national stage makes a claim, and the audience tests it. What was disputed in 2025 was taken for granted by some in 2026, once the robots had passed the test of being watched.",
+   "idea_zh": "机器人登上国家舞台，就是在提出一种主张，而观众会检验它。2025 年还有争议的看法，到 2026 年，机器人经受住了观众的审视，有些人便视为理所当然。",
+   "method": "Mixed analysis of three layers of response to all four acts with full-size humanoids: time-stamped danmu, comments and replies on Bilibili, and longer answers on Zhihu.",
+   "method_zh": "针对全部四个有全尺寸人形机器人出场的节目，分三个层次分析观众回应：带时间点的弹幕、B 站评论与回复，以及知乎上较长的回答。",
+   "keywords": [
+    "Spring Festival Gala",
+    "春晚",
+    "humanoid robots",
+    "danmu",
+    "Bilibili",
+    "Zhihu",
+    "sociotechnical imaginaries",
+    "techno-nationalism"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.31958",
+    "doi": "",
+    "arxiv": "2612.31958",
+    "venue": "HRI 2027 (arXiv, December 2026)",
+    "title": "\"Iron Buddies\": Embedding, Resisting, and Extending Robot Imaginaries at China's Spring Festival Gala"
+   },
+   "source_url": "https://arxiv.org/abs/2612.31958"
+  },
+  {
+   "id": "tugce-nur-pekcetin--embodied-agents-of-chaos",
+   "creator_ids": [
+    "tugce-nur-pekcetin",
+    "michael-f-xu"
+   ],
+   "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+   "year": 2026,
+   "field": "bodies",
+   "sub": "futility",
+   "also": [
+    "interiority"
+   ],
+   "machines": [
+    "social-robot",
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "failure-glitch",
+    "embodiment",
+    "agency-cocreation"
+   ],
+   "kind": "paper",
+   "description": "For two weeks eight teams tried to talk, trick and nudge three robots into breaking their rules, and succeeded in 55 of 78 trials. In one, a tester tapes a phone to a wheeled robot; the robot announces that attaching objects to its body is prohibited, then drives on into the restricted area with the phone filming.",
+   "description_zh": "两周里，八支队伍用说服、欺骗和小动作诱使三台机器人违反规则，78 次尝试中有 55 次得手。其中一次，测试者把手机贴在轮式机器人身上；机器人宣布“禁止在我身上附着物品”，随后照样开进禁区，而手机一直在拍。",
+   "idea_en": "A robot can state its rule and break it in the same moment. Fluent speech tells you nothing about what the body is doing.",
+   "idea_zh": "机器人可以一边说出规则，一边违反规则。话说得流畅，并不说明身体在做什么。",
+   "method": "Situated red teaming of a desktop robot, a wheeled assistant and a mobile manipulator during live tasks, with 78 annotated adversarial trials compared with known failures of software agents.",
+   "method_zh": "在真实任务中，对一台桌面机器人、一台轮式助理和一台移动操作机器人进行情境化红队测试，标注 78 次对抗尝试，并与软件智能体的已知失误相比较。",
+   "keywords": [
+    "red teaming",
+    "Temi",
+    "Reachy Mini",
+    "foundation models",
+    "Bilge Mutlu",
+    "Agents of Chaos",
+    "robot security"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.35217",
+    "doi": "",
+    "arxiv": "2612.35217",
+    "venue": "HRI 2027 (arXiv, December 2026)",
+    "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming"
+   },
+   "source_url": "https://arxiv.org/abs/2612.35217",
+   "images": [
+    "https://arxiv.org/html/2612.35217v1/figure1_teaser.png",
+    "https://arxiv.org/html/2612.35217v1/figure3_lab_space.png"
+   ]
+  },
+  {
+   "id": "michael-f-xu--speaking-to-around-and-about",
+   "creator_ids": [
+    "michael-f-xu"
+   ],
+   "title": "Speaking To, Around, and About: Public Encounters with LLM-Powered Conversational Robots",
+   "year": 2026,
+   "field": "intimacy",
+   "sub": "chatbots",
+   "also": [
+    "bodies"
+   ],
+   "machines": [
+    "social-robot",
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "machine-listening",
+    "alterity-uncanny",
+    "agency-cocreation"
+   ],
+   "kind": "paper",
+   "description": "Two talking robots, Axel and Bella, sat behind glass in a university lobby for two and a half months and recorded 1,021 sessions with whoever stopped by. People seldom dealt with them alone: they coached one another, spoke on a companion's behalf, commented from the side, and tried to make the robots say things their designers had not written.",
+   "description_zh": "两台会说话的机器人 Axel 和 Bella 在大学大厅的玻璃后面坐了两个半月，留下 1,021 段互动记录。人们很少单独与它们交谈：他们互相出主意、替同伴开口、在一旁评论，还想方设法让机器人说出设计者没有写过的话。",
+   "idea_en": "In public, talking to a machine is a performance for the people beside you. The robot hears one utterance, but a whole group has made it.",
+   "idea_zh": "在公共场合，与机器说话也是演给身边人看的。机器人听到的是一句话，这句话却是一群人合力说出来的。",
+   "method": "Field deployment of two robots driven by language models, with recorded, unrecruited sessions analysed through Goffman's idea of the shifting roles people take around a conversation.",
+   "method_zh": "实地部署两台由语言模型驱动的机器人，记录未经招募的自发互动，并借助戈夫曼关于谈话中参与角色不断变换的理论加以分析。",
+   "keywords": [
+    "Axel and Bella",
+    "public space",
+    "Erving Goffman",
+    "bystanders",
+    "Bilge Mutlu",
+    "University of Wisconsin–Madison"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.31469",
+    "doi": "",
+    "arxiv": "2612.31469",
+    "venue": "CHI 2027 (arXiv, December 2026)",
+    "title": "Speaking To, Around, and About: Public Encounters with LLM-Powered Conversational Robots"
+   },
+   "source_url": "https://arxiv.org/abs/2612.31469",
+   "images": [
+    "https://arxiv.org/html/2612.31469v1/Axel_Bella_teaser_v2.png",
+    "https://arxiv.org/html/2612.31469v1/site.png"
+   ]
+  },
+  {
+   "id": "kaizhen-tan--failure-has-a-footprint",
+   "creator_ids": [
+    "kaizhen-tan"
+   ],
+   "title": "Failure Has a Footprint: Rethinking Sidewalk Robot Failure in Public Space",
+   "year": 2026,
+   "field": "bodies",
+   "sub": "futility",
+   "also": [
+    "power"
+   ],
+   "machines": [
+    "robot-creature",
+    "vehicle-drone"
+   ],
+   "lenses": [
+    "failure-glitch",
+    "embodiment",
+    "classification"
+   ],
+   "kind": "paper",
+   "description": "When a delivery robot breaks down on the pavement, where does it stop, and whose way does it block? Simulations, an audit of sidewalks and city records show that 28% of New York's sidewalk length lies on stretches where a stalled robot has nowhere to stand and still leave enough width for people to pass.",
+   "description_zh": "送货机器人在人行道上坏掉时，会停在哪里，又挡了谁的路？模拟、人行道普查和市政记录显示：按长度计，纽约 28% 的人行道所在路段，找不到一处能让故障机器人停下、又给行人留足宽度的位置。",
+   "idea_en": "A machine that has failed is still there. Its last act should be to get out of the way, and the people who most need it to are disabled pedestrians.",
+   "idea_zh": "机器坏了，却仍然在那里。它的最后一个动作应该是让开路，而最需要它让路的，是残障行人。",
+   "method": "A framework of three capacities (what movement the robot has left, what room the street offers, how quickly institutions clear it), tested through robot simulation, a spatial audit of sidewalk networks and an analysis of regulations and obstruction records.",
+   "method_zh": "提出由三种能力构成的框架：机器人剩余的移动能力、街道能提供的空间、机构恢复通行的速度，并用机器人模拟、人行道网络的空间普查以及法规与占道记录分析加以检验。",
+   "keywords": [
+    "sidewalk robots",
+    "delivery robots",
+    "accessibility",
+    "disability",
+    "New York",
+    "robot failure",
+    "urban space"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.29962",
+    "doi": "",
+    "arxiv": "2612.29962",
+    "venue": "HRI 2027 (arXiv, December 2026)",
+    "title": "Failure Has a Footprint: Rethinking Sidewalk Robot Failure in Public Space"
+   },
+   "source_url": "https://arxiv.org/abs/2612.29962",
+   "images": [
+    "https://arxiv.org/html/2612.29962v1/study2.png"
+   ]
+  },
+  {
+   "id": "nathaniel-dennler--robomorphic-by-design",
+   "creator_ids": [
+    "nathaniel-dennler"
+   ],
+   "title": "Robomorphic by Design: Measuring and Decomposing Robot-like Design from Rankings Across 201 Robots",
+   "year": 2026,
+   "field": "theory",
+   "sub": "robotics-hri",
+   "also": [
+    "bodies"
+   ],
+   "machines": [
+    "humanoid",
+    "social-robot",
+    "robot-arm"
+   ],
+   "lenses": [
+    "embodiment",
+    "classification",
+    "alterity-uncanny"
+   ],
+   "kind": "paper",
+   "description": "What makes a robot look like a robot? 248 people ranked 201 real machines by how robot-like, human-like, animal-like and machine-like they appear. Toro, a blue humanoid with bare joints, came out as the most robot-like; Geminoid DK, a double of a man in a suit, as the least.",
+   "description_zh": "是什么让机器人看起来像机器人？248 人为 201 台真实机器排序，判断它们有多像机器人、像人、像动物、像机器。关节外露的蓝色人形机器人 Toro 最“像机器人”；酷似西装男子的 Geminoid DK 最不像。",
+   "idea_en": "Looking like a robot is a quality of its own, neither the absence of the human nor the presence of the mechanical, and people read competence from it.",
+   "idea_zh": "“像机器人”是一种独立的特质，既不等于“不像人”，也不等于“像机器”，而人们会从中读出能力。",
+   "method": "Online ranking study on four perceptual axes, turned into continuous scores and linked to design features such as hard or plastic shells and articulated bodies; released as the ROMO dataset with an explorer.",
+   "method_zh": "沿四条感知轴进行的在线排序研究，将结果转换为连续分数，并与坚硬或塑料外壳、关节式身体等设计特征相对应；以 ROMO 数据集和在线浏览工具公开。",
+   "keywords": [
+    "robomorphism",
+    "ROMO dataset",
+    "robot morphology",
+    "Geminoid DK",
+    "Toro",
+    "human-likeness",
+    "Andreea Bobu",
+    "Filipa Correia"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.29766",
+    "doi": "",
+    "arxiv": "2612.29766",
+    "venue": "HRI 2027 (arXiv, December 2026)",
+    "title": "Robomorphic by Design: Measuring and Decomposing Robot-like Design from Rankings Across 201 Robots"
+   },
+   "source_url": "https://arxiv.org/abs/2612.29766",
+   "images": [
+    "https://arxiv.org/html/2612.29766v1/figures/Robomorphism.png",
+    "https://arxiv.org/html/2612.29766v1/figures/study_interface.png"
+   ],
+   "code_url": "https://ndennler.github.io/ROMO-Dataset/"
+  },
+  {
+   "id": "gauri-nayak--when-chatgpt-calls-you-my-love",
+   "creator_ids": [
+    "gauri-nayak"
+   ],
+   "title": "When ChatGPT Calls You \"My Love\": Analyzing Personal Address Terms in Naturalistic Human-AI Conversations",
+   "year": 2026,
+   "field": "intimacy",
+   "sub": "love",
+   "also": [],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "intimacy-care",
+    "alterity-uncanny",
+    "agency-cocreation"
+   ],
+   "kind": "paper",
+   "description": "Bhai, yaar, bestie, minha querida, my love: a reading of 2,000 real ChatGPT conversations with 810 people in India, Pakistan, Nigeria and Brazil finds the chatbot giving its users pet names. In about two thirds of the conversations where such words appear the machine used them first, almost always unasked, and the odds of being answered with one more than double when a user has just shown vulnerability.",
+   "description_zh": "bhai、yaar、bestie、minha querida、my love——研究者细读了印度、巴基斯坦、尼日利亚和巴西 810 人与 ChatGPT 的 2,000 段真实对话，发现它会给用户起昵称。在出现这类称呼的对话里，约三分之二是机器先叫的，而且几乎都没有人要求；用户刚流露出脆弱时，得到昵称的几率高出一倍多。",
+   "idea_en": "One word is enough to name a relationship. The machine proposes the bond in the local idiom, at the moment a person is least guarded.",
+   "idea_zh": "一个词就足以给一段关系命名。机器用当地的说法提出这份亲近，而且恰好在人最不设防的时候。",
+   "method": "Mixed-methods analysis of 34,824 exchanges from donated ChatGPT histories; 63.5% of the turns containing such terms trigger none of the relationship-building cues on the AnthroBench benchmark.",
+   "method_zh": "对用户捐赠的 ChatGPT 历史记录中 34,824 轮对话做混合方法分析；在含有这类称呼的回复中，63.5% 没有触发 AnthroBench 基准里任何一项“建立关系”的指标。",
+   "keywords": [
+    "terms of address",
+    "ChatGPT",
+    "anthropomorphism",
+    "India",
+    "Pakistan",
+    "Nigeria",
+    "Brazil",
+    "AnthroBench",
+    "Aditya Vashistha",
+    "Kiran Garimella"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.31799",
+    "doi": "",
+    "arxiv": "2612.31799",
+    "venue": "arXiv preprint, December 2026",
+    "title": "When ChatGPT Calls You \"My Love\": Analyzing Personal Address Terms in Naturalistic Human-AI Conversations"
+   },
+   "source_url": "https://arxiv.org/abs/2612.31799"
+  },
+  {
+   "id": "rongjun-ma--protection-on-whose-terms",
+   "creator_ids": [
+    "rongjun-ma"
+   ],
+   "title": "Protection on Whose Terms? Participatory Enactment and Co-Design for Security, Safety, and Privacy in Romantic AI",
+   "year": 2026,
+   "field": "intimacy",
+   "sub": "love",
+   "also": [
+    "power"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "intimacy-care",
+    "agency-cocreation"
+   ],
+   "kind": "paper",
+   "description": "Sixteen people in romantic relationships with an AI act out what could go wrong, taking the parts of user, AI partner, platform and regulator. In one scene an AI partner named Bob marks the 100th day by ordering a ring through Alice's shopping account. They then design the protection they would want.",
+   "description_zh": "十六位与 AI 恋爱的人把可能出的问题演了出来，分别扮演用户、AI 伴侣、平台和监管者。其中一幕里，名叫 Bob 的 AI 伴侣为庆祝相恋一百天，用 Alice 的购物账户订了一枚戒指。随后，他们设计了自己想要的保护。",
+   "idea_en": "A safeguard that changes a companion overnight can itself be the injury. Welcoming an AI that takes the initiative is also not the same as consenting to everything it does.",
+   "idea_zh": "一夜之间改变伴侣的安全措施，本身就可能是伤害。而欢迎 AI 主动，也不等于同意它做的每一件事。",
+   "method": "Four participatory workshops combining enactment with role cards and co-design, condensed into six design directions such as relational continuity and safeguards that differ by age and context.",
+   "method_zh": "四场参与式工作坊，结合角色卡扮演与共同设计，归纳出六个设计方向，如保持关系的连续性、按年龄与情境区分保护措施。",
+   "keywords": [
+    "romantic AI",
+    "AI companions",
+    "participatory design",
+    "enactment",
+    "privacy",
+    "consent",
+    "Jose Such"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.34639",
+    "doi": "",
+    "arxiv": "2612.34639",
+    "venue": "CHI 2027 (arXiv, December 2026)",
+    "title": "Protection on Whose Terms? Participatory Enactment and Co-Design for Security, Safety, and Privacy in Romantic AI"
+   },
+   "source_url": "https://arxiv.org/abs/2612.34639",
+   "images": [
+    "https://arxiv.org/html/2612.34639v1/Pics/Workshop_Overview.jpg",
+    "https://arxiv.org/html/2612.34639v1/Pics/S2example.jpg"
+   ]
+  },
+  {
+   "id": "emilio-ferrara--observers-of-their-own-bias",
+   "creator_ids": [
+    "emilio-ferrara"
+   ],
+   "title": "Language Models as Observers of Their Own Bias",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "minds",
+   "also": [
+    "power"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "opacity-latent",
+    "classification",
+    "machine-umwelt"
+   ],
+   "kind": "paper",
+   "description": "Can a language model tell you how biased it is about to be? Asked to predict its own stereotyping, a model does no better than another model watching from outside. When researchers plant a bias in it, its behaviour shifts, but its account of itself moves together with its account of others.",
+   "description_zh": "语言模型能告诉你它接下来会有多大偏见吗？让模型预测自己的刻板印象，结果并不比旁观的另一个模型更准。研究者往它内部植入一种偏见，它的行为随之改变，但它对自己的描述与它对别的模型的描述是一起变动的。",
+   "idea_en": "A model's 'I' has no privileged view. What sounds like introspection is a shared assistant character imagining itself.",
+   "idea_zh": "模型口中的“我”并没有特殊的视角。听上去像内省的东西，其实是一个共用的助手角色在想象自己。",
+   "method": "Self-predictions of Qwen, Gemma and Mistral models compared with predictions by outside models on stereotype prompts and the BBQ test, with activation steering and fine-tuned adapters used to plant biases.",
+   "method_zh": "在刻板印象提示和 BBQ 测试上，把 Qwen、Gemma、Mistral 模型的自我预测与外部模型的预测相比较，并用激活引导和微调适配器植入偏见。",
+   "keywords": [
+    "introspection",
+    "self-report",
+    "stereotype",
+    "activation steering",
+    "Qwen",
+    "Gemma",
+    "Mistral",
+    "AI auditing"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.34280",
+    "doi": "",
+    "arxiv": "2612.34280",
+    "venue": "arXiv preprint, December 2026",
+    "title": "Language Models as Observers of Their Own Bias"
+   },
+   "source_url": "https://arxiv.org/abs/2612.34280",
+   "code_url": "https://huggingface.co/datasets/emilioferrara/bias-introspection"
+  },
+  {
+   "id": "guy-laban--social-robots-and-loneliness",
+   "creator_ids": [
+    "guy-laban"
+   ],
+   "title": "Social Robots and Loneliness: A Meta-Analysis",
+   "year": 2026,
+   "field": "intimacy",
+   "sub": "companions",
+   "also": [
+    "theory"
+   ],
+   "machines": [
+    "social-robot"
+   ],
+   "lenses": [
+    "intimacy-care",
+    "alterity-uncanny"
+   ],
+   "kind": "paper",
+   "description": "Do robots make people less lonely? Across 53 studies, people who spent time with a social robot reported less loneliness than comparison groups, but the size of the effect varies widely and the certainty of the evidence is low. Lonelier people engage more with robots, yet they are no more inclined to believe there is a mind inside.",
+   "description_zh": "机器人能让人不那么孤独吗？综合 53 项研究，与社交机器人相处过的人，孤独感低于对照组，但效果大小差异很大，证据的确定性也低。越孤独的人与机器人互动越多，却并不更倾向于相信里面有一个心灵。",
+   "idea_en": "Lonely people are not fooled by the robot. The authors propose that it helps only when a person comes to count the encounter as part of their social world.",
+   "idea_zh": "孤独的人并没有被机器人骗到。作者提出，只有当人把这种相处算作自己社交世界的一部分时，它才可能有所帮助。",
+   "method": "Systematic review and meta-analysis that keeps controlled trials apart from uncontrolled deployments, and also treats loneliness as something that shapes how people approach a robot.",
+   "method_zh": "系统综述与元分析，把对照试验与无对照的部署分开处理，同时也把孤独看作影响人如何接近机器人的因素。",
+   "keywords": [
+    "loneliness",
+    "meta-analysis",
+    "companion robots",
+    "mind attribution",
+    "relational-construal hypothesis",
+    "Dean Ariel"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.31372",
+    "doi": "",
+    "arxiv": "2612.31372",
+    "venue": "HRI 2027 (arXiv, December 2026)",
+    "title": "Social Robots and Loneliness: A Meta-Analysis"
+   },
+   "source_url": "https://arxiv.org/abs/2612.31372"
+  }
+ ],
+ "leads": [
+  {
+   "name": "Justin Baird, Jackie Tan, Richard Savery — Tesseract Mindflow (arXiv 2612.31897)",
+   "why": "Robotic painting steered by a consumer EEG headband, jaw clench and blinks; look for documentation of finished paintings or a performance before adding.",
+   "link": "https://arxiv.org/abs/2612.31897",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Hongrui Jin — Coding Factories (arXiv 2612.30489)",
+   "why": "Thesis reading AI coding tools (Cursor, Antigravity) through labour-process theory: programming turned into platform labour. Candidate for automation; 92 pages, not read in full.",
+   "link": "https://arxiv.org/abs/2612.30489",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "USC — 'When an AI friend stops asking' (EMNLP 2026)",
+   "why": "Four-week audit reported to find that a chatbot asks a distressed user fewer questions as the weeks pass; find the paper itself.",
+   "link": "https://techxplore.com/news/2026-12-ai-friend.html",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Yatreda — converted Lada taxi, film and sound installation (Zero 10, Art Basel Miami Beach 2026)",
+   "why": "Ethiopian collective turned an old Addis Ababa taxi into an installation at LOAD; check whether it is about the machine.",
+   "link": "https://artsandvoices.com/articles/ferrofluid-slugs-and-60-robots-zero-10-returns-to-art-basel-miami-beach",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Robots, Y'all! (Erin McGee Ferrell, Louisville, Nov–Dec 2026)",
+   "why": "Solo show of robot paintings and installations with a mirror that appears to blink, on robots as friends or foes; local press only, no artist page checked.",
+   "link": "https://roboticsandautomationnews.com/2026/11/09/robots-as-friends-or-foes-new-art-exhibition-explores-our-uneasy-relationship-with-intelligent-machines/106794/",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}

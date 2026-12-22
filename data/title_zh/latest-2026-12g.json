@@ -1,0 +1,50 @@
+{
+ "sarah-meyohas--phase-transition": {
+  "zh": "相变",
+  "src": "translated"
+ },
+ "luke-shannon--you-only-look-once": {
+  "zh": "你只看一次：统一的实时目标检测",
+  "src": "translated"
+ },
+ "alternative-machine--beyond-reduction": {
+  "zh": "超越还原",
+  "src": "translated"
+ },
+ "jiangen-he--iron-buddies": {
+  "zh": "“铁哥们”：中国春晚上机器人想象的嵌入、抵抗与延伸",
+  "src": "translated"
+ },
+ "tugce-nur-pekcetin--embodied-agents-of-chaos": {
+  "zh": "有身体的混乱智能体：以情境化红队测试刻画基础模型机器人的交互漏洞",
+  "src": "translated"
+ },
+ "michael-f-xu--speaking-to-around-and-about": {
+  "zh": "对它说、绕着它说、谈论它：公共空间中与大语言模型机器人的相遇",
+  "src": "translated"
+ },
+ "kaizhen-tan--failure-has-a-footprint": {
+  "zh": "故障也占地方：重新思考公共空间中的人行道机器人故障",
+  "src": "translated"
+ },
+ "nathaniel-dennler--robomorphic-by-design": {
+  "zh": "生来像机器人：从 201 台机器人的排序中测量与拆解“机器人感”",
+  "src": "translated"
+ },
+ "gauri-nayak--when-chatgpt-calls-you-my-love": {
+  "zh": "当 ChatGPT 叫你“亲爱的”：真实人机对话中的称呼语分析",
+  "src": "translated"
+ },
+ "rongjun-ma--protection-on-whose-terms": {
+  "zh": "按谁的意思来保护？AI 恋爱中安全与隐私的参与式扮演与共同设计",
+  "src": "translated"
+ },
+ "emilio-ferrara--observers-of-their-own-bias": {
+  "zh": "语言模型作为自身偏见的观察者",
+  "src": "translated"
+ },
+ "guy-laban--social-robots-and-loneliness": {
+  "zh": "社交机器人与孤独：一项元分析",
+  "src": "translated"
+ }
+}

@@ -2,9 +2,9 @@
 
 > A catalog of the most salient artworks, robot art, performances, speculative design and research that reflect on AI and machines, read through machine phenomenology: machine perception, machine bodies, machine interiority, intimacy and care, memory and afterlives, labour and infrastructure, classification and power. Works that merely use AI to generate images are left out. Compiled by Reality Design Lab as idea material for artists, designers and researchers. Each work lists its core idea, how it works, and links to its paper, video and images.
 
-921 creators, 1219 works (Machine Perception (159), Machine Bodies & Behaviour (150), Machine Interiority (210), Intimacy, Care & Companionship (86), Memory, Death & Afterlives (90), Labour & Infrastructure (114), Classification, Power & Justice (104), Co-performance & Hybrid Bodies (139), Speculative & Critical Design (62), Theory & Foundations (105)), 369 with papers, 533 people, institutions & websites, updated 2026-12-20. Bilingual (English / Simplified Chinese).
+930 creators, 1231 works (Machine Perception (160), Machine Bodies & Behaviour (152), Machine Interiority (213), Intimacy, Care & Companionship (90), Memory, Death & Afterlives (90), Labour & Infrastructure (114), Classification, Power & Justice (104), Co-performance & Hybrid Bodies (140), Speculative & Critical Design (62), Theory & Foundations (106)), 378 with papers, 533 people, institutions & websites, updated 2026-12-22. Bilingual (English / Simplified Chinese).
 
-Built by Reality Design Lab (https://reality.design). How to cite: Reality Design Lab, Machinic Reality Inspire, https://machinic.reality.design/ (updated 2026-12-20). Link to a single work with https://machinic.reality.design/#w=<work id> (work ids are in the raw data).
+Built by Reality Design Lab (https://reality.design). How to cite: Reality Design Lab, Machinic Reality Inspire, https://machinic.reality.design/ (updated 2026-12-22). Link to a single work with https://machinic.reality.design/#w=<work id> (work ids are in the raw data).
 
 ## Full catalog
 

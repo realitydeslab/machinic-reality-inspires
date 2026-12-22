@@ -703,14 +703,6 @@
   "batch": "latest-2026-12f"
  },
  {
-  "name": "Alternative Machine — Beyond Reduction (2026)",
-  "why": "Installation with two AIs: Speculative Machine reflects on weather from data and camera feeds, Qualia Machine observes, makes sounds and generates images. Shown in Itsuki Doi's Another Weather, Sendagi, Tokyo, 20 Feb – 1 Mar 2026. Project page has a photo; left for a later round so the studio is not over-represented.",
-  "link": "https://alternativemachine.co.jp/en/project/beyond-reduction/",
-  "found_via": "alternative-machine",
-  "status": "open",
-  "batch": "latest-2026-12f"
- },
- {
   "name": "sami, uro, liv, me, ne, nyx, kei — Self-Reports from Open-world Artificial Life: An Ecosystem of Agents (ALIFE in the Wild 2026)",
   "why": "Extended abstract written by the OpenLife agents themselves, with the humans in the acknowledgements; folded into the OpenLife entry for now.",
   "link": "https://alife-in-the-wild.github.io/papers/self-reports-from-open-world-artificial-life.pdf",
@@ -757,6 +749,46 @@
   "found_via": "seed",
   "status": "open",
   "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Justin Baird, Jackie Tan, Richard Savery — Tesseract Mindflow (arXiv 2612.31897)",
+  "why": "Robotic painting steered by a consumer EEG headband, jaw clench and blinks; look for documentation of finished paintings or a performance before adding.",
+  "link": "https://arxiv.org/abs/2612.31897",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "Hongrui Jin — Coding Factories (arXiv 2612.30489)",
+  "why": "Thesis reading AI coding tools (Cursor, Antigravity) through labour-process theory: programming turned into platform labour. Candidate for automation; 92 pages, not read in full.",
+  "link": "https://arxiv.org/abs/2612.30489",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "USC — 'When an AI friend stops asking' (EMNLP 2026)",
+  "why": "Four-week audit reported to find that a chatbot asks a distressed user fewer questions as the weeks pass; find the paper itself.",
+  "link": "https://techxplore.com/news/2026-12-ai-friend.html",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "Yatreda — converted Lada taxi, film and sound installation (Zero 10, Art Basel Miami Beach 2026)",
+  "why": "Ethiopian collective turned an old Addis Ababa taxi into an installation at LOAD; check whether it is about the machine.",
+  "link": "https://artsandvoices.com/articles/ferrofluid-slugs-and-60-robots-zero-10-returns-to-art-basel-miami-beach",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "Robots, Y'all! (Erin McGee Ferrell, Louisville, Nov–Dec 2026)",
+  "why": "Solo show of robot paintings and installations with a mirror that appears to blink, on robots as friends or foes; local press only, no artist page checked.",
+  "link": "https://roboticsandautomationnews.com/2026/11/09/robots-as-friends-or-foes-new-art-exhibition-explores-our-uneasy-relationship-with-intelligent-machines/106794/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
  },
  {
   "name": "Sondra Perry — netherrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr 1.0.3 (2016)",
