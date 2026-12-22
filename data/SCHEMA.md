@@ -91,6 +91,12 @@ The **What's New** tab lists content updates, newest first, each with the works 
 A research update adds one record naming its new batch files; a single `/add-work` batch can be appended to the latest record's `batches`.
 The build warns when a listed batch has no works.
 
+## Highlights (`data/highlights.json`)
+The **Highlights** tab and the strip at the top of Atlas: a small hand-picked set of the most important works.
+`{ "groups": [ {"id": "bodies", "en": "…", "zh": "…", "desc_en": "…", "desc_zh": "…"} ], "items": [ {"id": "<work-id>", "group": "bodies", "added": "2026-12-22", "en": "One line: why it matters.", "zh": "一句话：为什么重要。"} ] }`.
+Groups and items show in file order; the first two items of each group appear on Atlas. An unknown work or group stops `publish.sh`.
+Pick for lasting importance, not newness (that is What's New). Keep it small: swap a work in rather than letting a group grow past about 10.
+
 ## Chinese titles (`data/title_zh/<name>.json`)
 `{ "<work-id>": {"zh": "蜻蜓之眼", "src": "original|established|translated|keep"} }` — shown as the main title in the Chinese
 interface, with the original title below. Priority: the work's own Chinese title → an established Chinese title (film release,

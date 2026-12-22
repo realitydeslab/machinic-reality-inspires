@@ -11,6 +11,7 @@ Built by Reality Design Lab (https://reality.design). How to cite: Reality Desig
 - [English catalog](https://machinic.reality.design/catalog.md): every field and sub-category with all works (idea, what it is, how it works, paper, video, images, project page), then all creators
 - [Chinese catalog](https://machinic.reality.design/catalog.zh.md): 中文版完整目录
 - [llms-full.txt](https://machinic.reality.design/llms-full.txt): the English catalog as one plain-text file
+- [Highlights](https://machinic.reality.design/#view=highlights): hand-picked key works, each with one line on why it matters ([JSON](https://machinic.reality.design/data/highlights.json))
 
 ## Fields
 

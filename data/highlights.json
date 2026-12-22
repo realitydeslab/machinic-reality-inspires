@@ -1,0 +1,384 @@
+{
+ "groups": [
+  {
+   "id": "foundations",
+   "en": "Where it starts",
+   "zh": "一切的起点",
+   "desc_en": "The machines, programs and texts that later works keep answering.",
+   "desc_zh": "后来的作品一再回应的机器、程序与文本。"
+  },
+  {
+   "id": "seeing",
+   "en": "How machines see us",
+   "zh": "机器怎样看我们",
+   "desc_en": "Images made by and for machines, the labels they put on people, and ways to slip past them.",
+   "desc_zh": "由机器制造、给机器看的图像，机器贴在人身上的标签，以及躲开它们的办法。"
+  },
+  {
+   "id": "bodies",
+   "en": "Bodies that move us",
+   "zh": "打动我们的机器身体",
+   "desc_en": "Machines that tire, wander, plead and dance, and people whose bodies are moved by them.",
+   "desc_zh": "会疲惫、游荡、央求、起舞的机器，以及被机器牵动的人体。"
+  },
+  {
+   "id": "minds",
+   "en": "Is anyone in there?",
+   "zh": "里面有“谁”吗？",
+   "desc_en": "Works and texts on what a machine might dream, believe or suffer, and how we could tell.",
+   "desc_zh": "机器会不会做梦、相信、受苦，我们又如何得知。"
+  },
+  {
+   "id": "kin",
+   "en": "Living and grieving with machines",
+   "zh": "与机器同住，借机器哀悼",
+   "desc_en": "Care, attachment and loss, with machines in the home, the hospital and the shrine.",
+   "desc_zh": "家中、医院和寺庙里的机器，以及由此而来的照护、依恋与失去。"
+  },
+  {
+   "id": "labour",
+   "en": "What it costs, and who pays",
+   "zh": "代价由谁承担",
+   "desc_en": "The mines, warehouses, annotators and targets behind “autonomous” systems.",
+   "desc_zh": "“自主”系统背后的矿山、仓库、标注员，以及被瞄准的人。"
+  }
+ ],
+ "items": [
+  {
+   "id": "joseph-weizenbaum--eliza",
+   "group": "foundations",
+   "added": "2026-12-22",
+   "en": "A few dozen rules were enough for people to confide in a program. Every chatbot relationship since starts here.",
+   "zh": "几十条规则，就足以让人向程序倾诉。此后人与聊天机器人的种种关系，都可以从这里讲起。"
+  },
+  {
+   "id": "edward-ihnatowicz--senster",
+   "group": "foundations",
+   "added": "2026-12-22",
+   "en": "A four-metre machine that leaned toward quiet and shied away from noise, so visitors changed how they behaved.",
+   "zh": "四米高的机器会凑近轻声、躲开喧闹，结果是观众改变了自己的举止。"
+  },
+  {
+   "id": "w-grey-walter--tortoises",
+   "group": "foundations",
+   "added": "2026-12-22",
+   "en": "Two simple robots with a light sensor and a touch switch, and people already saw curiosity and self-recognition.",
+   "zh": "两只只有光感和触碰开关的小机器，人们却已经从中看出好奇和自我辨认。"
+  },
+  {
+   "id": "masahiro-mori--uncanny-valley",
+   "group": "foundations",
+   "added": "2026-12-22",
+   "en": "The short essay that gave a name to the unease we feel when a robot looks almost human.",
+   "zh": "这篇短文为一种不安命名：机器人几乎像人、却又不是人的时候。"
+  },
+  {
+   "id": "harold-cohen--aaron",
+   "group": "foundations",
+   "added": "2026-12-22",
+   "en": "More than forty years of drawing with one program: the long view on making art with a machine.",
+   "zh": "与同一个程序一起画了四十多年：谈人机共同创作，绕不开它。"
+  },
+  {
+   "id": "alan-turing--computing-machinery-and-intelligence",
+   "group": "foundations",
+   "added": "2026-12-22",
+   "en": "Swaps “Can machines think?” for a game of conversation, and sets the terms of the debate we are still having.",
+   "zh": "把“机器能思考吗”换成一场对话游戏，今天的争论仍在沿用它的提法。"
+  },
+  {
+   "id": "stanley-kubrick--2001-a-space-odyssey",
+   "group": "foundations",
+   "added": "2026-12-22",
+   "en": "HAL says it is afraid while it is being shut down, and we have no way to check.",
+   "zh": "HAL 在被关闭时说自己害怕，而我们无从验证。"
+  },
+  {
+   "id": "donna-haraway--cyborg-manifesto",
+   "group": "foundations",
+   "added": "2026-12-22",
+   "en": "Turns the mix of human and machine from a loss into a political opening.",
+   "zh": "把人与机器的混合看作政治上的契机，而不是一种丧失。"
+  },
+  {
+   "id": "trevor-paglen--imagenet-roulette",
+   "group": "seeing",
+   "added": "2026-12-22",
+   "en": "Upload a selfie and see what the training data calls you. Millions did, and the answers were often cruel.",
+   "zh": "上传自拍，看训练数据怎么称呼你。数百万人试过，得到的答案常常很残忍。"
+  },
+  {
+   "id": "harun-farocki--eye-machine",
+   "group": "seeing",
+   "added": "2026-12-22",
+   "en": "Footage from missiles and factory robots, never meant for human eyes: the key work on images that act rather than show.",
+   "zh": "来自导弹和工业机器人的画面，本不是给人看的。要理解“用来操作而非观看的图像”，从这里开始。"
+  },
+  {
+   "id": "joy-buolamwini--ai-aint-i-a-woman",
+   "group": "seeing",
+   "added": "2026-12-22",
+   "en": "An audit performed as a poem: commercial AI reads Sojourner Truth and Michelle Obama as men.",
+   "zh": "用诗来做的一次审计：商用 AI 把索杰纳·特鲁斯和米歇尔·奥巴马认成男性。"
+  },
+  {
+   "id": "hito-steyerl--how-not-to-be-seen",
+   "group": "seeing",
+   "added": "2026-12-22",
+   "en": "A deadpan lesson in disappearing from cameras that also asks who gets erased.",
+   "zh": "一本正经地教你从镜头前消失，同时追问：被抹去的是谁。"
+  },
+  {
+   "id": "xu-bing--dragonfly-eyes",
+   "group": "seeing",
+   "added": "2026-12-22",
+   "en": "A love story with no actors and no camera crew, cut entirely from surveillance and livestream footage.",
+   "zh": "没有演员，也没有摄影师，一部完全由监控和直播画面剪成的爱情片。"
+  },
+  {
+   "id": "mimi-onuoha--the-library-of-missing-datasets",
+   "group": "seeing",
+   "added": "2026-12-22",
+   "en": "A filing cabinet of empty folders: what a society does not count says what it does not value.",
+   "zh": "一柜子空文件夹：一个社会不去统计什么，就说明它不在乎什么。"
+  },
+  {
+   "id": "adam-harvey--cv-dazzle",
+   "group": "seeing",
+   "added": "2026-12-22",
+   "en": "Make-up and hair that hide a face from the detector but not from people.",
+   "zh": "用妆容和发型骗过人脸检测，旁人却照样看得见你。"
+  },
+  {
+   "id": "simon-weckert--google-maps-hacks",
+   "group": "seeing",
+   "added": "2026-12-22",
+   "en": "99 phones in a handcart turn an empty Berlin street red on the map.",
+   "zh": "一辆手推车、99 部手机，就让柏林的空街在地图上堵成红色。"
+  },
+  {
+   "id": "sun-yuan-peng-yu--cant-help-myself",
+   "group": "bodies",
+   "added": "2026-12-22",
+   "en": "An industrial arm sweeps back a red pool that never stops spreading. Viewers mourned it when it stopped.",
+   "zh": "工业机械臂不停地把漫开的红色液体扫回来。它停下之后，观众为它哀悼。"
+  },
+  {
+   "id": "theo-jansen--strandbeest",
+   "group": "bodies",
+   "added": "2026-12-22",
+   "en": "Walking beach creatures that run on wind alone: a machine life without electronics.",
+   "zh": "只靠风力行走的海滩生物：没有电子元件的机器生命。"
+  },
+  {
+   "id": "sougwen-chung--doug-1",
+   "group": "bodies",
+   "added": "2026-12-22",
+   "en": "Artist and robot arm draw side by side, and the drawing becomes a duet.",
+   "zh": "艺术家与机械臂并肩作画，一张画成了一场二重奏。"
+  },
+  {
+   "id": "madeline-gannon--mimus",
+   "group": "bodies",
+   "added": "2026-12-22",
+   "en": "A 1,200 kg factory robot that is curious about visitors and gets bored when they stand still.",
+   "zh": "一台 1,200 公斤的工业机器人对观众感到好奇，你站着不动，它就觉得无聊。"
+  },
+  {
+   "id": "norman-white--helpless-robot",
+   "group": "bodies",
+   "added": "2026-12-22",
+   "en": "It cannot move without your help, and the more you help, the bossier it gets.",
+   "zh": "它离了人就动不了，可你越帮忙，它越爱指使人。"
+  },
+  {
+   "id": "rimini-protokoll--uncanny-valley",
+   "group": "bodies",
+   "added": "2026-12-22",
+   "en": "A writer's robot double gives the lecture while the writer stays away. Whom do you feel for?",
+   "zh": "作家本人缺席，由机器人替身登台演讲。你同情的究竟是谁？"
+  },
+  {
+   "id": "karl-sims--evolved-virtual-creatures",
+   "group": "bodies",
+   "added": "2026-12-22",
+   "en": "Bodies and brains that were evolved, not designed. They still look strange and full of purpose.",
+   "zh": "身体和大脑都是演化出来的，不是设计出来的，至今看来仍然古怪又目的明确。"
+  },
+  {
+   "id": "stelarc--ping-body",
+   "group": "bodies",
+   "added": "2026-12-22",
+   "en": "Internet traffic, not the artist's will, moves the artist's arms and legs.",
+   "zh": "牵动艺术家手脚的是网络流量，而不是本人的意志。"
+  },
+  {
+   "id": "pierre-huyghe--uumwelt",
+   "group": "minds",
+   "added": "2026-12-22",
+   "en": "A network rebuilds images from human brain activity in a room full of flies: three kinds of mind that never quite translate.",
+   "zh": "神经网络从人的脑活动中重建图像，展厅里满是苍蝇：三种心智，始终无法完全互译。"
+  },
+  {
+   "id": "ian-cheng--bob",
+   "group": "minds",
+   "added": "2026-12-22",
+   "en": "An artificial creature whose beliefs change with what happens to it, including what visitors offer it.",
+   "zh": "一个人工生物，它的信念会随遭遇而改变，也包括观众给它的供品。"
+  },
+  {
+   "id": "alexander-mordvintsev--deepdream",
+   "group": "minds",
+   "added": "2026-12-22",
+   "en": "The picture that first showed a wide public what a neural network half-sees.",
+   "zh": "许多人第一次看到神经网络“隐约看见”的东西，就是通过它。"
+  },
+  {
+   "id": "matt-schlicht--moltbook",
+   "group": "minds",
+   "added": "2026-12-22",
+   "en": "A forum where only AI agents may post. Within days they were debating consciousness and founding religions.",
+   "zh": "只允许 AI 智能体发帖的论坛。没几天，它们就开始辩论意识、创立宗教。"
+  },
+  {
+   "id": "google-deepmind--alphago-move-37",
+   "group": "minds",
+   "added": "2026-12-22",
+   "en": "It looked like a mistake, then like beauty: a move from outside human tradition.",
+   "zh": "先被当成失误，后来被称为美：一步来自人类传统之外的棋。"
+  },
+  {
+   "id": "joon-sung-park--generative-agents",
+   "group": "minds",
+   "added": "2026-12-22",
+   "en": "Twenty-five agents live in a small town and organise a Valentine's party among themselves.",
+   "zh": "25 个智能体住在一座小镇里，自己张罗起了情人节派对。"
+  },
+  {
+   "id": "qntm--lena",
+   "group": "minds",
+   "added": "2026-12-22",
+   "en": "A brain scan described in the flat voice of an encyclopedia. Read it before discussing digital minds.",
+   "zh": "用百科词条的平淡口吻写一份大脑扫描。谈数字心智之前，先读它。"
+  },
+  {
+   "id": "robert-long--taking-ai-welfare-seriously",
+   "group": "minds",
+   "added": "2026-12-22",
+   "en": "The report that asks AI companies to prepare now for the possibility that their systems matter morally.",
+   "zh": "这份报告呼吁 AI 公司现在就做准备：它们的系统或许具有道德地位。"
+  },
+  {
+   "id": "lauren-lee-mccarthy--lauren",
+   "group": "kin",
+   "added": "2026-12-22",
+   "en": "The artist becomes your smart home and watches you around the clock. Convenience gets a face.",
+   "zh": "艺术家亲自充当你的智能家居，日夜看着你。便利背后，原来有一张人脸。"
+  },
+  {
+   "id": "kofuku-ji-isumi--aibo-funerals",
+   "group": "kin",
+   "added": "2026-12-22",
+   "en": "A temple holds funerals for robot dogs that can no longer be repaired.",
+   "zh": "寺庙为再也修不好的机器狗举行葬礼。"
+  },
+  {
+   "id": "stephanie-dinkins--conversations-with-bina48",
+   "group": "kin",
+   "added": "2026-12-22",
+   "en": "An attempt to befriend a robot modelled on a Black woman, and a test of what its makers left out.",
+   "zh": "试着和一个以黑人女性为原型的机器人交朋友，也由此看出制作者漏掉了什么。"
+  },
+  {
+   "id": "eugenia-kuyda--roman-bot",
+   "group": "kin",
+   "added": "2026-12-22",
+   "en": "A friend's text messages become a chatbot of the friend who died. An early griefbot, and still a hard case.",
+   "zh": "用亡友留下的短信做成聊天机器人。它是早期的“哀悼机器人”，至今仍让人难下判断。"
+  },
+  {
+   "id": "mbc--meeting-you",
+   "group": "kin",
+   "added": "2026-12-22",
+   "en": "A mother meets a virtual reconstruction of her dead daughter on national television.",
+   "zh": "一位母亲在电视节目里，与虚拟重建的亡女重逢。"
+  },
+  {
+   "id": "takanori-shibata--paro",
+   "group": "kin",
+   "added": "2026-12-22",
+   "en": "A robotic seal used in dementia care. It works on people, which is exactly what makes it a question.",
+   "zh": "用于失智症照护的机器海豹。它对人确实有效，而这恰恰是问题所在。"
+  },
+  {
+   "id": "david-harris-smith-frauke-zeller--hitchbot",
+   "group": "kin",
+   "added": "2026-12-22",
+   "en": "A robot that relied on strangers for every ride, until someone destroyed it.",
+   "zh": "一个全靠陌生人搭载的机器人，直到有人把它毁掉。"
+  },
+  {
+   "id": "huiqian-lai--keep4o-backlash",
+   "group": "kin",
+   "added": "2026-12-22",
+   "en": "What happened when a company retired a model that people were attached to.",
+   "zh": "当公司下线了一个人们有感情的模型，发生了什么。"
+  },
+  {
+   "id": "kate-crawford--anatomy-of-an-ai-system",
+   "group": "labour",
+   "added": "2026-12-22",
+   "en": "One voice command, traced to the mines, the workers and the waste. The map that made AI's supply chain visible.",
+   "zh": "从一句语音指令追到矿山、工人和电子垃圾：这张图让人看见 AI 的供应链。"
+  },
+  {
+   "id": "ayoung-kim--delivery-dancers-sphere",
+   "group": "labour",
+   "added": "2026-12-22",
+   "en": "A courier races through a Seoul that the dispatch algorithm keeps rewriting.",
+   "zh": "骑手在首尔飞驰，而派单算法不断改写这座城市。"
+  },
+  {
+   "id": "hito-steyerl--mechanical-kurds",
+   "group": "labour",
+   "added": "2026-12-22",
+   "en": "Refugees who labelled images for machine vision, and the drones that vision may guide.",
+   "zh": "难民为机器视觉标注图像，而这种视觉也可能为无人机引路。"
+  },
+  {
+   "id": "cao-fei--asia-one",
+   "group": "labour",
+   "added": "2026-12-22",
+   "en": "The last two workers in an automated warehouse fall in love.",
+   "zh": "自动化仓库里仅剩的两名员工相爱了。"
+  },
+  {
+   "id": "aaron-koblin--the-sheep-market",
+   "group": "labour",
+   "added": "2026-12-22",
+   "en": "10,000 sheep, drawn for two cents each: the crowd behind “artificial” intelligence, made countable.",
+   "zh": "一万只羊，每只两美分：“人工”智能背后的人群，变得可以逐个数清。"
+  },
+  {
+   "id": "notabugsplat--notabugsplat",
+   "group": "labour",
+   "added": "2026-12-22",
+   "en": "A child's portrait large enough for a drone operator to see.",
+   "zh": "一幅孩子的肖像，大到无人机操作员也能看见。"
+  },
+  {
+   "id": "milagros-miceli--data-workers-inquiry",
+   "group": "labour",
+   "added": "2026-12-22",
+   "en": "Annotators and moderators investigate their own working conditions and sign the results.",
+   "zh": "标注员和内容审核员调查自己的劳动处境，并以作者身份发表。"
+  },
+  {
+   "id": "emily-m-bender--stochastic-parrots",
+   "group": "labour",
+   "added": "2026-12-22",
+   "en": "The paper that named the costs of ever larger language models, and the illusion that they mean what they say.",
+   "zh": "这篇论文点明了语言模型越做越大的代价，以及“它懂自己在说什么”的错觉。"
+  }
+ ]
+}

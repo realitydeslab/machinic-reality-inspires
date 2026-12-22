@@ -37,6 +37,7 @@ MEDIA = ROOT / "data" / "media"
 ORGS = ROOT / "data" / "orgs"              # organizations & resources (separate category)
 APPROACH = ROOT / "data" / "lens"          # { work_id: [lens ids] } (overrides lenses written in the batches)
 UPDATES = ROOT / "data" / "updates.json"     # content updates listed in the What's New tab
+HIGHLIGHTS = ROOT / "data" / "highlights.json"  # hand-picked works for the Highlights tab
 TITLE_ZH = ROOT / "data" / "title_zh"      # { work_id: "中文标题" } (Chinese title layer)
 LEAD_STATUS = ROOT / "data" / "leads_status"  # { lead name: {"status", "work_ids"} } (outcomes from later passes)
 DISCIPLINE = ROOT / "data" / "discipline"  # { creator_id: [discipline ids] }  # extra media per work, kept apart from the research batches
@@ -331,7 +332,7 @@ def split_for_web(data: dict, stamp: str) -> tuple[dict, dict]:
             works_detail[w["id"]] = extra
     creators_core = [{k: c[k] for k in CREATOR_CORE if c.get(k)} for c in data["creators"]]
     core = {"generated": data["generated"], "v": stamp, "taxonomy": data["taxonomy"], "creators": creators_core, "works": works_core,
-            "updates": data.get("updates", [])}
+            "updates": data.get("updates", []), "highlights": data.get("highlights", {})}
     detail = {"works": works_detail, "creators": data["creators"], "orgs": data["orgs"]}
     return core, detail
 
@@ -347,6 +348,22 @@ def load_titles_zh(folder: Path, work_ids: set) -> dict:
             elif t.strip():
                 out[k] = t.strip()
     return out
+
+
+def load_highlights(work_ids: set) -> dict:
+    """The Highlights tab (data/highlights.json); items whose work or group does not exist are left out.
+    The "unknown work" warning makes tools/publish.sh stop."""
+    if not HIGHLIGHTS.exists():
+        return {}
+    h = json.loads(HIGHLIGHTS.read_text())
+    groups = {g["id"] for g in h["groups"]}
+    items = []
+    for i in h["items"]:
+        if i["id"] in work_ids and i["group"] in groups:
+            items.append(i)
+        else:
+            logger.warning("highlights: unknown work or group: %s (%s)", i["id"], i["group"])
+    return {"groups": h["groups"], "items": items}
 
 
 def load_updates(kept: list, batch_of: dict) -> list:
@@ -453,7 +470,7 @@ def main() -> None:
     orgs = load_orgs(cache, {c["id"] for c in out_creators})
     CACHE.write_text(json.dumps(cache, indent=1, ensure_ascii=False))
     data = {"generated": date.today().isoformat(), "taxonomy": tax, "creators": out_creators, "works": kept, "orgs": orgs,
-            "updates": load_updates(kept, batch_of)}
+            "updates": load_updates(kept, batch_of), "highlights": load_highlights({w["id"] for w in kept})}
     d = ROOT / "data"
     # guard against works silently disappearing (e.g. two batches each deleting a shared work)
     prev = {w["id"]: w.get("title", "") for w in json.loads((d / "entries.json").read_text())["works"]} if (d / "entries.json").exists() else {}

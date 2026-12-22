@@ -89,6 +89,17 @@ def static_catalog(data: dict) -> str:
            '<nav aria-label="Fields"><ul>']
     out += [f'<li><a href="#field-{f["id"]}">{e(f["en"])}</a> <span lang="zh-Hans">{e(f["zh"])}</span></li>' for f in tax["fields"]]
     out.append("</ul></nav>")
+    hl, by_id = data.get("highlights") or {}, {w["id"]: w for w in data["works"]}
+    if hl.get("items"):
+        out.append('<section id="highlights"><h3><a href="#view=highlights">Highlights</a> <span lang="zh-Hans">精选</span></h3>')
+        for g in hl["groups"]:
+            out += [f'<h4>{e(g["en"])} <span lang="zh-Hans">{e(g["zh"])}</span></h4>', "<ul>"]
+            for i in (x for x in hl["items"] if x["group"] == g["id"]):
+                w = by_id[i["id"]]
+                who = ", ".join(cs[c]["name"] if c in cs else c for c in w["creator_ids"])
+                out.append(f'<li><a href="#w={e(w["id"])}">{e(w["title"])}</a> — {e(who)} ({w.get("year", "")}). {e(i["en"])} <span lang="zh-Hans">{e(i["zh"])}</span></li>')
+            out.append("</ul>")
+        out.append("</section>")
     for f in tax["fields"]:
         fw = [w for w in data["works"] if w["field"] == f["id"]]
         if not fw:

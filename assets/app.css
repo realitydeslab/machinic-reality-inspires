@@ -440,3 +440,13 @@ html:not(.js) .filters, html:not(.js) main, html:not(.js) .masthead__tools, html
 .seo-static li a:first-child { color: var(--ink); }
 .seo-static [lang="zh-Hans"] { color: var(--muted); }
 .seo-about { flex-basis: 100%; margin: 0 0 6px; max-width: 110ch; line-height: 1.6; }
+
+/* Highlights: a card with one line on why it matters (it replaces the card's idea text) */
+.hl { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.hl .card__idea { display: none; }
+.hl__why { border-left: 2px solid var(--accent); font-size: 14px; line-height: 1.5; margin: 0; padding-left: 10px; }
+.strip .hl { flex: 0 0 min(240px, 70vw); scroll-snap-align: start; }
+.strip .hl .cardwrap { flex: none; }
+.hlatlas { margin-bottom: 32px; }
+.hlatlas .scat__head { flex-wrap: wrap; }
+#highlightList .scat { scroll-margin-top: 72px; padding-bottom: 32px; }

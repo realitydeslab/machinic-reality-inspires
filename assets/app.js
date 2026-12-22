@@ -15,7 +15,9 @@
   let ORGS = DATA.orgs || [];
   const OTYPES = TAX.org_types || [];
   const OTHEMES = TAX.org_themes || [];
-  const VIEWS = ["atlas", "new", ...FIELDS.map((f) => f.id), "collections", "orgs", "works", "papers", "creators", "starred"];
+  const HL_GROUPS = (DATA.highlights || {}).groups || [];
+  const HL_ITEMS = (DATA.highlights || {}).items || [];
+  const VIEWS = ["atlas", ...(HL_ITEMS.length ? ["highlights"] : []), "new", ...FIELDS.map((f) => f.id), "collections", "orgs", "works", "papers", "creators", "starred"];
   const FILTERED = ["works", "papers", "creators"];
 
   const creatorsById = Object.fromEntries(DATA.creators.map((c) => [c.id, c]));
@@ -298,9 +300,26 @@
     inp.addEventListener("input", (e) => { clearTimeout(renderOrgs.t); renderOrgs.t = setTimeout(() => { state.oq = e.target.value.trim(); render(); const i = $("#oq"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 200); });
     return ORGS.length;
   }
+  /* ---------- Highlights: hand-picked works with a one-line reason (data/highlights.json) ---------- */
+  const hlOf = (g) => HL_ITEMS.filter((i) => i.group === g.id && worksById[i.id]);
+  const hlCard = (i) => `<div class="hl">${card(worksById[i.id])}<p class="hl__why">${esc(zh() ? i.zh : i.en)}</p></div>`;
+  function renderHighlights() {
+    const groups = HL_GROUPS.map((g) => [g, hlOf(g)]).filter(([, is]) => is.length);
+    $("#highlightList").innerHTML = `<div class="starred__head"><h2 class="starred__title">${esc(S().tab_highlights)}</h2><p class="starred__lede">${esc(S().hl_lede)}</p></div>
+      <div class="chips scat-chips">${groups.map(([g, is]) => `<button class="chip" data-jump="hl-${esc(g.id)}">${esc(nm(g))}<small>${is.length}</small></button>`).join("")}</div>` +
+      groups.map(([g, is]) => `<section class="scat" id="hl-${esc(g.id)}"><div class="scat__head"><h3 class="scat__title">${esc(nm(g))}</h3><span class="scat__n mono">${is.length}</span></div>
+        <p class="scat__desc">${esc(zh() ? g.desc_zh : g.desc_en)}</p><div class="grid">${is.map(hlCard).join("")}</div></section>`).join("");
+    currentList = groups.flatMap(([, is]) => is.map((i) => worksById[i.id]));
+    return currentList.length;
+  }
+  function atlasHighlights() {   // the first two of each group, interleaved
+    const top = [0, 1].flatMap((k) => HL_GROUPS.map((g) => hlOf(g)[k])).filter(Boolean);
+    currentList = top.map((i) => worksById[i.id]);
+    return top.length ? `<section class="hlatlas"><div class="scat__head"><h2 class="scat__title">${esc(S().tab_highlights)}</h2><button class="tour__start mono" data-go="highlights">${esc(S().hl_all(HL_ITEMS.length))}</button></div>
+      <p class="scat__desc">${esc(S().hl_lede)}</p><div class="strip">${top.map(hlCard).join("")}</div></section>` : "";
+  }
   function renderAtlas() {
-    currentList = [];
-    $("#atlas").innerHTML = `<p class="keys__lede">${esc(S().atlas_lede)}</p><div class="atlas">${FIELDS.map((f, i) => {
+    $("#atlas").innerHTML = `${atlasHighlights()}<p class="keys__lede">${esc(S().atlas_lede)}</p><div class="atlas">${FIELDS.map((f, i) => {
       const ws = DATA.works.filter((w) => w.field === f.id);
       const photoFirst = (w) => (w.kind === "paper" || w.kind === "publication" ? 1 : 0) + (w.kind === "film" ? 0.8 : 0) + (w.images?.length ? 0 : 0.5);
       const shots = sorted(ws.filter(poster)).sort((a, b) => photoFirst(a) - photoFirst(b)).slice(0, 3);
@@ -308,7 +327,7 @@
       return `<section class="fieldcard">
         <button class="fieldcard__media" data-go="${f.id}" aria-label="${esc(nm(f))}">${shots.map((w, j) => `<div class="kc__shot kc__shot--${"abc"[j]}">${thumb(w)}</div>`).join("")}
           <span class="br br--tl"></span><span class="br br--tr"></span><span class="br br--bl"></span><span class="br br--br"></span></button>
-        <div class="fieldcard__body"><span class="fieldcard__num mono">0${i + 1}</span>
+        <div class="fieldcard__body"><span class="fieldcard__num mono">${String(i + 1).padStart(2, "0")}</span>
           <h2 class="fieldcard__title"><button data-go="${f.id}">${esc(nm(f))}</button></h2>
           <p class="fieldcard__desc">${esc(zh() ? f.desc_zh : f.desc_en)}</p>
           <ul class="sublist">${subs}</ul>
@@ -420,7 +439,7 @@
     $("#hasPaper").setAttribute("aria-pressed", state.paper);
     $("#starCount").textContent = stars.size ? stars.size : "";
     if (FILTERED.includes(state.view)) renderChips();
-    const n = f ? renderField(f) : { atlas: renderAtlas, new: renderNew, collections: renderCollections, orgs: renderOrgs, works: renderWorks, papers: renderPapers, creators: renderCreators, starred: renderStarred }[state.view]();
+    const n = f ? renderField(f) : { atlas: renderAtlas, highlights: renderHighlights, new: renderNew, collections: renderCollections, orgs: renderOrgs, works: renderWorks, papers: renderPapers, creators: renderCreators, starred: renderStarred }[state.view]();
     $("#empty").hidden = n > 0;
     lazyVideos();
     writeHash();
@@ -561,6 +580,7 @@
     if (d.star) return toggleStar(d.star);
     if (d.export) return doExport(d.export);
     if (t.classList.contains("tab")) { state.view = d.view; state.sub = ""; return render(); }
+    if (d.jump) return document.getElementById(d.jump)?.scrollIntoView({ behavior: "smooth", block: "start" });
     if (d.go) return go(d.go, d.goSub || "");
     if (d.sub !== undefined) { state.sub = d.sub; return render(); }
     if (d.field) { toggle(state.fields, d.field); return render(); }
