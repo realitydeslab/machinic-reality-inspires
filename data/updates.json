@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12h",
+  "date": "2026-12-26",
+  "en": "26 December 2026",
+  "zh": "2026 年 12 月 26 日",
+  "desc_en": "Art from two shows. From the SIGGRAPH Asia Art Gallery in Kuala Lumpur: a bitcoin miner cooled by a scholar's rock, a robot arm that edits itself a past, an AI rehearsing how to hide from drones, and silkworms as software bugs. From Scaling Intelligence at Gray Area, San Francisco: a robot arm that gives passers-by the finger, a model raised by its visitors, agents left alone with phones or with one another, a choir whose voices end when their computing budget does, a satellite looking for an island that never existed, and digital creatures with obituaries. Also a human–robot duet that turns on a malfunction. New research covers the 'workspace' inside language models and its counterpart in the human brain, robots that refuse less when their lens is smeared, what AI lovers do in Chinese romances, Korean teenagers who write companions for strangers, 'AI psychosis' as a culture-bound syndrome, and the unseen work that keeps a hospital robot ready.",
+  "desc_zh": "作品主要来自两个展览。吉隆坡 SIGGRAPH Asia 艺术展：以太湖石散热的比特币矿机、为自己剪辑出一段过去的机械臂、演练如何躲避无人机的 AI，以及被当作软件之“虫”的蚕。旧金山 Gray Area 的“Scaling Intelligence”：向路人竖中指的机械臂、由观众养大的模型、独自面对手机或彼此相处的智能体、算力耗尽便沉默的合唱团、寻找一座从未存在的岛屿的卫星，以及拥有讣告的数字生物。还有一支因失灵而转折的人机双人舞。新研究涉及：语言模型内部的“工作空间”及其在人脑中的对应、镜头被涂抹后更少拒绝的机器人、中国人机恋情中 AI 的所作所为、为陌生人编写伴侣的韩国青少年、作为文化依存综合征的“AI 精神病”，以及让医院机器人随时待命的隐形劳动。",
+  "batches": [
+   "latest-2026-12h"
+  ]
+ },
+ {
   "id": "2026-12g",
   "date": "2026-12-22",
   "en": "22 December 2026",

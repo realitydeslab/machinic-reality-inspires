@@ -25,6 +25,7 @@ alexander-mordvintsev | Alexander Mordvintsev | 2 works
 alexandra-daisy-ginsberg | Alexandra Daisy Ginsberg | 2 works
 ali-ladak | Ali Ladak | 1 works
 alicia-framis | Alicia Framis | 1 works
+alina-nazmeeva | Alina Nazmeeva | 1 works
 allison-koenecke | Allison Koenecke | 1 works
 alternative-machine | Alternative Machine | 3 works
 alvin-lucier | Alvin Lucier | 1 works
@@ -52,7 +53,7 @@ anna-hollis | Anna Hollis | 1 works
 anna-munster | Anna Munster | 1 works
 anna-ridler | Anna Ridler | 4 works
 annie-dorsen | Annie Dorsen | 3 works
-anthropic | Anthropic | 22 works
+anthropic | Anthropic | 23 works
 antigoni-tsagkaropoulou | Antigoni Tsagkaropoulou | 1 works
 anton-pidkuiko | Anton Pidkuiko | 1 works
 antonio-casilli | Antonio Casilli | 1 works
@@ -95,6 +96,7 @@ boris-starkov | Boris Starkov | 1 works
 boston-dynamics | Boston Dynamics | 3 works
 bot-and-dolly | Bot & Dolly | 1 works
 botao-amber-hu | Botao Amber Hu | 6 works
+boxiong-zhao | Boxiong Zhao | 1 works
 brady-wagoner | Brady Wagoner | 1 works
 brian-house | Brian House | 1 works
 bruce-eesly | Bruce Eesly | 1 works
@@ -114,9 +116,11 @@ cathy-mengying-fang | Cathy Mengying Fang | 1 works
 catie-cuan | Catie Cuan | 1 works
 center-for-ai-safety | Center for AI Safety | 2 works
 cesar-and-lois | Cesar & Lois (Cesar Baio, Lucy HG Solomon) | 1 works
+cezar-mocan | Cezar Mocan | 1 works
 chandler-smith | Chandler Smith | 1 works
 change-the-ref | Change the Ref | 1 works
 chanwoo-lee | Chanwoo Lee | 1 works
+chaolu-wang | Chaolu Wang | 1 works
 charlie-brooker | Charlie Brooker | 2 works
 charlie-tyrell | Charlie Tyrell | 1 works
 chen-qiufan | Chen Qiufan | 2 works
@@ -133,6 +137,7 @@ christian-bayerlein | Christian Bayerlein | 1 works
 christian-moeller | Christian Moeller | 1 works
 christoph-bartneck | Christoph Bartneck | 1 works
 christopher-kulendran-thomas | Christopher Kulendran Thomas | 1 works
+christopher-leet | Christopher Leet | 1 works
 ciaran-cassidy | Ciarán Cassidy | 1 works
 cindy-kaiying-lin | Cindy Kaiying Lin | 1 works
 clara-colombatto | Clara Colombatto | 1 works
@@ -269,6 +274,7 @@ google-creative-lab | Google Creative Lab | 1 works
 google-deepmind | Google DeepMind | 2 works
 gordon-pask | Gordon Pask | 1 works
 graham-dove | Graham Dove | 1 works
+grayson-earle | Grayson Earle | 1 works
 groove-x | GROOVE X | 1 works
 guo-cheng | Guo Cheng | 4 works
 guy-ben-ary | Guy Ben-Ary | 3 works
@@ -309,12 +315,14 @@ humanising-autonomy | Humanising Autonomy (Maya Pindeus, Leslie Nooteboom, Rauna
 hyphen-labs | Hyphen-Labs | 1 works
 ian-bogost | Ian Bogost | 1 works
 ian-cheng | Ian Cheng | 3 works
+iana-chugunova | Iana Chugunova | 1 works
 iason-gabriel | Iason Gabriel | 1 works
 ilia-shumailov | Ilia Shumailov | 1 works
 intuition-robotics | Intuition Robotics | 1 works
 ioana-vreme-moser | Ioana Vreme Moser | 1 works
 iocose | IOCOSE | 1 works
 iohanna-nicenboim | Iohanna Nicenboim | 1 works
+ira-greenberg | Ira Greenberg | 1 works
 iris-long | Iris Long | 1 works
 isa-willinger | Isa Willinger | 1 works
 isabel-merchante | Isabel Merchante | 1 works
@@ -550,6 +558,7 @@ meta-office | Meta Office | 1 works
 michael-almereyda | Michael Almereyda | 1 works
 michael-eisen | Michael Eisen | 1 works
 michael-f-xu | Michael F. Xu | 2 works
+michael-joseph-sack | Michael Joseph Sack | 1 works
 michael-levin | Michael Levin | 1 works
 michael-mandiberg | Michael Mandiberg | 1 works
 michael-snow | Michael Snow | 1 works
@@ -628,7 +637,7 @@ pablo-ventura | Pablo Ventura | 1 works
 palisade-research | Palisade Research | 2 works
 paola-torres-nunez-del-prado | Paola Torres Núñez del Prado | 1 works
 paolo-cirio | Paolo Cirio | 3 works
-parag-k-mital | Parag K. Mital | 1 works
+parag-k-mital | Parag K. Mital | 2 works
 pat-metheny | Pat Metheny | 1 works
 pat-pataranutaporn | Pat Pataranutaporn | 4 works
 patrick-butlin | Patrick Butlin | 3 works
@@ -657,6 +666,7 @@ philippe-parreno | Philippe Parreno | 2 works
 phillip-isola | Phillip Isola | 1 works
 pierre-huyghe | Pierre Huyghe | 4 works
 pierre-jaquet-droz | Pierre Jaquet-Droz | 1 works
+pierre-orhan | Pierre Orhan | 1 works
 piotr-mirowski | Piotr Mirowski | 1 works
 pipeline-theatre | Pipeline Theatre | 1 works
 planetary-portals | Planetary Portals | 1 works
@@ -714,6 +724,7 @@ romi-ron-morrison | Romi Ron Morrison | 1 works
 romy-gad-el-rab | Romy Gad el Rab | 1 works
 ron-wakkary | Ron Wakkary | 2 works
 rongjun-ma | Rongjun Ma | 1 works
+rongxing-li | Rongxing Li | 1 works
 rosa-menkman | Rosa Menkman | 1 works
 ross-goodwin | Ross Goodwin | 2 works
 ruairi-glynn | Ruairi Glynn | 1 works
@@ -726,6 +737,7 @@ ryat-yezbick | Ryat Yezbick | 1 works
 ryota-kanai | Ryota Kanai | 1 works
 saber-zerhoudi | Saber Zerhoudi | 1 works
 sacco-fujishima | Sacco Fujishima | 1 works
+sachin-pendse | Sachin R. Pendse | 1 works
 safiya-umoja-noble | Safiya Umoja Noble | 1 works
 saki-maruyama | Saki Maruyama | 3 works
 sam-andy-zuchero | Sam and Andy Zuchero | 1 works
@@ -739,6 +751,7 @@ sarah-meyohas | Sarah Meyohas | 1 works
 sarah-petkus | Sarah Petkus | 1 works
 sarah-rothberg | Sarah Rothberg | 1 works
 sarah-sebo | Sarah Sebo | 1 works
+sasha-sorokina | Sasha Sorokina | 1 works
 saso-sedlacek | Sašo Sedlaček | 1 works
 scatter-lab | Scatter Lab | 1 works
 sebastian-schmieg | Sebastian Schmieg | 4 works
@@ -764,6 +777,7 @@ shu-lea-cheang | Shu Lea Cheang | 2 works
 shun-yoshizawa | Shun Yoshizawa | 1 works
 shuya-abe | Shuya Abe | 1 works
 siddharth-suri | Siddharth Suri | 1 works
+sieun-kim | Sieun Kim | 1 works
 silvia-ruzanka | Silvia Ruzanka | 1 works
 simen-thys | Simen Thys | 1 works
 simon-denny | Simon Denny | 2 works
@@ -782,6 +796,7 @@ sonia-kennebeck | Sonia Kennebeck | 1 works
 sony | Sony | 2 works
 sougwen-chung | Sougwen Chung | 4 works
 spela-petric | Špela Petrič | 1 works
+spencer-chang | Spencer Chang | 1 works
 spike-jonze | Spike Jonze | 1 works
 sputniko | Sputniko! (Hiromi Ozaki) | 2 works
 squarepusher | Squarepusher | 1 works
@@ -891,8 +906,9 @@ william-chamberlain | William Chamberlain | 1 works
 william-odom | William Odom | 2 works
 winnie-street | Winnie Street | 2 works
 wolfgang-strauss | Wolfgang Strauss | 1 works
-wu-ziyang | Wu Ziyang | 1 works
+wu-ziyang | Wu Ziyang | 2 works
 xenoangel | Xenoangel (Marija Avramovic & Sam Twidale) | 1 works
+xi-zheng | Xi Zheng | 1 works
 xingyu-lan | Xingyu Lan | 1 works
 xpeng | XPeng | 1 works
 xu-bing | Xu Bing | 1 works

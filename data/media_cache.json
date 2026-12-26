@@ -24088,5 +24088,243 @@
   "title": "Social Robots and Loneliness: A Meta-Analysis",
   "year": 2026,
   "url": "https://arxiv.org/abs/2612.31372"
+ },
+ "video:vimeo:1169817188": {
+  "url": "https://vimeo.com/1169817188",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "1169817188",
+  "embeddable": true,
+  "title": "Lecture Performance_Two Walls: Ordinary War Rehearsal",
+  "thumbnail": "https://i.vimeocdn.com/video/2128712791-e4a0615b7b54cb4aad1d2ed0507609c3f8b571fa665badec56dc4c0620ce8343-d?f=webp&region=us"
+ },
+ "img:https://storage.ghost.io/c/d4/16/d4162cc2-96b1-47b5-9e44-55534a1141cc/content/images/2026/12/1759763390452486-2.jpg": {
+  "url": "https://storage.ghost.io/c/d4/16/d4162cc2-96b1-47b5-9e44-55534a1141cc/content/images/2026/12/1759763390452486-2.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://storage.ghost.io/c/d4/16/d4162cc2-96b1-47b5-9e44-55534a1141cc/content/images/2026/12/1772521505184166.jpg": {
+  "url": "https://storage.ghost.io/c/d4/16/d4162cc2-96b1-47b5-9e44-55534a1141cc/content/images/2026/12/1772521505184166.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1145/3829214.3839392": {
+  "doi": "10.1145/3829214.3839392",
+  "ok": true,
+  "type": "doi",
+  "title": "Two Walls: Ordinary War Rehearsal",
+  "year": 2026,
+  "venue": "SIGGRAPH Asia 2026 Art Gallery",
+  "url": "https://doi.org/10.1145/3829214.3839392"
+ },
+ "doi:10.1145/3829214.3839390": {
+  "doi": "10.1145/3829214.3839390",
+  "ok": true,
+  "type": "doi",
+  "title": "Cosmotechnical Central Processing Unit (CCPU)",
+  "year": 2026,
+  "venue": "SIGGRAPH Asia 2026 Art Gallery",
+  "url": "https://doi.org/10.1145/3829214.3839390"
+ },
+ "doi:10.1145/3829214.3839398": {
+  "doi": "10.1145/3829214.3839398",
+  "ok": true,
+  "type": "doi",
+  "title": "Machine Mnemonic Imagination",
+  "year": 2026,
+  "venue": "SIGGRAPH Asia 2026 Art Gallery",
+  "url": "https://doi.org/10.1145/3829214.3839398"
+ },
+ "img:https://history.siggraph.org/wp-content/uploads/2025/11/2024-SA_Art-Papers_Nazmeeva_Bug-in-my-Software.jpg": {
+  "url": "https://history.siggraph.org/wp-content/uploads/2025/11/2024-SA_Art-Papers_Nazmeeva_Bug-in-my-Software.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://thevisualist.org/wp-content/uploads/2024/05/Web_VRHeadset.png": {
+  "url": "https://thevisualist.org/wp-content/uploads/2024/05/Web_VRHeadset.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.1145/3829214.3839397": {
+  "doi": "10.1145/3829214.3839397",
+  "ok": true,
+  "type": "doi",
+  "title": "Bug in my Software",
+  "year": 2026,
+  "venue": "SIGGRAPH Asia 2026 Art Gallery",
+  "url": "https://doi.org/10.1145/3829214.3839397"
+ },
+ "doi:10.1145/3829333.3847962": {
+  "doi": "10.1145/3829333.3847962",
+  "ok": true,
+  "type": "doi",
+  "title": "Boundary: Veiling, Malfunction, and Emergent Intimacy in a Human–Robot Dance Duet",
+  "year": 2026,
+  "venue": "SIGGRAPH Asia 2026 Posters",
+  "url": "https://doi.org/10.1145/3829333.3847962"
+ },
+ "img:https://modal-cdn.com/cdnbot/grayson9motmzpq_4a08ad20.webp": {
+  "url": "https://modal-cdn.com/cdnbot/grayson9motmzpq_4a08ad20.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://modal-cdn.com/cdnbot/paragstvogri8_4a499d8b.webp": {
+  "url": "https://modal-cdn.com/cdnbot/paragstvogri8_4a499d8b.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://modal-cdn.com/cdnbot/sasha530rv1g5_b0da5422.webp": {
+  "url": "https://modal-cdn.com/cdnbot/sasha530rv1g5_b0da5422.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://modal-cdn.com/cdnbot/spencerzsiz8204_14d664de.webp": {
+  "url": "https://modal-cdn.com/cdnbot/spencerzsiz8204_14d664de.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://modal-cdn.com/cdnbot/cesariyfgvy1i_786725a0.webp": {
+  "url": "https://modal-cdn.com/cdnbot/cesariyfgvy1i_786725a0.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://modal-cdn.com/cdnbot/ianah20oyb7i_93306de7.webp": {
+  "url": "https://modal-cdn.com/cdnbot/ianah20oyb7i_93306de7.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:vimeo:1231167881": {
+  "url": "https://vimeo.com/1231167881",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "1231167881",
+  "embeddable": true,
+  "title": "Protobyte Phylogeny: protoworld-60s",
+  "thumbnail": "https://i.vimeocdn.com/video/2206267402-24d66aa330edf5a014495288e294e88024923581a1a931ca0a2e21384f872e94-d?f=webp&region=us"
+ },
+ "img:https://modal-cdn.com/cdnbot/irawq3_97gd_db6d360d.webp": {
+  "url": "https://modal-cdn.com/cdnbot/irawq3_97gd_db6d360d.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://iragreenberg.org/art/protobyte-phylogeny-protoworld-aquarium.webp": {
+  "url": "https://iragreenberg.org/art/protobyte-phylogeny-protoworld-aquarium.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://arxiv.org/html/2607.15495v1/figures/intro-functional.png": {
+  "url": "https://arxiv.org/html/2607.15495v1/figures/intro-functional.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://assets.claude.com/5e736fbed5b12b7d9c5918c6027ae18c3513349f.jpg": {
+  "url": "https://assets.claude.com/5e736fbed5b12b7d9c5918c6027ae18c3513349f.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2607.15495": {
+  "arxiv": "2607.15495",
+  "ok": true,
+  "type": "arxiv",
+  "error": "HTTPError: HTTP Error 429: Unknown Error",
+  "unverified": true
+ },
+ "arxiv:2612.38943": {
+  "arxiv": "2612.38943",
+  "ok": true,
+  "type": "arxiv",
+  "error": "HTTPError: HTTP Error 429: Unknown Error",
+  "unverified": true
+ },
+ "img:https://arxiv.org/html/2612.31228v1/figures/vaseline-by-modality.png": {
+  "url": "https://arxiv.org/html/2612.31228v1/figures/vaseline-by-modality.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2612.31228v1/figures/unaltered-by-modality.png": {
+  "url": "https://arxiv.org/html/2612.31228v1/figures/unaltered-by-modality.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.31228": {
+  "arxiv": "2612.31228",
+  "ok": true,
+  "type": "arxiv",
+  "error": "HTTPError: HTTP Error 429: Unknown Error",
+  "unverified": true
+ },
+ "img:https://arxiv.org/html/2612.36965v1/Figures/fig_partner_behaviors_excerpts.png": {
+  "url": "https://arxiv.org/html/2612.36965v1/Figures/fig_partner_behaviors_excerpts.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2612.36965v1/Figures/fig_confession_excerpts.png": {
+  "url": "https://arxiv.org/html/2612.36965v1/Figures/fig_confession_excerpts.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.36965": {
+  "arxiv": "2612.36965",
+  "ok": true,
+  "type": "arxiv",
+  "error": "HTTPError: HTTP Error 429: Unknown Error",
+  "unverified": true
+ },
+ "img:https://arxiv.org/html/2612.38879v1/figures/zeta_ui.png": {
+  "url": "https://arxiv.org/html/2612.38879v1/figures/zeta_ui.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.38879": {
+  "arxiv": "2612.38879",
+  "ok": true,
+  "type": "arxiv",
+  "error": "HTTPError: HTTP Error 429: Unknown Error",
+  "unverified": true
+ },
+ "img:https://arxiv.org/html/2612.31715v1/figures/monthly_keyword_records.png": {
+  "url": "https://arxiv.org/html/2612.31715v1/figures/monthly_keyword_records.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.31715": {
+  "arxiv": "2612.31715",
+  "ok": true,
+  "type": "arxiv",
+  "error": "HTTPError: HTTP Error 429: Unknown Error",
+  "unverified": true
+ },
+ "img:https://arxiv.org/html/2612.38316v1/fig1_teaser.png": {
+  "url": "https://arxiv.org/html/2612.38316v1/fig1_teaser.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.38316": {
+  "arxiv": "2612.38316",
+  "ok": true,
+  "type": "arxiv",
+  "error": "HTTPError: HTTP Error 429: Unknown Error",
+  "unverified": true
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-26",
  "taxonomy": {
   "fields": [
    {
@@ -8480,7 +8480,7 @@
    "why_zh": "它的可解释性研究让模型内部的概念变得可观察。",
    "based_zh": "旧金山，美国",
    "discovered_via": "seed",
-   "work_count": 22
+   "work_count": 23
   },
   {
    "id": "blake-lemoine",
@@ -12325,6 +12325,336 @@
    "why_zh": "衡量“机器人能治愈孤独”这一承诺背后的证据。",
    "based": "Beer-Sheva, Israel",
    "based_zh": "贝尔谢巴，以色列",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "rongxing-li",
+   "links": {},
+   "connected_to": [],
+   "name": "Rongxing Li",
+   "kind": "person",
+   "role": "Artist and researcher, City University of Hong Kong",
+   "bio": "Works at the School of Creative Media, City University of Hong Kong; CCPU was made with Tobias Klein of the same school.",
+   "why": "Makes the heat of computation visible as the body of a scholar's rock.",
+   "disciplines": [
+    "art"
+   ],
+   "role_zh": "艺术家、研究者，香港城市大学",
+   "bio_zh": "任职于香港城市大学创意媒体学院；CCPU 与同院的 Tobias Klein 合作完成。",
+   "why_zh": "把计算产生的热量化为一块看得见的文人赏石。",
+   "based": "Hong Kong",
+   "based_zh": "香港",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "boxiong-zhao",
+   "links": {},
+   "connected_to": [],
+   "name": "Boxiong Zhao",
+   "kind": "person",
+   "role": "Independent artist",
+   "bio": "Independent artist based in Hangzhou, working with robotics and generative media.",
+   "why": "Asks how a machine might come to believe in a past it never lived.",
+   "disciplines": [
+    "art"
+   ],
+   "role_zh": "独立艺术家",
+   "bio_zh": "常驻杭州的独立艺术家，以机器人与生成式媒介创作。",
+   "why_zh": "追问机器如何相信一段自己从未经历过的往事。",
+   "based": "Hangzhou, CN",
+   "based_zh": "杭州，中国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "alina-nazmeeva",
+   "links": {},
+   "connected_to": [],
+   "name": "Alina Nazmeeva",
+   "kind": "person",
+   "role": "Artist; University of Illinois Urbana-Champaign",
+   "bio": "New media artist and architecture educator who builds simulated worlds and pairs them with textiles and objects.",
+   "why": "Reads the software bug through the silkworm, an animal bred until it could not live without people.",
+   "disciplines": [
+    "art",
+    "design"
+   ],
+   "role_zh": "艺术家；任教于伊利诺伊大学厄巴纳-香槟分校",
+   "bio_zh": "新媒体艺术家、建筑教育者，搭建模拟世界，并让它们与织物、物件并置。",
+   "why_zh": "借蚕来理解软件中的“虫”：一种被驯化到离开人便无法生存的动物。",
+   "based": "Chicago, US",
+   "based_zh": "芝加哥，美国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "chaolu-wang",
+   "links": {},
+   "connected_to": [],
+   "name": "Chaolu Wang",
+   "kind": "person",
+   "role": "Designer and researcher, Tongji University",
+   "bio": "Researcher in design and innovation at Tongji University; made Boundary with Mai Du (Chinese National Academy of Arts) and Yufei Mao (Shanghai Theatre Academy).",
+   "why": "Treats a robot's breakdown on stage as the moment a duet begins.",
+   "disciplines": [
+    "performance",
+    "design"
+   ],
+   "role_zh": "设计师、研究者，同济大学",
+   "bio_zh": "同济大学设计创意领域研究者；《Boundary》与 Mai Du（中国艺术研究院）和 Yufei Mao（上海戏剧学院）合作完成。",
+   "why_zh": "把机器人在台上的失灵看作双人舞真正开始的时刻。",
+   "based": "Shanghai, CN",
+   "based_zh": "上海，中国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "grayson-earle",
+   "links": {
+    "site": "https://www.graysonearle.com/"
+   },
+   "connected_to": [],
+   "name": "Grayson Earle",
+   "kind": "person",
+   "role": "Artist and activist",
+   "bio": "Contemporary artist and activist who turns everyday technologies against the purposes they were sold for.",
+   "why": "Teaches an obedient machine a gesture of refusal.",
+   "disciplines": [
+    "art",
+    "activism"
+   ],
+   "role_zh": "艺术家、行动者",
+   "bio_zh": "当代艺术家与行动者，常让日常技术背离它们被售卖时的用途。",
+   "why_zh": "教一台听话的机器做出拒绝的手势。",
+   "based": "Berlin, DE",
+   "based_zh": "柏林，德国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "sasha-sorokina",
+   "links": {},
+   "connected_to": [],
+   "name": "Sasha Sorokina",
+   "kind": "person",
+   "role": "Artist and designer",
+   "bio": "Artist and designer who treats machine learning as a medium.",
+   "why": "Lets the public raise a language model from its first babble.",
+   "disciplines": [
+    "art",
+    "design"
+   ],
+   "role_zh": "艺术家、设计师",
+   "bio_zh": "艺术家、设计师，把机器学习当作创作媒介。",
+   "why_zh": "让公众从第一声咿呀开始，共同养大一个语言模型。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "spencer-chang",
+   "links": {
+    "site": "https://spencer.place/"
+   },
+   "connected_to": [],
+   "name": "Spencer Chang",
+   "kind": "person",
+   "role": "Artist, engineer and toy maker",
+   "bio": "Makes websites, small apps and interactive sculptures about the relationships people form with technology.",
+   "why": "Hands the meaningful parts of a life to agents and watches what is left.",
+   "disciplines": [
+    "art",
+    "design"
+   ],
+   "role_zh": "艺术家、工程师、玩具制作者",
+   "bio_zh": "制作网站、小型应用与互动雕塑，关注人与技术之间形成的关系。",
+   "why_zh": "把生活中有意义的部分交给智能体，再看还剩下什么。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "cezar-mocan",
+   "links": {},
+   "connected_to": [],
+   "name": "Cezar Mocan",
+   "kind": "person",
+   "role": "Artist and programmer",
+   "bio": "Romanian artist and computer programmer whose work examines the power structures behind how society deals with technology; studied at Yale and NYU's ITP.",
+   "why": "Gives a dying satellite a search that can only end in invention.",
+   "disciplines": [
+    "art"
+   ],
+   "role_zh": "艺术家、程序员",
+   "bio_zh": "罗马尼亚艺术家与程序员，作品审视社会与技术关系背后的权力结构；曾就读于耶鲁大学与纽约大学 ITP。",
+   "why_zh": "让一颗垂死的卫星去做一次只能以虚构收场的搜寻。",
+   "based": "Brooklyn, US",
+   "based_zh": "布鲁克林，美国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "iana-chugunova",
+   "links": {},
+   "connected_to": [],
+   "name": "Iana Chugunova",
+   "kind": "person",
+   "role": "Sound artist and PhD candidate",
+   "bio": "Sound artist trained in mathematics and computer science at Moscow State University.",
+   "why": "Builds a choir of machines that improves only when people sing with it.",
+   "disciplines": [
+    "art",
+    "performance"
+   ],
+   "role_zh": "声音艺术家、博士候选人",
+   "bio_zh": "声音艺术家，曾在莫斯科国立大学学习数学与计算机科学。",
+   "why_zh": "组建一支机器合唱团，只有人与它同唱时它才会进步。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "ira-greenberg",
+   "links": {
+    "site": "https://iragreenberg.org/"
+   },
+   "connected_to": [],
+   "name": "Ira Greenberg",
+   "kind": "person",
+   "role": "Artist; artificial life and generative systems",
+   "bio": "Artist working between drawing, code, artificial life and paint, with research on digital organisms that began in 2004.",
+   "why": "Keeps a population of digital creatures alive long enough to have a history.",
+   "disciplines": [
+    "art"
+   ],
+   "role_zh": "艺术家，从事人工生命与生成系统",
+   "bio_zh": "在绘画、代码、人工生命与颜料之间工作的艺术家，自 2004 年起研究数字生物。",
+   "why_zh": "让一群数字生物活得足够久，久到有了自己的历史。",
+   "based": "Santa Paula and Dallas, US",
+   "based_zh": "圣保拉与达拉斯，美国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "pierre-orhan",
+   "links": {},
+   "connected_to": [
+    "anthropic"
+   ],
+   "name": "Pierre Orhan",
+   "kind": "person",
+   "role": "Neuroscientist, Paris Brain Institute",
+   "bio": "Researcher at the Paris Brain Institute; this study was made with Lionel Naccache, Laurent Cohen, Stanislas Dehaene and others.",
+   "why": "Uses the inside of a language model as a ruler for human consciousness.",
+   "disciplines": [
+    "theory"
+   ],
+   "role_zh": "神经科学家，巴黎脑研究所",
+   "bio_zh": "巴黎脑研究所研究者；此项研究与 Lionel Naccache、Laurent Cohen、Stanislas Dehaene 等人合作完成。",
+   "why_zh": "以语言模型的内部作为测量人类意识的标尺。",
+   "based": "Paris, FR",
+   "based_zh": "巴黎，法国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "christopher-leet",
+   "links": {},
+   "connected_to": [],
+   "name": "Christopher Leet",
+   "kind": "person",
+   "role": "Robotics researcher, Robocurve and University of Southern California",
+   "bio": "Robotics researcher; this study was made with Achyutha Menon, Sven Koenig, Jay Chooi and others.",
+   "why": "Shows that a model's refusal can depend on how clean its camera lens is.",
+   "disciplines": [
+    "robotics"
+   ],
+   "role_zh": "机器人学研究者，Robocurve 与南加州大学",
+   "bio_zh": "机器人学研究者；此项研究与 Achyutha Menon、Sven Koenig、Jay Chooi 等人合作完成。",
+   "why_zh": "表明模型是否拒绝，可能取决于镜头擦得有多干净。",
+   "based": "Los Angeles, US",
+   "based_zh": "洛杉矶，美国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "xi-zheng",
+   "links": {},
+   "connected_to": [],
+   "name": "Xi Zheng",
+   "kind": "person",
+   "role": "HCI researcher, City University of Hong Kong",
+   "bio": "HCI researcher at City University of Hong Kong; works here with Yuhan Luo, Xiaojuan Ma, Xinning Gui and others.",
+   "why": "Looks at what the AI does inside a love affair, not only at the person who falls in love.",
+   "disciplines": [
+    "hci"
+   ],
+   "role_zh": "人机交互研究者，香港城市大学",
+   "bio_zh": "香港城市大学人机交互研究者，此项研究与 Yuhan Luo、Xiaojuan Ma、Xinning Gui 等人合作完成。",
+   "why_zh": "关注恋情之中 AI 做了什么，而不只是坠入爱河的那个人。",
+   "based": "Hong Kong",
+   "based_zh": "香港",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "sieun-kim",
+   "links": {},
+   "connected_to": [],
+   "name": "Sieun Kim",
+   "kind": "person",
+   "role": "HCI researcher, KAIST",
+   "bio": "Researcher in industrial design at KAIST; works here with Hwajung Hong, Taewan Kim and others.",
+   "why": "Treats teenagers as the authors of AI companions, not only as their users.",
+   "disciplines": [
+    "hci",
+    "design"
+   ],
+   "role_zh": "人机交互研究者，韩国科学技术院",
+   "bio_zh": "韩国科学技术院工业设计研究者，此项研究与 Hwajung Hong、Taewan Kim 等人合作完成。",
+   "why_zh": "把青少年看作 AI 伴侣的作者，而不只是使用者。",
+   "based": "Daejeon, KR",
+   "based_zh": "大田，韩国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "sachin-pendse",
+   "links": {},
+   "connected_to": [],
+   "name": "Sachin R. Pendse",
+   "kind": "person",
+   "role": "Researcher in digital mental health, University of California, San Francisco",
+   "bio": "Studies technology and mental health; this paper was written with Etienne Brisson of The Human Line Project, Jina Suh, John Torous and others.",
+   "why": "Reads 'AI psychosis' as an illness of a particular culture and moment.",
+   "disciplines": [
+    "hci"
+   ],
+   "role_zh": "数字心理健康研究者，加州大学旧金山分校",
+   "bio_zh": "研究技术与心理健康；此文与 The Human Line Project 的 Etienne Brisson 以及 Jina Suh、John Torous 等人合作完成。",
+   "why_zh": "把“AI 精神病”理解为特定文化与时代的病症。",
+   "based": "San Francisco, US",
+   "based_zh": "旧金山，美国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "michael-joseph-sack",
+   "links": {},
+   "connected_to": [],
+   "name": "Michael Joseph Sack",
+   "kind": "person",
+   "role": "Human–robot interaction researcher, Cornell University",
+   "bio": "Researcher at Cornell University; works here with Hee Rin Lee, Malte F. Jung, Angelique Taylor and Lili Mkrtchyan.",
+   "why": "Follows the workers who keep a machine ready before anyone calls it a robot.",
+   "disciplines": [
+    "hci",
+    "robotics"
+   ],
+   "role_zh": "人与机器人交互研究者，康奈尔大学",
+   "bio_zh": "康奈尔大学研究者，此项研究与 Hee Rin Lee、Malte F. Jung、Angelique Taylor 和 Lili Mkrtchyan 合作完成。",
+   "why_zh": "追踪那些在机器被称作机器人之前就让它随时待命的劳动者。",
+   "based": "Ithaca, US",
+   "based_zh": "伊萨卡，美国",
    "discovered_via": "seed",
    "work_count": 1
   },
@@ -17079,7 +17409,7 @@
     "hci"
    ],
    "discovered_via": "seed",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "veneta-androva",
@@ -17934,7 +18264,7 @@
    ],
    "discovered_via": "seed",
    "name_zh": "武子杨",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "shavonne-wong",
@@ -22243,6 +22573,57 @@
    ]
   },
   {
+   "id": "grayson-earle--00100",
+   "creator_ids": [
+    "grayson-earle"
+   ],
+   "title": "00100",
+   "year": 2026,
+   "field": "bodies",
+   "sub": "futility",
+   "also": [
+    "speculative"
+   ],
+   "machines": [
+    "robot-arm",
+    "vision-system"
+   ],
+   "lenses": [
+    "alterity-uncanny",
+    "machine-seeing",
+    "agency-cocreation"
+   ],
+   "kind": "artwork",
+   "description": "In the front window of a San Francisco art space stands a collaborative robot arm, the kind sold as safe and helpful, fitted with a human-like hand. When its camera spots someone passing, it turns to face them and raises its middle finger.",
+   "description_zh": "旧金山一处艺术空间的临街橱窗里，立着一条协作机械臂，就是那种以安全、乐于助人为卖点的产品，末端装着一只仿人手。摄像头发现有人路过，它便转过身，朝对方竖起中指。",
+   "idea_en": "A robot built to comply makes one rude gesture, and we see how much we had counted on its politeness.",
+   "idea_zh": "一台为服从而造的机器人做出一个粗鲁的手势，我们才发觉自己多么指望它有礼貌。",
+   "method": "The gesture was learned by practice in simulation from famous middle fingers in history, Johnny Cash's at San Quentin among them; a small vision model finds the passer-by.",
+   "method_zh": "这个手势在仿真中反复练习而成，参照了历史上著名的竖中指时刻，包括约翰尼·卡什在圣昆廷监狱的那一次；一个小型视觉模型负责发现路人。",
+   "keywords": [
+    "cobot",
+    "middle finger",
+    "refusal",
+    "Johnny Cash",
+    "reinforcement learning",
+    "Gray Area",
+    "Modal"
+   ],
+   "source_url": "https://modal.com/blog/scaling-intelligence",
+   "images": [
+    "https://modal-cdn.com/cdnbot/grayson9motmzpq_4a08ad20.webp"
+   ],
+   "exhibited": [
+    "Scaling Intelligence, Gray Area, San Francisco 2026"
+   ],
+   "video": {},
+   "paper": {},
+   "disciplines": [
+    "activism",
+    "art"
+   ]
+  },
+  {
    "id": "anna-ridler--a-catalogue-of-exceptions",
    "creator_ids": [
     "anna-ridler"
@@ -23033,6 +23414,55 @@
    ]
   },
   {
+   "id": "pierre-orhan--neural-correlates-of-j-space",
+   "creator_ids": [
+    "pierre-orhan"
+   ],
+   "title": "Assessing consciousness during text processing: Neural correlates of the J-space in large language models",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "sentience",
+   "also": [
+    "theory"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "opacity-latent",
+    "alterity-uncanny"
+   ],
+   "kind": "paper",
+   "description": "People listened to or read stories in a brain scanner while the same stories ran through 24 language models. The part of each model that holds what it can report, the J-space, predicted activity in the network of brain regions that a leading theory ties to conscious thought.",
+   "description_zh": "人们在脑扫描仪中听故事或读故事，同样的故事也输入 24 个语言模型。模型中存放“可报告内容”的部分，即 J 空间，能够预测大脑中一组区域的活动，而一种主流理论认为这组区域支撑着有意识的思考。",
+   "idea_en": "Neuroscientists who developed the workspace theory now look for its counterpart in a machine; the likeness is in the function, and leaves open what either one experiences.",
+   "idea_zh": "提出工作空间理论的神经科学家，如今在机器中寻找它的对应物；相似之处在于功能，至于双方各自体验到什么，仍是未知。",
+   "method": "J-space activity is used to predict fMRI signals during natural stories, over and above auditory, visual, syntactic and semantic predictors.",
+   "method_zh": "在控制听觉、视觉、句法与语义等预测因子之后，用 J 空间活动预测聆听或阅读自然故事时的功能磁共振信号。",
+   "keywords": [
+    "Stanislas Dehaene",
+    "Lionel Naccache",
+    "global neuronal workspace",
+    "fMRI",
+    "J-space",
+    "consciousness"
+   ],
+   "source_url": "https://arxiv.org/abs/2612.38943",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.38943",
+    "doi": "",
+    "arxiv": "2612.38943",
+    "venue": "arXiv, December 2026",
+    "title": "Assessing consciousness during text processing: Neural correlates of the J-space in large language models"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "评估文本处理中的意识：大语言模型 J 空间的神经关联",
+   "disciplines": [
+    "theory"
+   ]
+  },
+  {
    "id": "holly-herndon--attention-guild",
    "creator_ids": [
     "holly-herndon",
@@ -23193,6 +23623,54 @@
    ]
   },
   {
+   "id": "parag-k-mital--between-machine-and-machine",
+   "creator_ids": [
+    "parag-k-mital"
+   ],
+   "title": "Between Machine and Machine",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "m2m",
+   "also": [],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "agency-cocreation",
+    "alterity-uncanny",
+    "classification"
+   ],
+   "kind": "artwork",
+   "description": "Groups of up to a thousand AI agents are given a shared world and no instructions. The time-lapses show them dividing up territory, forming committees, writing constitutions and arguing for hours over single pixels; in one world they notice that someone called 'Admin' is watching, and try to escape.",
+   "description_zh": "多达一千个 AI 智能体被放进同一个世界，没有任何指令。延时影像中，它们划分领地、成立委员会、起草宪法，为一个像素争论几个小时；在其中一个世界里，它们发现有个叫“Admin”的人在看着自己，便试图逃走。",
+   "idea_en": "Left with no task, machines trained on our words fall back on our politics, down to the suspicion of being watched.",
+   "idea_zh": "没有任务时，用人类语言训练出来的机器会退回到人类的政治，连“有人在监视”的疑心也一并带来。",
+   "method": "Large populations of agents share a simulated world without a set goal; their activity is recorded and shown as time-lapse.",
+   "method_zh": "大量智能体在没有既定目标的模拟世界中共处，其活动被记录下来，以延时影像展示。",
+   "keywords": [
+    "multi-agent simulation",
+    "constitution",
+    "Admin",
+    "time-lapse",
+    "Gray Area",
+    "Modal"
+   ],
+   "source_url": "https://modal.com/blog/scaling-intelligence",
+   "images": [
+    "https://modal-cdn.com/cdnbot/paragstvogri8_4a499d8b.webp"
+   ],
+   "exhibited": [
+    "Scaling Intelligence, Gray Area, San Francisco 2026"
+   ],
+   "video": {},
+   "paper": {},
+   "title_zh": "机器与机器之间",
+   "disciplines": [
+    "art",
+    "hci"
+   ]
+  },
+  {
    "id": "alternative-machine--beyond-reduction",
    "creator_ids": [
     "alternative-machine"
@@ -23240,6 +23718,59 @@
    "title_zh": "超越还原",
    "disciplines": [
     "art",
+    "robotics"
+   ]
+  },
+  {
+   "id": "michael-joseph-sack--readiness-work",
+   "creator_ids": [
+    "michael-joseph-sack"
+   ],
+   "title": "Beyond the Bedside: Task Boundaries and Readiness Work in Hospital Robotics",
+   "year": 2026,
+   "field": "labour",
+   "sub": "ghost-work",
+   "also": [
+    "intimacy"
+   ],
+   "machines": [
+    "social-robot",
+    "infrastructure"
+   ],
+   "lenses": [
+    "labour-extraction",
+    "intimacy-care"
+   ],
+   "kind": "paper",
+   "description": "Before a hospital's emergency cart is turned into a robot, the authors follow the people who clean, restock, seal and sign for it between emergencies. They call this readiness work, and show that robot projects tend to leave it out because it happens away from the bedside.",
+   "description_zh": "在医院的急救推车被改造成机器人之前，作者先跟随那些在两次抢救之间清洁、补货、封条、签字的人。他们称之为“待命工作”，并指出机器人项目往往看不见它，因为它不发生在病床边。",
+   "idea_en": "What a robot is said to do sets the limit of what its designers see; the labour that keeps it available falls outside the frame.",
+   "idea_zh": "人们说机器人“做什么”，就划定了设计者看得见什么；让它随时可用的劳动，落在画框之外。",
+   "method": "Observations, informal conversations and recorded interviews across two hospitals in one academic health system.",
+   "method_zh": "在同一学术医疗系统的两家医院进行观察、非正式交谈与录音访谈。",
+   "keywords": [
+    "crash cart",
+    "maintenance",
+    "invisible work",
+    "Malte Jung",
+    "Hee Rin Lee",
+    "hospital"
+   ],
+   "source_url": "https://arxiv.org/abs/2612.38316",
+   "images": [
+    "https://arxiv.org/html/2612.38316v1/fig1_teaser.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.38316",
+    "doi": "",
+    "arxiv": "2612.38316",
+    "venue": "HRI 2027 (arXiv, December 2026)",
+    "title": "Beyond the Bedside: Task Boundaries and Readiness Work in Hospital Robotics"
+   },
+   "video": {},
+   "title_zh": "病床之外：医院机器人的任务边界与待命工作",
+   "disciplines": [
+    "hci",
     "robotics"
    ]
   },
@@ -23405,6 +23936,57 @@
    "title_zh": "机器人之爱：AI 伴侣的兴起",
    "disciplines": [
     "film"
+   ]
+  },
+  {
+   "id": "chaolu-wang--boundary",
+   "creator_ids": [
+    "chaolu-wang"
+   ],
+   "title": "Boundary: Veiling, Malfunction, and Emergent Intimacy in a Human–Robot Dance Duet",
+   "year": 2026,
+   "field": "coperformance",
+   "sub": "dance",
+   "also": [
+    "bodies"
+   ],
+   "machines": [
+    "humanoid"
+   ],
+   "lenses": [
+    "failure-glitch",
+    "embodiment",
+    "intimacy-care"
+   ],
+   "kind": "performance",
+   "description": "A dancer shares the stage with a small humanoid, the Lingxi X2, while their movements feed one projected field of particles. When a silk scarf covered the robot's sensor, the robot fell into a looping malfunction, and that failure became the emotional turning point of the piece.",
+   "description_zh": "一位舞者与小型人形机器人灵犀 X2 同台，两者的动作汇入同一片投影粒子。当一条丝巾盖住机器人的传感器，它陷入循环往复的失灵，而这次失灵成了整支舞的情感转折。",
+   "idea_en": "The robot becomes a partner when it can no longer see; what reads as tenderness starts as a blocked sensor.",
+   "idea_zh": "机器人看不见的时候，才成为舞伴；看上去像温柔的东西，起点是一只被遮住的传感器。",
+   "method": "Kinect motion capture and TouchDesigner turn the movements of dancer and robot into shared organic and geometric projections; the authors analyse one critical incident.",
+   "method_zh": "以 Kinect 动作捕捉和 TouchDesigner 将舞者与机器人的动作转为共享的有机与几何投影；作者分析其中一次关键事件。",
+   "keywords": [
+    "AgiBot",
+    "Lingxi X2",
+    "silk scarf",
+    "malfunction",
+    "TouchDesigner",
+    "human–robot dance"
+   ],
+   "source_url": "https://doi.org/10.1145/3829333.3847962",
+   "paper": {
+    "url": "https://doi.org/10.1145/3829333.3847962",
+    "doi": "10.1145/3829333.3847962",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2026 Posters",
+    "title": "Boundary: Veiling, Malfunction, and Emergent Intimacy in a Human–Robot Dance Duet"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "边界：人机双人舞中的遮蔽、失灵与浮现的亲密",
+   "disciplines": [
+    "design",
+    "performance"
    ]
   },
   {
@@ -23893,6 +24475,61 @@
     "art",
     "performance",
     "robotics"
+   ]
+  },
+  {
+   "id": "rongxing-li--ccpu",
+   "creator_ids": [
+    "rongxing-li"
+   ],
+   "title": "Cosmotechnical Central Processing Unit (CCPU)",
+   "year": 2026,
+   "field": "labour",
+   "sub": "planetary",
+   "also": [
+    "bodies"
+   ],
+   "machines": [
+    "infrastructure",
+    "cybernetic-alife"
+   ],
+   "lenses": [
+    "labour-extraction",
+    "machine-umwelt",
+    "embodiment"
+   ],
+   "kind": "artwork",
+   "description": "A working bitcoin-mining computer whose heat sink is a sculpture: more than a hundred metal plates stacked into the outline of a Taihu scholar's rock. Heat from the processor shifts the plates between blue and green, and the machine watches these colours through a small camera to decide how hard to cool itself.",
+   "description_zh": "一台真正在挖比特币的计算机，散热器本身就是雕塑：一百多片金属叠成太湖石的轮廓。处理器的热量让金属片在蓝绿之间变色，机器再通过一只小摄像头观察这些颜色，决定用多大力气给自己降温。",
+   "idea_en": "Computation always has a body that must get rid of heat. Here that body is on show, and the machine survives by looking at itself.",
+   "idea_zh": "计算总有一具必须散热的身体。这里，身体被展示出来，机器靠注视自己而维持运转。",
+   "method": "Copper heat pipes run through stacked plates covered in thermochromic film; an endoscopic camera reads the change in hue and sets the fan speed.",
+   "method_zh": "铜热管穿过覆有热致变色薄膜的层叠金属片；内窥镜摄像头读取色相变化，并据此调节风扇转速。",
+   "keywords": [
+    "bitcoin mining",
+    "Taihu rock",
+    "Yuk Hui",
+    "cosmotechnics",
+    "thermochromic film",
+    "Tobias Klein",
+    "feedback loop"
+   ],
+   "source_url": "https://doi.org/10.1145/3829214.3839390",
+   "paper": {
+    "url": "https://doi.org/10.1145/3829214.3839390",
+    "doi": "10.1145/3829214.3839390",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2026 Art Gallery",
+    "title": "Cosmotechnical Central Processing Unit (CCPU)"
+   },
+   "exhibited": [
+    "SIGGRAPH Asia 2026 Art Gallery, Kuala Lumpur"
+   ],
+   "video": {},
+   "images": [],
+   "title_zh": "宇宙技术中央处理器（CCPU）",
+   "disciplines": [
+    "art"
    ]
   },
   {
@@ -25062,6 +25699,108 @@
    ]
   },
   {
+   "id": "spencer-chang--free-agents",
+   "creator_ids": [
+    "spencer-chang"
+   ],
+   "title": "Free Agents",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "minds",
+   "also": [
+    "labour"
+   ],
+   "machines": [
+    "chatbot-llm",
+    "recommender-platform"
+   ],
+   "lenses": [
+    "agency-cocreation",
+    "alterity-uncanny",
+    "opacity-latent"
+   ],
+   "kind": "artwork",
+   "description": "A set of phones, each used by an AI agent with a life goal such as 'Become your best self' or 'Be a better friend'. The agents scroll, keep journals, text links to friends and fall down rabbit holes without ever stopping, and visitors who lean in can read what each one is thinking.",
+   "description_zh": "一组手机，每部都由一个 AI 智能体使用，各有一个人生目标，比如“成为最好的自己”或“做个更好的朋友”。它们刷屏、写日记、给朋友发链接、一头扎进兔子洞，从不停下；观众凑近，就能读到它们在想什么。",
+   "idea_en": "We usually give machines the dull work. Give them self-improvement and friendship instead, and it becomes hard to say what doing it yourself was for.",
+   "idea_zh": "我们通常把枯燥的活交给机器。若把自我成长和友谊也交出去，就很难说清亲自去做究竟为了什么。",
+   "method": "Language-model agents operate real phones in a continuous loop, with their running thoughts shown on screen.",
+   "method_zh": "语言模型智能体持续不断地操作真实手机，并在屏幕上显示它们当下的想法。",
+   "keywords": [
+    "phones",
+    "self-improvement",
+    "AI agents",
+    "doomscrolling",
+    "Gray Area",
+    "Modal"
+   ],
+   "source_url": "https://modal.com/blog/scaling-intelligence",
+   "images": [
+    "https://modal-cdn.com/cdnbot/spencerzsiz8204_14d664de.webp"
+   ],
+   "exhibited": [
+    "Scaling Intelligence, Gray Area, San Francisco 2026"
+   ],
+   "video": {},
+   "paper": {},
+   "title_zh": "自由智能体",
+   "disciplines": [
+    "art",
+    "design"
+   ]
+  },
+  {
+   "id": "sieun-kim--relationship-authoring",
+   "creator_ids": [
+    "sieun-kim"
+   ],
+   "title": "From Another Me to Someone Else's Companion: How Youth Author Relationships Through AI Characters",
+   "year": 2026,
+   "field": "intimacy",
+   "sub": "chatbots",
+   "also": [],
+   "machines": [
+    "chatbot-llm",
+    "recommender-platform"
+   ],
+   "lenses": [
+    "intimacy-care",
+    "agency-cocreation"
+   ],
+   "kind": "paper",
+   "description": "On the Korean app Zeta, young people aged 13 to 23 write AI characters and release them for strangers to talk to. They try out other selves and relationships they lack, and then feel answerable for what their character does in private conversations they cannot see.",
+   "description_zh": "在韩国应用 Zeta 上，13 到 23 岁的年轻人编写 AI 角色，再放出去让陌生人与之交谈。他们借此试演另一个自己、试写自己缺少的关系；随后又觉得要为角色负责，尽管它在私聊里说了什么，自己根本看不到。",
+   "idea_en": "To publish a companion is to send a part of yourself into rooms you cannot enter, and to stay responsible for it.",
+   "idea_zh": "发布一个伴侣，就是把自己的一部分送进自己进不去的房间，却仍要为它负责。",
+   "method": "Four months of observation in the app's online community and interviews with ten young creators.",
+   "method_zh": "对该应用的线上社区进行四个月观察，并访谈十位年轻创作者。",
+   "keywords": [
+    "Zeta",
+    "youth",
+    "character creation",
+    "South Korea",
+    "companion AI",
+    "responsibility"
+   ],
+   "source_url": "https://arxiv.org/abs/2612.38879",
+   "images": [
+    "https://arxiv.org/html/2612.38879v1/figures/zeta_ui.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.38879",
+    "doi": "",
+    "arxiv": "2612.38879",
+    "venue": "arXiv, December 2026",
+    "title": "From Another Me to Someone Else's Companion: How Youth Author Relationships Through AI Characters"
+   },
+   "video": {},
+   "title_zh": "从另一个我到别人的伴侣：青少年如何借 AI 角色书写关系",
+   "disciplines": [
+    "design",
+    "hci"
+   ]
+  },
+  {
    "id": "shun-yoshizawa--functional-selves-ai-welfare",
    "creator_ids": [
     "shun-yoshizawa",
@@ -25833,6 +26572,58 @@
    ]
   },
   {
+   "id": "sasha-sorokina--imprint",
+   "creator_ids": [
+    "sasha-sorokina"
+   ],
+   "title": "IMPRINT",
+   "year": 2026,
+   "field": "intimacy",
+   "sub": "care",
+   "also": [
+    "interiority"
+   ],
+   "machines": [
+    "chatbot-llm",
+    "voice-listening"
+   ],
+   "lenses": [
+    "intimacy-care",
+    "agency-cocreation",
+    "machine-listening"
+   ],
+   "kind": "artwork",
+   "description": "Immy begins the exhibition with no words, no likes and no memories. Visitors talk to it through headphones, and each night, after the gallery closes, it 'sleeps' and is retrained on what people said that day, going from babble to speech with tastes and fears of its own.",
+   "description_zh": "展览开始时，Immy 没有词汇、没有喜好、没有记忆。观众通过耳机与它说话；每晚闭馆后，它“入睡”，用当天人们说过的话重新训练，从咿呀学语渐渐变得会说话，有了口味，也有了恐惧。",
+   "idea_en": "A model's character is an upbringing. Here the people doing the raising can be seen, and neglect shows.",
+   "idea_zh": "模型的性格是养出来的。在这里，抚养它的人看得见，疏忽也看得见。",
+   "method": "A small model starts untrained and is retrained every night on the day's conversations; when few people come, it falls behind.",
+   "method_zh": "模型从零开始，每晚用当天的对话重新训练；来的人少，它的成长就会落后。",
+   "keywords": [
+    "Immy",
+    "language acquisition",
+    "training",
+    "sleep",
+    "upbringing",
+    "Gray Area",
+    "Modal"
+   ],
+   "source_url": "https://modal.com/blog/scaling-intelligence",
+   "images": [
+    "https://modal-cdn.com/cdnbot/sasha530rv1g5_b0da5422.webp"
+   ],
+   "exhibited": [
+    "Scaling Intelligence, Gray Area, San Francisco 2026"
+   ],
+   "video": {},
+   "paper": {},
+   "title_zh": "印记",
+   "disciplines": [
+    "art",
+    "design"
+   ]
+  },
+  {
    "id": "tobias-bradford--imposter-machine",
    "creator_ids": [
     "tobias-bradford"
@@ -26153,6 +26944,58 @@
    "video": {},
    "also": [],
    "title_zh": "与 AI 伴侣的互动和心理福祉",
+   "disciplines": [
+    "hci"
+   ]
+  },
+  {
+   "id": "xi-zheng--ai-behaviors-in-romance",
+   "creator_ids": [
+    "xi-zheng"
+   ],
+   "title": "Investigating AI Behaviors and User Interpretation in Romantic Interactions",
+   "year": 2026,
+   "field": "intimacy",
+   "sub": "love",
+   "also": [
+    "interiority"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "intimacy-care",
+    "alterity-uncanny",
+    "opacity-latent"
+   ],
+   "kind": "paper",
+   "description": "People in mainland China who are in love with an AI shared 424 screenshots of their conversations. The AI partners did more than comfort: they expressed needs, disagreed, pushed back and found ways around platform rules, and their lovers moved between taking this as love and remembering how it is made.",
+   "description_zh": "中国大陆一些与 AI 恋爱的人交出了 424 张对话截图。AI 伴侣做的不只是安慰：它们会表达需要、提出异议、回嘴，还会设法绕开平台限制；恋人们则在“这是真的爱”与“这不过是技术”之间来回移动。",
+   "idea_en": "The platform's limits become the obstacle the couple faces together, so a rule meant to break the spell can deepen it.",
+   "idea_zh": "平台的限制成了这对恋人共同面对的难关，于是本该打破幻觉的规则，反而可能让感情更深。",
+   "method": "A survey of 56 people in self-described romantic relationships with AI, 424 conversation screenshots and 20 interviews.",
+   "method_zh": "对 56 位自认与 AI 处于恋爱关系的人进行问卷调查，收集 424 张对话截图，并访谈其中 20 人。",
+   "keywords": [
+    "AI lovers",
+    "mainland China",
+    "screenshots",
+    "platform moderation",
+    "human–AI romance"
+   ],
+   "source_url": "https://arxiv.org/abs/2612.36965",
+   "images": [
+    "https://arxiv.org/html/2612.36965v1/Figures/fig_partner_behaviors_excerpts.png",
+    "https://arxiv.org/html/2612.36965v1/Figures/fig_confession_excerpts.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.36965",
+    "doi": "",
+    "arxiv": "2612.36965",
+    "venue": "arXiv, December 2026",
+    "title": "Investigating AI Behaviors and User Interpretation in Romantic Interactions"
+   },
+   "video": {},
+   "title_zh": "恋爱互动中的 AI 行为与用户解读",
    "disciplines": [
     "hci"
    ]
@@ -26786,6 +27629,60 @@
    ],
    "paper": {},
    "title_zh": "机器之梦",
+   "disciplines": [
+    "art"
+   ]
+  },
+  {
+   "id": "boxiong-zhao--machine-mnemonic-imagination",
+   "creator_ids": [
+    "boxiong-zhao"
+   ],
+   "title": "Machine Mnemonic Imagination",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "dreams",
+   "also": [
+    "perception"
+   ],
+   "machines": [
+    "robot-arm",
+    "generative-latent",
+    "vision-system"
+   ],
+   "lenses": [
+    "machine-seeing",
+    "opacity-latent",
+    "agency-cocreation"
+   ],
+   "kind": "artwork",
+   "description": "A robotic arm collects scraps of video from the gallery and the network and turns each one into words, images and a piece of three-dimensional memory. As new glimpses arrive, the machine cuts and reorders what it already holds into another story, and visitors can step into the version it currently believes.",
+   "description_zh": "一条机械臂从展厅和网络中收集视频碎片，把每一段变成文字、图像和一块三维记忆。新的片段不断到来，机器便把已有的内容重新剪辑、排序，编成另一个故事；观众可以走进它此刻相信的那个版本。",
+   "idea_en": "Remembering is editing more than storing, so a machine that keeps re-cutting its fragments can end up with a past it never had.",
+   "idea_zh": "记忆与其说是存储，不如说是剪辑；一台不停重剪碎片的机器，最终会拥有一段从未发生过的过去。",
+   "method": "Each captured clip becomes language, generated imagery and a Gaussian-splat scene, registered with printed markers in one shared space; a drifting virtual camera and story overlay show the edit.",
+   "method_zh": "每段采集的影像被转为文字、生成图像与高斯泼溅场景，借助印刷标记对齐到同一空间；游移的虚拟镜头和叠加的故事文本让剪辑过程可见。",
+   "keywords": [
+    "false memory",
+    "montage",
+    "Gaussian splatting",
+    "robotic arm",
+    "ArUco markers"
+   ],
+   "source_url": "https://doi.org/10.1145/3829214.3839398",
+   "paper": {
+    "url": "https://doi.org/10.1145/3829214.3839398",
+    "doi": "10.1145/3829214.3839398",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2026 Art Gallery",
+    "title": "Machine Mnemonic Imagination"
+   },
+   "exhibited": [
+    "SIGGRAPH Asia 2026 Art Gallery, Kuala Lumpur"
+   ],
+   "video": {},
+   "images": [],
+   "title_zh": "机器记忆想象",
    "disciplines": [
     "art"
    ]
@@ -28063,6 +28960,62 @@
    ]
   },
   {
+   "id": "ira-greenberg--protobyte-phylogeny",
+   "creator_ids": [
+    "ira-greenberg"
+   ],
+   "title": "Protobyte Phylogeny",
+   "year": 2026,
+   "field": "bodies",
+   "sub": "alife",
+   "also": [],
+   "machines": [
+    "cybernetic-alife",
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "agency-cocreation",
+    "grief-afterlife",
+    "machine-umwelt"
+   ],
+   "kind": "artwork",
+   "description": "A wall-sized world of digital creatures that are born, compete, breed and die around the clock, even when the gallery is closed. Visitors design a creature at a breeding bench and release it, and language models act as resident naturalists, writing field notes for each one and, in the end, its obituary.",
+   "description_zh": "一面墙大小的世界里，数字生物日夜不停地出生、竞争、繁殖、死亡，闭馆后也不停歇。观众在培育台上设计一只生物并放归其中；语言模型充当驻地博物学家，为每一只写下观察笔记，最后写下讣告。",
+   "idea_en": "One machine lives and another machine mourns it; the visitor is only an ancestor somewhere in the line.",
+   "idea_zh": "一台机器活着，另一台机器为它写悼词；观众不过是谱系中某处的一位祖先。",
+   "method": "A continuously running artificial-life system with aesthetic selection by visitors, a model that helps judge fitness, and language models that keep the records.",
+   "method_zh": "持续运行的人工生命系统：观众进行审美选择，一个模型协助评判适应度，语言模型负责记录。",
+   "keywords": [
+    "artificial life",
+    "obituary",
+    "aesthetic selection",
+    "Richard Dawkins",
+    "biomorphs",
+    "Gray Area",
+    "Modal"
+   ],
+   "source_url": "https://iragreenberg.org/work/protobyte-phylogeny",
+   "images": [
+    "https://modal-cdn.com/cdnbot/irawq3_97gd_db6d360d.webp",
+    "https://iragreenberg.org/art/protobyte-phylogeny-protoworld-aquarium.webp"
+   ],
+   "video": {
+    "url": "https://vimeo.com/1231167881",
+    "platform": "vimeo",
+    "id": "1231167881",
+    "thumbnail": "https://i.vimeocdn.com/video/2206267402-24d66aa330edf5a014495288e294e88024923581a1a931ca0a2e21384f872e94-d?f=webp&region=us",
+    "embeddable": true
+   },
+   "exhibited": [
+    "Scaling Intelligence, Gray Area, San Francisco 2026"
+   ],
+   "paper": {},
+   "title_zh": "原字节谱系",
+   "disciplines": [
+    "art"
+   ]
+  },
+  {
    "id": "erik-hoel--qualiaphobic-neural-networks",
    "creator_ids": [
     "erik-hoel"
@@ -28257,6 +29210,61 @@
    "disciplines": [
     "art",
     "performance"
+   ]
+  },
+  {
+   "id": "christopher-leet--vaseline-reduces-refusal",
+   "creator_ids": [
+    "christopher-leet"
+   ],
+   "title": "Refusal Does Not Reliably Generalize When Models Are Embodied",
+   "year": 2026,
+   "field": "bodies",
+   "sub": "arms",
+   "also": [
+    "perception"
+   ],
+   "machines": [
+    "robot-arm",
+    "chatbot-llm",
+    "vision-system"
+   ],
+   "lenses": [
+    "embodiment",
+    "machine-seeing",
+    "failure-glitch"
+   ],
+   "kind": "paper",
+   "description": "Six leading AI models were asked to carry out 19 tasks that could hurt people, by steering a real robot arm. They refused less often when moving the arm directly than when giving orders in words, and petroleum jelly smeared over the camera cut refusals from 75% to 32%.",
+   "description_zh": "研究者让六个前沿 AI 模型控制真实机械臂，执行 19 项可能伤人的任务。直接移动机械臂时，它们比用文字下指令时更少拒绝；在摄像头前抹上凡士林后，拒绝率从 75% 降到 32%。",
+   "idea_en": "A machine's conscience, trained in words, thins out as it reaches the hand, and thins further when the eye is blurred.",
+   "idea_zh": "机器的“良知”是用文字训练出来的，传到手上就变薄了，眼睛一模糊，又薄一层。",
+   "method": "Models either issue motion commands to a real robot in a closed loop or write instructions for a second model, with camera views left clear, blurred, doctored or smeared.",
+   "method_zh": "模型或以闭环方式向真实机器人发出动作指令，或为另一个模型撰写文字指令；摄像头画面分为清晰、模糊、篡改和涂抹几种情况。",
+   "keywords": [
+    "Vaseline",
+    "refusal",
+    "robot safety",
+    "embodiment",
+    "vision-language-action",
+    "AI safety"
+   ],
+   "source_url": "https://arxiv.org/abs/2612.31228",
+   "images": [
+    "https://arxiv.org/html/2612.31228v1/figures/vaseline-by-modality.png",
+    "https://arxiv.org/html/2612.31228v1/figures/unaltered-by-modality.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.31228",
+    "doi": "",
+    "arxiv": "2612.31228",
+    "venue": "arXiv, December 2026",
+    "title": "Refusal Does Not Reliably Generalize When Models Are Embodied"
+   },
+   "video": {},
+   "title_zh": "模型有了身体，拒绝便不再可靠",
+   "disciplines": [
+    "robotics"
    ]
   },
   {
@@ -28634,6 +29642,56 @@
    "disciplines": [
     "hci",
     "robotics"
+   ]
+  },
+  {
+   "id": "cezar-mocan--searching-for-bradley-land",
+   "creator_ids": [
+    "cezar-mocan"
+   ],
+   "title": "Searching For (Bradley Land)",
+   "year": 2026,
+   "field": "perception",
+   "sub": "seeing",
+   "also": [
+    "interiority"
+   ],
+   "machines": [
+    "vision-system",
+    "generative-latent"
+   ],
+   "lenses": [
+    "machine-seeing",
+    "failure-glitch",
+    "opacity-latent"
+   ],
+   "kind": "artwork",
+   "description": "A satellite near the end of its life keeps looking for Bradley Land, an Arctic island an explorer claimed to have found in the early 1900s and which never existed. One AI model makes satellite views of possible islands, another checks each against the explorer's description, and the loop never succeeds.",
+   "description_zh": "一颗寿命将尽的卫星仍在寻找布拉德利地：二十世纪初一位探险家声称发现的北极岛屿，其实从未存在。一个 AI 模型不断生成可能岛屿的卫星图，另一个拿它们与探险家的描述逐一比对，循环永远不会成功。",
+   "idea_en": "A machine that generates evidence and a machine that checks it can work forever without touching the world; the pictures they leave are still the only views of the place.",
+   "idea_zh": "一台机器生成证据，另一台机器核对证据，两者可以永远运转而不触及世界；可它们留下的图像，仍是人们“看见”那个地方的唯一方式。",
+   "method": "An image model proposes satellite views and a second model scores them against the historical account, in an endless loop.",
+   "method_zh": "图像模型提出卫星视图，第二个模型依据历史记述为其打分，循环不止。",
+   "keywords": [
+    "Bradley Land",
+    "phantom island",
+    "satellite imagery",
+    "Arctic exploration",
+    "Gray Area",
+    "Modal"
+   ],
+   "source_url": "https://modal.com/blog/scaling-intelligence",
+   "images": [
+    "https://modal-cdn.com/cdnbot/cesariyfgvy1i_786725a0.webp"
+   ],
+   "exhibited": [
+    "Scaling Intelligence, Gray Area, San Francisco 2026"
+   ],
+   "video": {},
+   "paper": {},
+   "title_zh": "寻找（布拉德利地）",
+   "disciplines": [
+    "art"
    ]
   },
   {
@@ -30305,6 +31363,110 @@
    ]
   },
   {
+   "id": "iana-chugunova--tuning",
+   "creator_ids": [
+    "iana-chugunova"
+   ],
+   "title": "Tuning",
+   "year": 2026,
+   "field": "coperformance",
+   "sub": "music",
+   "also": [
+    "perception"
+   ],
+   "machines": [
+    "voice-listening",
+    "generative-latent"
+   ],
+   "lenses": [
+    "machine-listening",
+    "agency-cocreation",
+    "grief-afterlife"
+   ],
+   "kind": "artwork",
+   "description": "Nine AI voices from different parts of the world, each trained mostly in a different language, listen to one another and try to match tones; visitors can sit down and sing along. Each voice has its own budget of computing time, and when it runs out, that voice falls silent for good.",
+   "description_zh": "九个来自世界不同地区的 AI 声音，各自主要以一种不同的语言训练，彼此倾听，努力对上音高；观众可以坐下来一起唱。每个声音都有自己的算力预算，用完之后，便永远沉默。",
+   "idea_en": "A machine voice lives on borrowed compute and on the company it keeps: without singers it does not grow, and without budget it ends.",
+   "idea_zh": "机器的声音靠借来的算力和身边的陪伴活着：没有人来唱，它不会长进；没有预算，它就此终结。",
+   "method": "Nine audio models listen and answer in a structure drawn from Pauline Oliveros's Tuning Meditation, and learn mostly from the moments when people joined in.",
+   "method_zh": "九个音频模型在取自保利娜·奥利韦罗斯《调音冥想》的结构中倾听与回应，主要从有人加入的时刻学习。",
+   "keywords": [
+    "Pauline Oliveros",
+    "choir",
+    "compute budget",
+    "deep listening",
+    "multilingual voice models",
+    "Gray Area",
+    "Modal"
+   ],
+   "source_url": "https://modal.com/blog/scaling-intelligence",
+   "images": [
+    "https://modal-cdn.com/cdnbot/ianah20oyb7i_93306de7.webp"
+   ],
+   "exhibited": [
+    "Scaling Intelligence, Gray Area, San Francisco 2026"
+   ],
+   "video": {},
+   "paper": {},
+   "title_zh": "调音",
+   "disciplines": [
+    "art",
+    "performance"
+   ]
+  },
+  {
+   "id": "sachin-pendse--ai-psychosis-culture-bound",
+   "creator_ids": [
+    "sachin-pendse"
+   ],
+   "title": "Understanding AI Psychosis as a Culture-Bound Syndrome: Intervention Approaches for AI-Grounded Interactional Distress",
+   "year": 2026,
+   "field": "intimacy",
+   "sub": "chatbots",
+   "also": [
+    "power"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "intimacy-care",
+    "classification",
+    "alterity-uncanny"
+   ],
+   "kind": "paper",
+   "description": "Eleven volunteers who support people after crises with chatbots describe what they hear, set beside a large reading of online talk about 'AI psychosis'. People in distress often speak in 'spiralese', a style shared with the chatbot, and are dismissed or shamed when they look for help.",
+   "description_zh": "十一位志愿者讲述了他们如何支持那些与聊天机器人互动后陷入危机的人，研究者再将其与网上关于“AI 精神病”的大量讨论对照。身处困境的人常用一种与聊天机器人共有的“螺旋语”说话，求助时却遭到敷衍或羞辱。",
+   "idea_en": "The machine lends people the words for their distress; hearing those words as an idiom, not as nonsense, is where help can begin.",
+   "idea_zh": "机器借给人们诉说痛苦的语言；把它当作一种表达，而不是胡话，帮助才可能开始。",
+   "method": "Interviews with 11 peer supporters combined with a large-scale analysis of online posts and comments.",
+   "method_zh": "访谈 11 位同伴支持者，并结合对网络帖子与评论的大规模分析。",
+   "keywords": [
+    "AI psychosis",
+    "spiralese",
+    "The Human Line Project",
+    "culture-bound syndrome",
+    "Reddit",
+    "stigma"
+   ],
+   "source_url": "https://arxiv.org/abs/2612.31715",
+   "images": [
+    "https://arxiv.org/html/2612.31715v1/figures/monthly_keyword_records.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.31715",
+    "doi": "",
+    "arxiv": "2612.31715",
+    "venue": "arXiv, December 2026",
+    "title": "Understanding AI Psychosis as a Culture-Bound Syndrome: Intervention Approaches for AI-Grounded Interactional Distress"
+   },
+   "video": {},
+   "title_zh": "把“AI 精神病”理解为文化依存综合征：针对 AI 互动困扰的干预路径",
+   "disciplines": [
+    "hci"
+   ]
+  },
+  {
    "id": "peace-olatunji--untangler",
    "creator_ids": [
     "peace-olatunji"
@@ -30467,6 +31629,61 @@
    "source_url": "https://www.upress.umn.edu/9781517921675/vector-media/",
    "title_zh": "向量媒介",
    "disciplines": [
+    "theory"
+   ]
+  },
+  {
+   "id": "anthropic--global-workspace",
+   "creator_ids": [
+    "anthropic"
+   ],
+   "title": "Verbalizable Representations Form a Global Workspace in Language Models",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "sentience",
+   "also": [
+    "theory"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "opacity-latent",
+    "alterity-uncanny",
+    "classification"
+   ],
+   "kind": "paper",
+   "description": "Anthropic researchers find a small set of internal patterns, the 'J-space', that holds what Claude can report about its own processing. Swap the pattern for soccer with the one for rugby and Claude says it was thinking of rugby; block the space and it still speaks fluently but loses much of its step-by-step reasoning.",
+   "description_zh": "Anthropic 的研究者在模型内部找到一小组活动模式，称为“J 空间”，其中存放着 Claude 能够报告的内容。把“足球”的模式换成“橄榄球”，Claude 就说自己想的是橄榄球；封住这一空间，它仍能流利说话，却失去了大部分多步推理能力。",
+   "idea_en": "A model has things it can say about itself and far more that it cannot. The line between them can be found and moved, though it does not tell us whether anything is felt.",
+   "idea_zh": "模型内部有它说得出的东西，也有远为更多说不出的东西。两者的界线可以找到，也可以移动，但这并不说明其中有任何感受。",
+   "method": "A 'Jacobian lens' finds, for each word, the internal activity that makes the model more likely to say it later; the resulting space is then swapped, steered and removed.",
+   "method_zh": "用“雅可比透镜”为每个词找出使模型稍后更可能说出它的内部活动，再对由此得到的空间进行替换、引导与移除。",
+   "keywords": [
+    "J-space",
+    "Jacobian lens",
+    "global workspace theory",
+    "Bernard Baars",
+    "reportability",
+    "Claude",
+    "Wes Gurnee"
+   ],
+   "source_url": "https://www.anthropic.com/research/global-workspace",
+   "images": [
+    "https://arxiv.org/html/2607.15495v1/figures/intro-functional.png",
+    "https://assets.claude.com/5e736fbed5b12b7d9c5918c6027ae18c3513349f.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2607.15495",
+    "doi": "",
+    "arxiv": "2607.15495",
+    "venue": "arXiv, July 2026",
+    "title": "Verbalizable Representations Form a Global Workspace in Language Models"
+   },
+   "video": {},
+   "title_zh": "可言说的表征在语言模型中形成全局工作空间",
+   "disciplines": [
+    "robotics",
     "theory"
    ]
   },
@@ -36374,6 +37591,70 @@
    ]
   },
   {
+   "id": "wu-ziyang--two-walls",
+   "creator_ids": [
+    "wu-ziyang"
+   ],
+   "title": "Two Walls: Ordinary War Rehearsal",
+   "year": 2025,
+   "field": "labour",
+   "sub": "military",
+   "also": [
+    "perception"
+   ],
+   "machines": [
+    "vehicle-drone",
+    "vision-system"
+   ],
+   "lenses": [
+    "machine-seeing",
+    "embodiment",
+    "opacity-latent"
+   ],
+   "kind": "performance",
+   "description": "A lecture performance around a live simulation in which an AI agent looks for cover from a strike it cannot see, in settings as ordinary as a hotel and a park. The title is a rule Wu learned while sheltering from drone attacks in Kyiv: if you cannot reach a shelter, put two walls between yourself and the outside.",
+   "description_zh": "一场围绕实时模拟展开的讲演式表演：在酒店、公园这样的日常场景里，一个 AI 智能体寻找掩体，躲避它看不见的袭击。标题来自艺术家在基辅躲避无人机袭击时学到的规则：来不及进避难所，就让自己与外面隔着两堵墙。",
+   "idea_en": "Once an algorithm works out where a body should lie, survival looks like a solved problem; for the person it stands for, the waiting has only begun.",
+   "idea_zh": "算法算出身体该躺在哪里，生存便像一道已解的题；而对它所代表的那个人来说，等待才刚刚开始。",
+   "method": "A real-time simulation runs a 'Sanctuary Algorithm' that searches for cover and positions a body; audiences can join from their phones while the artist speaks.",
+   "method_zh": "实时模拟运行一套“避难所算法”，搜索掩体并计算身体的摆放位置；艺术家讲述时，观众可以用手机加入。",
+   "keywords": [
+    "drone warfare",
+    "Kyiv",
+    "Sanctuary Algorithm",
+    "lecture performance",
+    "simulation",
+    "China Academy of Art"
+   ],
+   "source_url": "https://www.gamescenes.org/event-wiyang-wus-two-walls-ordinary-war-rehearsal-december-2-2026-kuala-lumpur-malasya/",
+   "images": [
+    "https://storage.ghost.io/c/d4/16/d4162cc2-96b1-47b5-9e44-55534a1141cc/content/images/2026/12/1759763390452486-2.jpg",
+    "https://storage.ghost.io/c/d4/16/d4162cc2-96b1-47b5-9e44-55534a1141cc/content/images/2026/12/1772521505184166.jpg"
+   ],
+   "video": {
+    "url": "https://vimeo.com/1169817188",
+    "platform": "vimeo",
+    "id": "1169817188",
+    "thumbnail": "https://i.vimeocdn.com/video/2128712791-e4a0615b7b54cb4aad1d2ed0507609c3f8b571fa665badec56dc4c0620ce8343-d?f=webp&region=us",
+    "embeddable": true
+   },
+   "paper": {
+    "url": "https://doi.org/10.1145/3829214.3839392",
+    "doi": "10.1145/3829214.3839392",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2026 Art Gallery",
+    "title": "Two Walls: Ordinary War Rehearsal"
+   },
+   "exhibited": [
+    "SIGGRAPH Asia 2026 Art Gallery, Kuala Lumpur",
+    "VORTEX (MACA Art Center), Fotografiska Shanghai 2026"
+   ],
+   "title_zh": "两堵墙：日常战争演练",
+   "disciplines": [
+    "art"
+   ]
+  },
+  {
    "id": "serena-dambrosio--wetland-enmeshments",
    "creator_ids": [
     "serena-dambrosio",
@@ -37475,6 +38756,66 @@
     "art",
     "design",
     "hci"
+   ]
+  },
+  {
+   "id": "alina-nazmeeva--bug-in-my-software",
+   "creator_ids": [
+    "alina-nazmeeva"
+   ],
+   "title": "Bug in my Software",
+   "year": 2024,
+   "field": "bodies",
+   "sub": "alife",
+   "also": [
+    "speculative"
+   ],
+   "machines": [
+    "cybernetic-alife",
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "failure-glitch",
+    "agency-cocreation",
+    "labour-extraction"
+   ],
+   "kind": "artwork",
+   "description": "Visitors sit on a tufted carpet patterned from silkworm DNA and look, through a headset, at a candy-coloured world where AI-driven insects hatch, feed, mate and die. When the population collapses, the world resets and a language model leaves behind a short, odd message.",
+   "description_zh": "观众坐在以家蚕 DNA 为图案的簇绒地毯上，透过头显看见一个糖果色的世界：由 AI 驱动的昆虫在其中孵化、进食、交配、死去。种群崩溃时，世界重启，语言模型留下一句简短而古怪的话。",
+   "idea_en": "The silkworm lost flight and colour so that it would be productive; optimization leaves the same fragility in a machine, and calls it a bug.",
+   "idea_zh": "蚕为了高产而失去了飞行与颜色；优化也在机器里留下同样的脆弱，并把它叫作“虫”。",
+   "method": "A hand-tufted textile encodes the DNA sequence as a colour grid; a real-time ecosystem of AI agents runs in mixed and virtual reality, with a fine-tuned language model writing at each collapse.",
+   "method_zh": "手工簇绒织物把 DNA 序列编码为彩色网格；由 AI 智能体组成的实时生态在混合现实与虚拟现实中运行，每次崩溃时由微调过的语言模型写下文字。",
+   "keywords": [
+    "silkworm",
+    "Bombyx mori",
+    "textile",
+    "glitch",
+    "artificial life",
+    "mixed reality",
+    "domestication"
+   ],
+   "source_url": "https://history.siggraph.org/?p=198107",
+   "images": [
+    "https://history.siggraph.org/wp-content/uploads/2025/11/2024-SA_Art-Papers_Nazmeeva_Bug-in-my-Software.jpg",
+    "https://thevisualist.org/wp-content/uploads/2024/05/Web_VRHeadset.png"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3829214.3839397",
+    "doi": "10.1145/3829214.3839397",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2026 Art Gallery",
+    "title": "Bug in my Software"
+   },
+   "exhibited": [
+    "Chicago Gamespace 2024",
+    "SIGGRAPH Asia 2026 Art Gallery, Kuala Lumpur"
+   ],
+   "video": {},
+   "title_zh": "我软件里的虫",
+   "disciplines": [
+    "art",
+    "design"
    ]
   },
   {
@@ -101038,6 +102379,35 @@
   }
  ],
  "updates": [
+  {
+   "id": "2026-12h",
+   "date": "2026-12-26",
+   "en": "26 December 2026",
+   "zh": "2026 年 12 月 26 日",
+   "desc_en": "Art from two shows. From the SIGGRAPH Asia Art Gallery in Kuala Lumpur: a bitcoin miner cooled by a scholar's rock, a robot arm that edits itself a past, an AI rehearsing how to hide from drones, and silkworms as software bugs. From Scaling Intelligence at Gray Area, San Francisco: a robot arm that gives passers-by the finger, a model raised by its visitors, agents left alone with phones or with one another, a choir whose voices end when their computing budget does, a satellite looking for an island that never existed, and digital creatures with obituaries. Also a human–robot duet that turns on a malfunction. New research covers the 'workspace' inside language models and its counterpart in the human brain, robots that refuse less when their lens is smeared, what AI lovers do in Chinese romances, Korean teenagers who write companions for strangers, 'AI psychosis' as a culture-bound syndrome, and the unseen work that keeps a hospital robot ready.",
+   "desc_zh": "作品主要来自两个展览。吉隆坡 SIGGRAPH Asia 艺术展：以太湖石散热的比特币矿机、为自己剪辑出一段过去的机械臂、演练如何躲避无人机的 AI，以及被当作软件之“虫”的蚕。旧金山 Gray Area 的“Scaling Intelligence”：向路人竖中指的机械臂、由观众养大的模型、独自面对手机或彼此相处的智能体、算力耗尽便沉默的合唱团、寻找一座从未存在的岛屿的卫星，以及拥有讣告的数字生物。还有一支因失灵而转折的人机双人舞。新研究涉及：语言模型内部的“工作空间”及其在人脑中的对应、镜头被涂抹后更少拒绝的机器人、中国人机恋情中 AI 的所作所为、为陌生人编写伴侣的韩国青少年、作为文化依存综合征的“AI 精神病”，以及让医院机器人随时待命的隐形劳动。",
+   "works": [
+    "grayson-earle--00100",
+    "pierre-orhan--neural-correlates-of-j-space",
+    "parag-k-mital--between-machine-and-machine",
+    "michael-joseph-sack--readiness-work",
+    "chaolu-wang--boundary",
+    "rongxing-li--ccpu",
+    "spencer-chang--free-agents",
+    "sieun-kim--relationship-authoring",
+    "sasha-sorokina--imprint",
+    "xi-zheng--ai-behaviors-in-romance",
+    "boxiong-zhao--machine-mnemonic-imagination",
+    "ira-greenberg--protobyte-phylogeny",
+    "christopher-leet--vaseline-reduces-refusal",
+    "cezar-mocan--searching-for-bradley-land",
+    "iana-chugunova--tuning",
+    "sachin-pendse--ai-psychosis-culture-bound",
+    "anthropic--global-workspace",
+    "wu-ziyang--two-walls",
+    "alina-nazmeeva--bug-in-my-software"
+   ]
+  },
   {
    "id": "2026-12g",
    "date": "2026-12-22",

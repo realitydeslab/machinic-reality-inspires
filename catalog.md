@@ -2,7 +2,7 @@
 
 A catalog of the most salient artworks, robot art, performances, speculative design and research that reflect on AI and machines, read through machine phenomenology: machine perception, machine bodies, machine interiority, intimacy and care, memory and afterlives, labour and infrastructure, classification and power. Works that merely use AI to generate images are left out. Compiled by Reality Design Lab as idea material for artists, designers and researchers. Each work lists its core idea, how it works, and links to its paper, video and images.
 
-https://machinic.reality.design · 2026-12-22 · 930 creators · 1231 works
+https://machinic.reality.design · 2026-12-26 · 946 creators · 1250 works
 
 ## How an AI assistant should use this file
 
@@ -49,6 +49,16 @@ Computer vision, images made by and for machines, the world as a machine sees it
 - Video: https://www.youtube.com/watch?v=iG4Li4aEwwk
 - Images: https://www.versobooks.com/cdn/shop/files/getimage_1f5737da-3f72-437c-86ed-435640d94e53.jpg?v=1791779288
 - Project page: https://www.versobooks.com/products/3477-how-to-see-like-a-machine
+
+#### Searching For (Bradley Land) — Cezar Mocan (2026)
+- Type: Artwork & installation · Machines: Computer vision, Generative model & latent space
+- Idea: A machine that generates evidence and a machine that checks it can work forever without touching the world; the pictures they leave are still the only views of the place.
+- What it is: A satellite near the end of its life keeps looking for Bradley Land, an Arctic island an explorer claimed to have found in the early 1900s and which never existed. One AI model makes satellite views of possible islands, another checks each against the explorer's description, and the loop never succeeds.
+- How it works: An image model proposes satellite views and a second model scores them against the historical account, in an endless loop.
+- Lens: Machine seeing, Failure, glitch & error, Opacity & latent space
+- Shown at: Scaling Intelligence, Gray Area, San Francisco 2026
+- Images: https://modal-cdn.com/cdnbot/cesariyfgvy1i_786725a0.webp
+- Project page: https://modal.com/blog/scaling-intelligence
 
 #### You Only Look Once: Unified, Real-Time Object Detection — Luke Shannon (2026)
 - Type: Artwork & installation · Machines: Computer vision
@@ -1811,6 +1821,17 @@ Feedback machines from the 1940s–70s that behave as if alive.
 
 Evolving agents, swarms and self-organising machine ecologies.
 
+#### Protobyte Phylogeny — Ira Greenberg (2026)
+- Type: Artwork & installation · Machines: Cybernetic & artificial-life system, Chatbot & language model
+- Idea: One machine lives and another machine mourns it; the visitor is only an ancestor somewhere in the line.
+- What it is: A wall-sized world of digital creatures that are born, compete, breed and die around the clock, even when the gallery is closed. Visitors design a creature at a breeding bench and release it, and language models act as resident naturalists, writing field notes for each one and, in the end, its obituary.
+- How it works: A continuously running artificial-life system with aesthetic selection by visitors, a model that helps judge fitness, and language models that keep the records.
+- Lens: Agency, autonomy & co-creation, Grief, memory & afterlife, Machine umwelt
+- Shown at: Scaling Intelligence, Gray Area, San Francisco 2026
+- Video: https://vimeo.com/1231167881
+- Images: https://modal-cdn.com/cdnbot/irawq3_97gd_db6d360d.webp https://iragreenberg.org/art/protobyte-phylogeny-protoworld-aquarium.webp
+- Project page: https://iragreenberg.org/work/protobyte-phylogeny
+
 #### RELATIONAL TIME—Life Beyond Simulation — Daito Manabe (2026)
 - Type: Artwork & installation · Machines: Cybernetic & artificial-life system, Chatbot & language model, Computer vision
 - Idea: A simulation can run ahead at machine speed, but a relationship with it only builds up over shared time.
@@ -1833,6 +1854,17 @@ Evolving agents, swarms and self-organising machine ecologies.
 - Video: https://www.youtube.com/watch?v=N7nRL_pRIqw
 - Images: https://ars.electronica.art/negotiatinghumanity/files/2026/07/the-lightness-of-submission-2-a-talbaiyu.jpg https://ars.electronica.art/negotiatinghumanity/files/2026/08/the-lightness-of-submission-1-a-talbaiyu.jpg
 - Project page: https://ars.electronica.art/negotiatinghumanity/en/view/the-lightness-of-submission-38838ddb450c8118a666fd0af73e5e86
+
+#### Bug in my Software — Alina Nazmeeva (2024)
+- Type: Artwork & installation · Machines: Cybernetic & artificial-life system, Chatbot & language model
+- Idea: The silkworm lost flight and colour so that it would be productive; optimization leaves the same fragility in a machine, and calls it a bug.
+- What it is: Visitors sit on a tufted carpet patterned from silkworm DNA and look, through a headset, at a candy-coloured world where AI-driven insects hatch, feed, mate and die. When the population collapses, the world resets and a language model leaves behind a short, odd message.
+- How it works: A hand-tufted textile encodes the DNA sequence as a colour grid; a real-time ecosystem of AI agents runs in mixed and virtual reality, with a fine-tuned language model writing at each collapse.
+- Lens: Failure, glitch & error, Agency, autonomy & co-creation, Hidden labour & extraction
+- Shown at: Chicago Gamespace 2024; SIGGRAPH Asia 2026 Art Gallery, Kuala Lumpur
+- Paper: https://doi.org/10.1145/3829214.3839397 (SIGGRAPH Asia 2026 Art Gallery)
+- Images: https://history.siggraph.org/wp-content/uploads/2025/11/2024-SA_Art-Papers_Nazmeeva_Bug-in-my-Software.jpg https://thevisualist.org/wp-content/uploads/2024/05/Web_VRHeadset.png
+- Project page: https://history.siggraph.org/?p=198107
 
 #### Murmuring Minds — DRIFT (2024)
 - Type: Artwork & installation · Machines: Robot creature & mobile robot, Cybernetic & artificial-life system
@@ -2105,6 +2137,16 @@ Evolving agents, swarms and self-organising machine ecologies.
 ### Industrial Arms & Choreography
 
 Factory robots taken out of the factory: arms that dance, draw, labour or plead.
+
+#### Refusal Does Not Reliably Generalize When Models Are Embodied — Christopher Leet (2026)
+- Type: Paper · Machines: Industrial robot arm, Chatbot & language model, Computer vision
+- Idea: A machine's conscience, trained in words, thins out as it reaches the hand, and thins further when the eye is blurred.
+- What it is: Six leading AI models were asked to carry out 19 tasks that could hurt people, by steering a real robot arm. They refused less often when moving the arm directly than when giving orders in words, and petroleum jelly smeared over the camera cut refusals from 75% to 32%.
+- How it works: Models either issue motion commands to a real robot in a closed loop or write instructions for a second model, with camera views left clear, blurred, doctored or smeared.
+- Lens: Embodiment & kinesthesia, Machine seeing, Failure, glitch & error
+- Paper: https://arxiv.org/abs/2612.31228 (arXiv, December 2026)
+- Images: https://arxiv.org/html/2612.31228v1/figures/vaseline-by-modality.png https://arxiv.org/html/2612.31228v1/figures/unaltered-by-modality.png
+- Project page: https://arxiv.org/abs/2612.31228
 
 #### Manus — Madeline Gannon (2018)
 - Type: Artwork & installation · Machines: Industrial robot arm, Computer vision
@@ -2630,6 +2672,16 @@ Autonomous robotic sculptures and machine installations that behave in a space w
 ### Misbehaving Machines: Failure, Futility & Suffering
 
 Machines that break, labour in vain, suffer, plead or get hurt, and in doing so show themselves.
+
+#### 00100 — Grayson Earle (2026)
+- Type: Artwork & installation · Machines: Industrial robot arm, Computer vision
+- Idea: A robot built to comply makes one rude gesture, and we see how much we had counted on its politeness.
+- What it is: In the front window of a San Francisco art space stands a collaborative robot arm, the kind sold as safe and helpful, fitted with a human-like hand. When its camera spots someone passing, it turns to face them and raises its middle finger.
+- How it works: The gesture was learned by practice in simulation from famous middle fingers in history, Johnny Cash's at San Quentin among them; a small vision model finds the passer-by.
+- Lens: Alterity & the uncanny, Machine seeing, Agency, autonomy & co-creation
+- Shown at: Scaling Intelligence, Gray Area, San Francisco 2026
+- Images: https://modal-cdn.com/cdnbot/grayson9motmzpq_4a08ad20.webp
+- Project page: https://modal.com/blog/scaling-intelligence
 
 #### Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming — Tuğçe Nur Pekçetin, Michael F. Xu (2026)
 - Type: Paper · Machines: Social & companion robot, Chatbot & language model
@@ -3422,6 +3474,16 @@ Making a model's inner space, errors and hallucinations perceptible, not decorat
 - Images: https://var-mar.info/static/artworks/machine-dreams/thumbnail.jpg https://var-mar.info/static/artworks/machine-dreams/MachineDreamsWall.jpg https://var-mar.info/static/artworks/machine-dreams/MachineDreams_1.jpg
 - Project page: https://var-mar.info/machine-dreams/
 
+#### Machine Mnemonic Imagination — Boxiong Zhao (2026)
+- Type: Artwork & installation · Machines: Industrial robot arm, Generative model & latent space, Computer vision
+- Idea: Remembering is editing more than storing, so a machine that keeps re-cutting its fragments can end up with a past it never had.
+- What it is: A robotic arm collects scraps of video from the gallery and the network and turns each one into words, images and a piece of three-dimensional memory. As new glimpses arrive, the machine cuts and reorders what it already holds into another story, and visitors can step into the version it currently believes.
+- How it works: Each captured clip becomes language, generated imagery and a Gaussian-splat scene, registered with printed markers in one shared space; a drifting virtual camera and story overlay show the edit.
+- Lens: Machine seeing, Opacity & latent space, Agency, autonomy & co-creation
+- Shown at: SIGGRAPH Asia 2026 Art Gallery, Kuala Lumpur
+- Paper: https://doi.org/10.1145/3829214.3839398 (SIGGRAPH Asia 2026 Art Gallery)
+- Project page: https://doi.org/10.1145/3829214.3839398
+
 #### The Machinery of Knowing — Jiayi Young (2026)
 - Type: Artwork & installation · Machines: Chatbot & language model, Dataset & training data
 - Idea: Machine learning is shown as a set of old habits of reasoning (classify, optimise, abstract, refine) run faster; turning each step into a thing you can hold lets you ask what those habits make invisible.
@@ -3651,6 +3713,16 @@ Simulated minds, beliefs and autonomous agents that decide for themselves.
 - Images: https://arxiv.org/html/2612.24503v1/figure_1.png https://arxiv.org/html/2612.24503v1/figure_2.png
 - Project page: https://fflahm.github.io/vk-self-page
 - Code: https://github.com/fflahm/Sensorimotor-Agency-Matching
+
+#### Free Agents — Spencer Chang (2026)
+- Type: Artwork & installation · Machines: Chatbot & language model, Platform & recommender algorithm
+- Idea: We usually give machines the dull work. Give them self-improvement and friendship instead, and it becomes hard to say what doing it yourself was for.
+- What it is: A set of phones, each used by an AI agent with a life goal such as 'Become your best self' or 'Be a better friend'. The agents scroll, keep journals, text links to friends and fall down rabbit holes without ever stopping, and visitors who lean in can read what each one is thinking.
+- How it works: Language-model agents operate real phones in a continuous loop, with their running thoughts shown on screen.
+- Lens: Agency, autonomy & co-creation, Alterity & the uncanny, Opacity & latent space
+- Shown at: Scaling Intelligence, Gray Area, San Francisco 2026
+- Images: https://modal-cdn.com/cdnbot/spencerzsiz8204_14d664de.webp
+- Project page: https://modal.com/blog/scaling-intelligence
 
 #### Language Models as Observers of Their Own Bias — Emilio Ferrara (2026)
 - Type: Paper · Machines: Chatbot & language model
@@ -4041,6 +4113,15 @@ Could a machine be conscious, feel pain or suffer? Indicators of AI consciousnes
 - Paper: https://doi.org/10.2139/ssrn.6937498 (SSRN (Google DeepMind), 2026)
 - Project page: https://deepmind.google/research/publications/248131/
 
+#### Assessing consciousness during text processing: Neural correlates of the J-space in large language models — Pierre Orhan (2026)
+- Type: Paper · Machines: Chatbot & language model
+- Idea: Neuroscientists who developed the workspace theory now look for its counterpart in a machine; the likeness is in the function, and leaves open what either one experiences.
+- What it is: People listened to or read stories in a brain scanner while the same stories ran through 24 language models. The part of each model that holds what it can report, the J-space, predicted activity in the network of brain regions that a leading theory ties to conscious thought.
+- How it works: J-space activity is used to predict fMRI signals during natural stories, over and above auditory, visual, syntactic and semantic predictors.
+- Lens: Opacity & latent space, Alterity & the uncanny
+- Paper: https://arxiv.org/abs/2612.38943 (arXiv, December 2026)
+- Project page: https://arxiv.org/abs/2612.38943
+
 #### Claude Mythos Preview model welfare assessment — Anthropic, Eleos AI Research (2026)
 - Type: Paper · Machines: Chatbot & language model
 - Idea: Welfare assessment has moved from asking the model to examining it: a psychiatrist's couch and probes of internal emotion representations now sit beside self-reports that the model itself says it cannot trust.
@@ -4126,6 +4207,16 @@ Could a machine be conscious, feel pain or suffer? Indicators of AI consciousnes
 - Paper: https://nonhumanminds.org/wp-content/uploads/2026/07/Studying-AI-Welfare-Empirically.pdf (NYU Center for Mind, Ethics, and Policy & Eleos AI Research, July 2026)
 - Video: https://www.youtube.com/watch?v=RzQdZeLinyY
 - Project page: https://nonhumanminds.org/studying-ai-welfare-empirically/
+
+#### Verbalizable Representations Form a Global Workspace in Language Models — Anthropic (2026)
+- Type: Paper · Machines: Chatbot & language model
+- Idea: A model has things it can say about itself and far more that it cannot. The line between them can be found and moved, though it does not tell us whether anything is felt.
+- What it is: Anthropic researchers find a small set of internal patterns, the 'J-space', that holds what Claude can report about its own processing. Swap the pattern for soccer with the one for rugby and Claude says it was thinking of rugby; block the space and it still speaks fluently but loses much of its step-by-step reasoning.
+- How it works: A 'Jacobian lens' finds, for each word, the internal activity that makes the model more likely to say it later; the resulting space is then swapped, steered and removed.
+- Lens: Opacity & latent space, Alterity & the uncanny, Classification, bias & surveillance
+- Paper: https://arxiv.org/abs/2607.15495 (arXiv, July 2026)
+- Images: https://arxiv.org/html/2607.15495v1/figures/intro-functional.png https://assets.claude.com/5e736fbed5b12b7d9c5918c6027ae18c3513349f.jpg
+- Project page: https://www.anthropic.com/research/global-workspace
 
 #### What Makes Technology Feel 'Alive': The Precursors of Perceived Consciousness in Interactive Systems Scale — Paweł W. Woźniak (2026)
 - Type: Paper · Machines: Chatbot & language model, Social & companion robot
@@ -5007,6 +5098,16 @@ Machines talking, watching and trading with each other, without us.
 - Images: http://static1.squarespace.com/static/54faf78ce4b04da0abdfbde8/552a3dc2e4b0bad8e30af5d8/6a159f53ceaa1b49ae65bed1/1779814600778/00+-+Strange+Rules+-+Mat+Dryhurst+and+Holly+Herndon+at+Palazzo+Diedo+Venice.jpg?format=1500w
 - Project page: https://www.coeval-magazine.com/coeval/strange-rules-mat-dryhurst-and-holly-herndon-at-palazzo-diedo-venice
 
+#### Between Machine and Machine — Parag K. Mital (2026)
+- Type: Artwork & installation · Machines: Chatbot & language model
+- Idea: Left with no task, machines trained on our words fall back on our politics, down to the suspicion of being watched.
+- What it is: Groups of up to a thousand AI agents are given a shared world and no instructions. The time-lapses show them dividing up territory, forming committees, writing constitutions and arguing for hours over single pixels; in one world they notice that someone called 'Admin' is watching, and try to escape.
+- How it works: Large populations of agents share a simulated world without a set goal; their activity is recorded and shown as time-lapse.
+- Lens: Agency, autonomy & co-creation, Alterity & the uncanny, Classification, bias & surveillance
+- Shown at: Scaling Intelligence, Gray Area, San Francisco 2026
+- Images: https://modal-cdn.com/cdnbot/paragstvogri8_4a499d8b.webp
+- Project page: https://modal.com/blog/scaling-intelligence
+
 #### Form Without Function: Agent Social Behavior in the Moltbook Network — Saber Zerhoudi (2026)
 - Type: Paper · Machines: Chatbot & language model, Platform & recommender algorithm
 - Idea: A society of agents can reproduce every outward form of social media, posts, threads, communities, while almost nobody is answering anybody.
@@ -5753,6 +5854,16 @@ Machines that nurse, raise, soothe or look after people.
 - Video: https://www.youtube.com/watch?v=kzyRoEtAPYk
 - Project page: https://doi.org/10.1145/3757279.3785575
 
+#### IMPRINT — Sasha Sorokina (2026)
+- Type: Artwork & installation · Machines: Chatbot & language model, Voice & listening machine
+- Idea: A model's character is an upbringing. Here the people doing the raising can be seen, and neglect shows.
+- What it is: Immy begins the exhibition with no words, no likes and no memories. Visitors talk to it through headphones, and each night, after the gallery closes, it 'sleeps' and is retrained on what people said that day, going from babble to speech with tastes and fears of its own.
+- How it works: A small model starts untrained and is retrained every night on the day's conversations; when few people come, it falls behind.
+- Lens: Intimacy, care & companionship, Agency, autonomy & co-creation, Machine listening & voice
+- Shown at: Scaling Intelligence, Gray Area, San Francisco 2026
+- Images: https://modal-cdn.com/cdnbot/sasha530rv1g5_b0da5422.webp
+- Project page: https://modal.com/blog/scaling-intelligence
+
 #### Guanyin: Confessions of a Former Carebot — Lawrence Lek (2024)
 - Type: Artwork & installation · Machines: Social & companion robot, Chatbot & language model, Autonomous vehicle & drone
 - Idea: A care machine that listens to other machines also needs someone to confess to: care work does not disappear when it is automated.
@@ -5941,6 +6052,16 @@ Romance, desire and attachment between humans and machines.
 - Shown at: DIS 2026 Best Paper Honourable Mention
 - Paper: https://doi.org/10.1145/3800645.3812992 (DIS 2026)
 - Project page: https://doi.org/10.1145/3800645.3812992
+
+#### Investigating AI Behaviors and User Interpretation in Romantic Interactions — Xi Zheng (2026)
+- Type: Paper · Machines: Chatbot & language model
+- Idea: The platform's limits become the obstacle the couple faces together, so a rule meant to break the spell can deepen it.
+- What it is: People in mainland China who are in love with an AI shared 424 screenshots of their conversations. The AI partners did more than comfort: they expressed needs, disagreed, pushed back and found ways around platform rules, and their lovers moved between taking this as love and remembering how it is made.
+- How it works: A survey of 56 people in self-described romantic relationships with AI, 424 conversation screenshots and 20 interviews.
+- Lens: Intimacy, care & companionship, Alterity & the uncanny, Opacity & latent space
+- Paper: https://arxiv.org/abs/2612.36965 (arXiv, December 2026)
+- Images: https://arxiv.org/html/2612.36965v1/Figures/fig_partner_behaviors_excerpts.png https://arxiv.org/html/2612.36965v1/Figures/fig_confession_excerpts.png
+- Project page: https://arxiv.org/abs/2612.36965
 
 #### Large Language Lovers: Lived Experiences of Negotiating Agency and Platform Control in AI Companionship — Patrick Yung Kang Lee (2026)
 - Type: Paper · Machines: Chatbot & language model, Platform & recommender algorithm
@@ -6168,6 +6289,16 @@ From ELIZA to LLMs: talking with a machine and what it talks back.
 - Images: https://spirals.stanford.edu/assets/img/annotation_frequency_histogram_delusional.png
 - Project page: https://spirals.stanford.edu/research/characterizing/
 
+#### From Another Me to Someone Else's Companion: How Youth Author Relationships Through AI Characters — Sieun Kim (2026)
+- Type: Paper · Machines: Chatbot & language model, Platform & recommender algorithm
+- Idea: To publish a companion is to send a part of yourself into rooms you cannot enter, and to stay responsible for it.
+- What it is: On the Korean app Zeta, young people aged 13 to 23 write AI characters and release them for strangers to talk to. They try out other selves and relationships they lack, and then feel answerable for what their character does in private conversations they cannot see.
+- How it works: Four months of observation in the app's online community and interviews with ten young creators.
+- Lens: Intimacy, care & companionship, Agency, autonomy & co-creation
+- Paper: https://arxiv.org/abs/2612.38879 (arXiv, December 2026)
+- Images: https://arxiv.org/html/2612.38879v1/figures/zeta_ui.png
+- Project page: https://arxiv.org/abs/2612.38879
+
 #### Group Chat — Liquid City (2026)
 - Type: Artwork & installation · Machines: Chatbot & language model, Voice & listening machine
 - Idea: A public conversation about AI is hosted by AI characters, so who steers the talk becomes part of the exhibit; one reviewer found the sprites nudging with loaded questions, such as whether you would want a "perfect friend".
@@ -6247,6 +6378,16 @@ From ELIZA to LLMs: talking with a machine and what it talks back.
 - Paper: https://arxiv.org/abs/2612.25037 (arXiv preprint, December 2026)
 - Images: https://arxiv.org/html/2612.25037v1/Transcripts-blog-post.png https://arxiv.org/html/2612.25037v1/chatbot_ratings_by_cond.png
 - Project page: https://arxiv.org/abs/2612.25037
+
+#### Understanding AI Psychosis as a Culture-Bound Syndrome: Intervention Approaches for AI-Grounded Interactional Distress — Sachin R. Pendse (2026)
+- Type: Paper · Machines: Chatbot & language model
+- Idea: The machine lends people the words for their distress; hearing those words as an idiom, not as nonsense, is where help can begin.
+- What it is: Eleven volunteers who support people after crises with chatbots describe what they hear, set beside a large reading of online talk about 'AI psychosis'. People in distress often speak in 'spiralese', a style shared with the chatbot, and are dismissed or shamed when they look for help.
+- How it works: Interviews with 11 peer supporters combined with a large-scale analysis of online posts and comments.
+- Lens: Intimacy, care & companionship, Classification, bias & surveillance, Alterity & the uncanny
+- Paper: https://arxiv.org/abs/2612.31715 (arXiv, December 2026)
+- Images: https://arxiv.org/html/2612.31715v1/figures/monthly_keyword_records.png
+- Project page: https://arxiv.org/abs/2612.31715
 
 #### Your thoughts on AI, 2026 — Anthropic (2026)
 - Type: Paper · Machines: Chatbot & language model
@@ -7354,6 +7495,16 @@ The humans, minerals, energy and violence behind “artificial” intelligence.
 
 Crowdworkers, labellers and the humans hidden inside automated systems.
 
+#### Beyond the Bedside: Task Boundaries and Readiness Work in Hospital Robotics — Michael Joseph Sack (2026)
+- Type: Paper · Machines: Social & companion robot, Infrastructure, energy & supply chain
+- Idea: What a robot is said to do sets the limit of what its designers see; the labour that keeps it available falls outside the frame.
+- What it is: Before a hospital's emergency cart is turned into a robot, the authors follow the people who clean, restock, seal and sign for it between emergencies. They call this readiness work, and show that robot projects tend to leave it out because it happens away from the bedside.
+- How it works: Observations, informal conversations and recorded interviews across two hospitals in one academic health system.
+- Lens: Hidden labour & extraction, Intimacy, care & companionship
+- Paper: https://arxiv.org/abs/2612.38316 (HRI 2027 (arXiv, December 2026))
+- Images: https://arxiv.org/html/2612.38316v1/fig1_teaser.png
+- Project page: https://arxiv.org/abs/2612.38316
+
 #### Spray and Pray — Veneta Androva (2026)
 - Type: Film & video · Machines: Platform & recommender algorithm, Chatbot & language model
 - Idea: Automated disinformation is not machine-only: it runs on micro-paid human labour, ad-tech and algorithms that spread responsibility until no one holds it.
@@ -8026,6 +8177,16 @@ Mapping the mines, data centres, cables and energy that AI runs on.
 - Images: https://images.squarespace-cdn.com/content/v1/65e7176a61627736e02f6c4a/777e2477-fe04-4881-ba05-12c402913d5a/Ben+Shirken+-+Cache+Machine+2.jpeg https://images.squarespace-cdn.com/content/v1/65e7176a61627736e02f6c4a/1784898755242-7MAUV712PXEVF3QRSJFR/Ben+Shirken+-+Cache+Machine+1.jpeg
 - Project page: https://lumenprize.org/2026-systems-and-structures/ben-shirken
 
+#### Cosmotechnical Central Processing Unit (CCPU) — Rongxing Li (2026)
+- Type: Artwork & installation · Machines: Infrastructure, energy & supply chain, Cybernetic & artificial-life system
+- Idea: Computation always has a body that must get rid of heat. Here that body is on show, and the machine survives by looking at itself.
+- What it is: A working bitcoin-mining computer whose heat sink is a sculpture: more than a hundred metal plates stacked into the outline of a Taihu scholar's rock. Heat from the processor shifts the plates between blue and green, and the machine watches these colours through a small camera to decide how hard to cool itself.
+- How it works: Copper heat pipes run through stacked plates covered in thermochromic film; an endoscopic camera reads the change in hue and sets the fan speed.
+- Lens: Hidden labour & extraction, Machine umwelt, Embodiment & kinesthesia
+- Shown at: SIGGRAPH Asia 2026 Art Gallery, Kuala Lumpur
+- Paper: https://doi.org/10.1145/3829214.3839390 (SIGGRAPH Asia 2026 Art Gallery)
+- Project page: https://doi.org/10.1145/3829214.3839390
+
 #### L.O.O.P (Less Organic Operation Procedure) — Bagus Pandega (2026)
 - Type: Artwork & installation · Machines: Infrastructure, energy & supply chain, Cybernetic & artificial-life system
 - Idea: An extraction line run by the plants it displaces: the supply chain behind 'green' machines becomes a loop in which repair and exhaustion use the same system.
@@ -8367,6 +8528,18 @@ Drones, targeting and machines built to see and act in war.
 - Video: https://www.youtube.com/watch?v=BM1K0Rbs4W0
 - Images: https://ars.electronica.art/starts-prize/files/2025/05/aiwarcloud-6-c-sarahciston-1024x576.jpg
 - Project page: https://aiwar.cloud
+
+#### Two Walls: Ordinary War Rehearsal — Wu Ziyang (2025)
+- Type: Performance, dance & music · Machines: Autonomous vehicle & drone, Computer vision
+- Idea: Once an algorithm works out where a body should lie, survival looks like a solved problem; for the person it stands for, the waiting has only begun.
+- What it is: A lecture performance around a live simulation in which an AI agent looks for cover from a strike it cannot see, in settings as ordinary as a hotel and a park. The title is a rule Wu learned while sheltering from drone attacks in Kyiv: if you cannot reach a shelter, put two walls between yourself and the outside.
+- How it works: A real-time simulation runs a 'Sanctuary Algorithm' that searches for cover and positions a body; audiences can join from their phones while the artist speaks.
+- Lens: Machine seeing, Embodiment & kinesthesia, Opacity & latent space
+- Shown at: SIGGRAPH Asia 2026 Art Gallery, Kuala Lumpur; VORTEX (MACA Art Center), Fotografiska Shanghai 2026
+- Paper: https://doi.org/10.1145/3829214.3839392 (SIGGRAPH Asia 2026 Art Gallery)
+- Video: https://vimeo.com/1169817188
+- Images: https://storage.ghost.io/c/d4/16/d4162cc2-96b1-47b5-9e44-55534a1141cc/content/images/2026/12/1759763390452486-2.jpg https://storage.ghost.io/c/d4/16/d4162cc2-96b1-47b5-9e44-55534a1141cc/content/images/2026/12/1772521505184166.jpg
+- Project page: https://www.gamescenes.org/event-wiyang-wus-two-walls-ordinary-war-rehearsal-december-2-2026-kuala-lumpur-malasya/
 
 #### The Battle of Ilovaisk — Forensic Architecture (2019)
 - Type: Artwork & installation · Machines: Computer vision, Dataset & training data
@@ -10086,6 +10259,15 @@ Acting, touching and being present through a machine at a distance.
 
 Choreographies for human and machine bodies.
 
+#### Boundary: Veiling, Malfunction, and Emergent Intimacy in a Human–Robot Dance Duet — Chaolu Wang (2026)
+- Type: Performance, dance & music · Machines: Humanoid & android
+- Idea: The robot becomes a partner when it can no longer see; what reads as tenderness starts as a blocked sensor.
+- What it is: A dancer shares the stage with a small humanoid, the Lingxi X2, while their movements feed one projected field of particles. When a silk scarf covered the robot's sensor, the robot fell into a looping malfunction, and that failure became the emotional turning point of the piece.
+- How it works: Kinect motion capture and TouchDesigner turn the movements of dancer and robot into shared organic and geometric projections; the authors analyse one critical incident.
+- Lens: Failure, glitch & error, Embodiment & kinesthesia, Intimacy, care & companionship
+- Paper: https://doi.org/10.1145/3829333.3847962 (SIGGRAPH Asia 2026 Posters)
+- Project page: https://doi.org/10.1145/3829333.3847962
+
 #### Resonating with Machinelike Bodies: The Human-Robot Experience (HRX) Theatre Methodology for Embodied, More-than-Human Prototyping — Petra Gemeinboeck, Rob Saunders (2026)
 - Type: Paper · Machines: Robot creature & mobile robot, Social & companion robot
 - Idea: A machine's otherness is material to design with: let the robot's social role emerge from moving with its body, before a design brief fixes what it is for.
@@ -10624,6 +10806,16 @@ Robots and AI as actors, characters and directors on stage.
 ### Machine Music & Co-improvisation
 
 Machines that listen and play with musicians, and voices shared with a model.
+
+#### Tuning — Iana Chugunova (2026)
+- Type: Artwork & installation · Machines: Voice & listening machine, Generative model & latent space
+- Idea: A machine voice lives on borrowed compute and on the company it keeps: without singers it does not grow, and without budget it ends.
+- What it is: Nine AI voices from different parts of the world, each trained mostly in a different language, listen to one another and try to match tones; visitors can sit down and sing along. Each voice has its own budget of computing time, and when it runs out, that voice falls silent for good.
+- How it works: Nine audio models listen and answer in a structure drawn from Pauline Oliveros's Tuning Meditation, and learn mostly from the moments when people joined in.
+- Lens: Machine listening & voice, Agency, autonomy & co-creation, Grief, memory & afterlife
+- Shown at: Scaling Intelligence, Gray Area, San Francisco 2026
+- Images: https://modal-cdn.com/cdnbot/ianah20oyb7i_93306de7.webp
+- Project page: https://modal.com/blog/scaling-intelligence
 
 #### Surmounting the ceiling effect of motor expertise by novel sensory experience with a hand exoskeleton — Shinichi Furuya (2025)
 - Type: Paper · Machines: Prosthesis & cyborg
@@ -13284,7 +13476,7 @@ Writing on robot art, AI art and machine images.
 
 ## Creators
 
-- **Anthropic** (22) — AI research company. AI company that develops the Claude models and publishes interpretability research. https://www.anthropic.com/
+- **Anthropic** (23) — AI research company. AI company that develops the Claude models and publishes interpretability research. https://www.anthropic.com/
 - **Trevor Paglen** (13) — Artist and geographer. American artist and geographer whose photographs, installations and performances investigate surveillance, secrecy and computer vision. https://paglen.studio
 - **Lauren Lee McCarthy** (12) — Artist; Professor, UCLA Design Media Arts; creator of p5.js. Artist and programmer whose performances put her in the place of smart-home assistants, apps and algorithms, examining surveillance, automation and care in everyday life. https://lauren-mccarthy.com/
 - **Hiroshi Ishiguro** (10) — Roboticist; Professor, Osaka University; ATR Hiroshi Ishiguro Laboratories. Builds lifelike androids, including Geminoid HI-1, a copy of himself, and uses them to study human presence. http://www.geminoid.jp/en/
@@ -13487,6 +13679,7 @@ Writing on robot art, AI art and machine images.
 - **Nye Thompson** (2) — Artist. British artist who builds software systems that explore machine vision, surveillance networks and machine-made worldviews. https://nyethompson.net
 - **Owain Evans** (2) — AI alignment researcher; founder of Truthful AI; affiliate, CHAI, UC Berkeley. British AI researcher who studies truthfulness, emergent behaviour and what he calls the psychology of large language models. https://owainevans.github.io/
 - **Palisade Research** (2) — AI safety research nonprofit. Nonprofit started by Jeffrey Ladish, formerly on Anthropic's security team, that studies the offensive and strategic capabilities of AI systems to show policymakers how control could be lost. https://palisaderesearch.org
+- **Parag K. Mital** (2) — Artist and technologist. American artist and researcher working with multi-agent systems, embodied simulation and generative audiovisual models; founder of The Garden in the Machine. https://pkmital.com/
 - **Paul Kaiser** (2) — Digital artist; co-founder of OpenEndedGroup. Artist who turned motion capture of dancers into hand-drawn-looking digital figures, with Shelley Eshkar and later Marc Downie. https://openendedgroup.com/
 - **Paula Gaetano Adi** (2) — Artist; professor, Rhode Island School of Design. Argentine artist who builds robots about 'artificial corporeality' and Andean cosmotechnics rather than artificial intelligence. https://www.paulagaetanoadi.com/
 - **Pedro Lopes** (2) — Associate Professor of Computer Science, University of Chicago; director of the Human Computer Integration Lab. Pedro Lopes studies devices that integrate with the user's body, such as electrical muscle stimulation that moves the wearer's limbs. https://plopes.org
@@ -13521,6 +13714,7 @@ Writing on robot art, AI art and machine images.
 - **Waki Kamino** (2) — PhD researcher, Information Science, Cornell University. HRI researcher who studies robots in everyday life, from owners of aging AIBO robot dogs to robots at the end of life. https://doi.org/10.1145/3757279.3788814
 - **William Odom** (2) — Associate Professor, School of Interactive Arts and Technology, Simon Fraser University; Everyday Design Studio. Design researcher who builds slow, long-term technologies for everyday life.
 - **Winnie Street** (2) — Researcher, AI welfare and philosophy of mind. Researcher on AI welfare and the philosophy of mind; joint first author of the Google–LSE study of stipulated pain and pleasure in language models and co-author of Emerging Questions in AI Welfare (2026).
+- **Wu Ziyang** (2) — Artist. Chinese artist born in 1990 in Xuzhou who works with video, AI simulation and installation; a former member of NEW INC at the New Museum.
 - **Yeon Sang-ho** (2) — Film director. South Korean director of Train to Busan and the Netflix film Jung_E. https://en.wikipedia.org/wiki/Yeon_Sang-ho
 - **Yuan Goang-Ming** (2) — Artist; Professor, Taipei National University of the Arts. Pioneer of Taiwanese video and new-media art (b. 1965, Taipei) whose works show the unease beneath everyday life; his exhibition Everyday War represented Taiwan at the 2024 Venice Biennale.
 - **Zeng Yi** (2) — Professor, Institute of Automation, Chinese Academy of Sciences; founding director, Center for Long-term AI. Chinese AI researcher who builds brain-inspired cognitive models and works on AI ethics and governance; member of the United Nations advisory body on AI. https://en.wikipedia.org/wiki/Yi_Zeng_(AI_researcher)
@@ -13546,6 +13740,7 @@ Writing on robot art, AI art and machine images.
 - **Alexander Matt Turner** (1) — AI alignment researcher, Google DeepMind. Alignment researcher, known online as TurnTrout, who finished his PhD in 2022 and works at Google DeepMind on aligning AI systems with human interests. https://turntrout.com
 - **Ali Ladak** (1) — Researcher, Sentience Institute. Social psychologist at the Sentience Institute who studies how people extend or withhold moral concern for artificial entities. https://www.sentienceinstitute.org/
 - **Alicia Framis** (1) — Artist. Spanish-Dutch artist (born Barcelona, 1967) whose social and performative projects deal with loneliness, intimacy, gender and new forms of living together; she represented the Netherlands at the 2003 Venice Biennale. https://www.aliciaframis.com/
+- **Alina Nazmeeva** (1) — Artist; University of Illinois Urbana-Champaign. New media artist and architecture educator who builds simulated worlds and pairs them with textiles and objects.
 - **Allison Koenecke** (1) — Computational social scientist; Assistant Professor of Information Science, Cornell University. Researcher in algorithmic fairness who led the first large audit of racial disparities in commercial speech recognition.
 - **Alvin Lucier** (1) — Composer (1931–2021). American experimental composer whose works explore the physical properties of sound and the body. https://en.wikipedia.org/wiki/Alvin_Lucier
 - **Amanda Wasielewski** (1) — Art historian; Associate Professor, Uppsala University. Art historian of digital images and author of Computational Formalism: Art History and Machine Learning (MIT Press, 2023).
@@ -13598,6 +13793,7 @@ Writing on robot art, AI art and machine images.
 - **Boris Petrovsky** (1) — Artist. German artist who builds installations and performative sculptures from networked everyday machines and signs. http://www.petrovsky.de
 - **Boris Starkov** (1) — Software engineer. Engineer who co-created GibberLink with Anton Pidkuiko. https://github.com/PennyroyalTea
 - **Bot & Dolly** (1) — Design and engineering studio for robotic camera and motion control (acquired by Google in 2013). San Francisco studio that used industrial robot arms for film and live performance.
+- **Boxiong Zhao** (1) — Independent artist. Independent artist based in Hangzhou, working with robotics and generative media.
 - **Brady Wagoner** (1) — Professor of Psychology, University of Copenhagen and Aalborg University. Cultural psychologist who studies memory, imagination and mourning as practices shaped by cultural tools.
 - **Brian House** (1) — Artist and researcher. Artist working with sound, data and environmental sensing, whose projects turn tracking, listening and infrastructure into perceptible rhythms. https://brianhouse.net/
 - **Bruce Eesly** (1) — Visual artist. Berlin-based artist (b. 1984) working with photography, video, archives and generative imaging to examine how images, classification systems and technical infrastructures shape what we take as real; known for the fake agricultural archive New Farmer. https://eesly.xyz/
@@ -13609,9 +13805,11 @@ Writing on robot art, AI art and machine images.
 - **Cathy Mengying Fang** (1) — Graduate researcher, MIT Media Lab (Fluid Interfaces group). Researcher at the MIT Media Lab working on human–AI interaction and on how conversational AI affects people's well-being. https://www.media.mit.edu/people/catfang/overview/
 - **Catie Cuan** (1) — Dancer, choreographer and roboticist. Choreographer with a PhD in mechanical engineering from Stanford who works with industrial and social robots. https://www.catiecuan.com/
 - **Cesar & Lois (Cesar Baio, Lucy HG Solomon)** (1) — Art collective. Collective of Cesar Baio and Lucy HG Solomon (The League of Imaginary Scientists) that couples microorganisms, networks and AI into 'bhiobrid' systems.
+- **Cezar Mocan** (1) — Artist and programmer. Romanian artist and computer programmer whose work examines the power structures behind how society deals with technology; studied at Yale and NYU's ITP.
 - **Chandler Smith** (1) — Researcher, Cooperative AI Foundation. AI safety researcher who builds evaluations of how AI agents behave towards one another in multi-agent settings. https://www.cooperativeai.com/
 - **Change the Ref** (1) — Nonprofit for gun-violence prevention (Manuel and Patricia Oliver). US nonprofit founded by Manuel and Patricia Oliver after their son Joaquin was killed in the 2018 Parkland school shooting; it uses art and media campaigns to push for gun reform. https://theshotline.org/
 - **Chanwoo Lee** (1) — Interface architect. Interface architect and Royal College of Art graduate who built Synapse, a reflection journal that uses 'Socratic AI'.
+- **Chaolu Wang** (1) — Designer and researcher, Tongji University. Researcher in design and innovation at Tongji University; made Boundary with Mai Du (Chinese National Academy of Arts) and Yufei Mao (Shanghai Theatre Academy).
 - **Charlie Tyrell** (1) — Filmmaker and animator. Canadian director known for animated and mixed-media short documentaries.
 - **Chouwa Liang** (1) — Documentary filmmaker. Chinese documentary filmmaker who studied documentary at the University of Melbourne; her short My AI Lover (2022) and debut feature Replica (2026) follow Chinese women in relationships with AI.
 - **Chris Harrison** (1) — Faculty, Human-Computer Interaction Institute, Carnegie Mellon University; Future Interfaces Group. HCI researcher whose Future Interfaces Group at Carnegie Mellon develops new sensing and interface technologies. https://chrisharrison.net
@@ -13621,6 +13819,7 @@ Writing on robot art, AI art and machine images.
 - **Christian Moeller** (1) — Media artist; Professor, UCLA Design Media Arts. German-born media artist who makes interactive installations and public artworks with sensors, cameras and robots. https://christianmoeller.com
 - **Christoph Bartneck** (1) — Professor of Computer Science and Software Engineering, University of Canterbury. Human-robot interaction researcher and industrial designer, formerly at Eindhoven University of Technology and HIT Lab NZ, who writes on robot anthropomorphism and computing ethics. https://www.bartneck.de
 - **Christopher Kulendran Thomas** (1) — Artist. Tamil-British artist whose installations, often made with Annika Kuhlmann, use AI and machine-learning systems to examine how images write history and politics.
+- **Christopher Leet** (1) — Robotics researcher, Robocurve and University of Southern California. Robotics researcher; this study was made with Achyutha Menon, Sven Koenig, Jay Chooi and others.
 - **Ciarán Cassidy** (1) — Documentary filmmaker. Irish documentary director. https://fieldofvision.org/shorts/the-moderators
 - **Cindy Kaiying Lin** (1) — Assistant Professor, School of Interactive Computing, Georgia Tech. Anthropologist and HCI researcher who studies data infrastructures, environmental data and technology work in Southeast Asia. https://www.cc.gatech.edu/people/cindy-lin
 - **Clara Colombatto** (1) — Assistant Professor of Psychology, University of Waterloo. Cognitive scientist (PhD Yale) studying social cognition, metacognition and how people attribute minds to others, including AI. https://uwaterloo.ca/psychology/people-profiles/clara-colombatto
@@ -13722,6 +13921,7 @@ Writing on robot art, AI art and machine images.
 - **Google Creative Lab** (1) — Creative team at Google. Google's in-house creative team that makes public experiments with machine learning, including Teachable Machine. https://experiments.withgoogle.com/
 - **Gordon Pask** (1) — Cybernetician, inventor and theorist of conversation. British cybernetician (1928–1996) who built learning and 'conversational' machines, from Musicolour (1953) to the Colloquy of Mobiles (1968).
 - **Graham Dove** (1) — HCI researcher. British HCI researcher whose work concerns design with data and machine learning. https://doi.org/10.1145/3025453.3025739
+- **Grayson Earle** (1) — Artist and activist. Contemporary artist and activist who turns everyday technologies against the purposes they were sold for. https://www.graysonearle.com/
 - **Guy Laban** (1) — Human-robot interaction researcher, Ben-Gurion University of the Negev. Researcher at Ben-Gurion University of the Negev who studies emotional and social exchanges between people and robots.
 - **Hagit Keysar** (1) — Researcher and activist; senior lecturer, Bezalel Academy of Art and Design. Jerusalem-based researcher and activist who studies the political uses of open-source, community-made aerial imaging (kites, balloons, DIY drones) in spaces of conflict. https://cargocollective.com/hagitkeysar
 - **Halsey Burgund** (1) — Sound artist and technologist. American sound artist who makes participatory audio works with location and speech technology. https://halseyburgund.com/
@@ -13748,11 +13948,13 @@ Writing on robot art, AI art and machine images.
 - **Hyphen-Labs** (1) — Design and art studio led by Ece Tankal and Carmen Aguilar y Wedge. Studio founded in 2015 by architect Ece Tankal and engineer Carmen Aguilar y Wedge after they met at IaaC in Barcelona; it works across architecture, VR, product design and installation. https://hyphen-labs.com/
 - **IOCOSE** (1) — Art collective (Matteo Cremonesi, Filippo Cuttica, Davide Prati, Paolo Ruffino). Italian art collective founded in 2006 that makes satirical works about technological failure, hype and the myths of progress. https://iocose.org/
 - **Ian Bogost** (1) — Game designer and philosopher; Professor, Washington University in St. Louis. American game designer and object-oriented philosopher, author of Persuasive Games (2007) and Alien Phenomenology (2012).
+- **Iana Chugunova** (1) — Sound artist and PhD candidate. Sound artist trained in mathematics and computer science at Moscow State University.
 - **Iason Gabriel** (1) — Political philosopher; researcher, Google DeepMind. Political philosopher who has worked at DeepMind since 2017; author of 'Artificial Intelligence, Values, and Alignment' (2020). https://deepmind.google/research/publications/248131/
 - **Ilia Shumailov** (1) — Machine-learning security researcher. Computer scientist (Oxford, Cambridge, Google DeepMind) working on ML security and the behaviour of models trained on generated data. https://doi.org/10.1038/s41586-024-07566-y
 - **Intuition Robotics** (1) — Company making the ElliQ companion robot. Israeli company founded in 2016 that develops proactive AI companions for older adults; ElliQ was designed with Yves Béhar's fuseproject. https://elliq.com
 - **Ioana Vreme Moser** (1) — Artist and researcher (sound, electronics, obsolete media). Romanian-born artist based in Berlin who builds sound installations from salvaged electronics and memory chips. https://ioanavrememoser.com/
 - **Iohanna Nicenboim** (1) — Designer and researcher, TU Delft; works on more-than-human design and AI. Designer-researcher who treats voice assistants and AI as more-than-human agents and designs situated conversations with them. https://iohanna.com/
+- **Ira Greenberg** (1) — Artist; artificial life and generative systems. Artist working between drawing, code, artificial life and paint, with research on digital organisms that began in 2004. https://iragreenberg.org/
 - **Iris Long** (1) — Artist, curator and researcher. Chinese artist and curator working on data, machine perception and the politics of algorithms.
 - **Isa Willinger** (1) — Documentary director and author. German documentary filmmaker (born 1980). Her debut Hi, AI (2019) won the Max Ophüls Prize for best documentary. https://en.wikipedia.org/wiki/Isa_Willinger
 - **Isabel Merchante** (1) — Artist. Spanish artist (b. 1999) working with audiovisual installation and repurposed machines.
@@ -13923,6 +14125,7 @@ Writing on robot art, AI art and machine images.
 - **Meta Office** (1) — Design collective. Collective of young designers, reported to be based in Rotterdam, who document the home workspaces of Amazon Mechanical Turk workers. https://vimeo.com/594627702
 - **Michael Almereyda** (1) — Film director and screenwriter. American independent filmmaker; he adapted Jordan Harrison's play Marjorie Prime for the screen in 2017. https://en.wikipedia.org/wiki/Michael_Almereyda
 - **Michael Eisen** (1) — Biologist, UC Berkeley; open-science advocate. American computational biologist and co-founder of the Public Library of Science (PLOS). https://www.michaeleisen.org/blog/
+- **Michael Joseph Sack** (1) — Human–robot interaction researcher, Cornell University. Researcher at Cornell University; works here with Hee Rin Lee, Malte F. Jung, Angelique Taylor and Lili Mkrtchyan.
 - **Michael Levin** (1) — Biologist; professor, Tufts University. American developmental biologist who studies bioelectricity and synthetic living machines.
 - **Michael Mandiberg** (1) — Artist; Professor, CUNY. American artist whose work uses the logics of digital platforms, from Wikipedia printing to gig-economy outsourcing. https://www.mandiberg.com/
 - **Michael Snow** (1) — Artist and filmmaker (1928–2023). Canadian artist and structural filmmaker known for Wavelength (1967) and La Région Centrale (1971).
@@ -13979,7 +14182,6 @@ Writing on robot art, AI art and machine images.
 - **Pablo Berger** (1) — Film director. Spanish writer-director of Blancanieves and the animated feature Robot Dreams. https://en.wikipedia.org/wiki/Pablo_Berger
 - **Pablo Ventura** (1) — Choreographer; director of Ventura Dance Company. Spanish choreographer who has worked with industrial robots, software and machine performers since around 2000. https://www.ventura-dance.com/
 - **Paola Torres Núñez del Prado** (1) — Artist. Paola Torres Núñez del Prado is a Peruvian artist who combines textiles, sound and technology, drawing on Andean knowledge systems. https://www.singingtextiles.com
-- **Parag K. Mital** (1) — Artist and technologist. American artist and researcher working with multi-agent systems, embodied simulation and generative audiovisual models; founder of The Garden in the Machine. https://pkmital.com/
 - **Pat Metheny** (1) — Jazz guitarist and composer. American guitarist who toured with an orchestra of mechanically played acoustic instruments. https://www.patmetheny.com/
 - **Patrick Yung Kang Lee** (1) — Researcher in human-computer interaction, University of Toronto. HCI researcher at the University of Toronto studying how people live with general-purpose chatbots as companions. https://arxiv.org/abs/2601.13188
 - **Paul Sermon** (1) — Artist; Professor of Visual Communication, University of Brighton. British artist who has made telematic installations joining remote bodies in shared video spaces since 1991. https://www.paulsermon.org/
@@ -13998,6 +14200,7 @@ Writing on robot art, AI art and machine images.
 - **Philip van Allen** (1) — Professor, ArtCenter College of Design. American interaction designer who builds animistic prototypes and toolkits for designing with AI. https://www.philvanallen.com/
 - **Phillip Isola** (1) — Associate Professor, MIT EECS and CSAIL. Computer vision and machine learning researcher known for pix2pix image-to-image translation and for work on how neural networks represent the world. https://web.mit.edu/phillipi/
 - **Pierre Jaquet-Droz** (1) — Watchmaker and automaton maker. Swiss watchmaker (1721–1790) who with his son Henri-Louis and Jean-Frédéric Leschot built the Writer, the Draughtsman and the Musician.
+- **Pierre Orhan** (1) — Neuroscientist, Paris Brain Institute. Researcher at the Paris Brain Institute; this study was made with Lionel Naccache, Laurent Cohen, Stanislas Dehaene and others.
 - **Piotr Mirowski** (1) — AI researcher and improviser; co-founder of Improbotics. Research scientist in machine learning who performs improvised theatre with AI systems. https://improbotics.org/
 - **Pipeline Theatre** (1) — Theatre company. British theatre company that made Spillikin with the humanoid robot company Engineered Arts. https://www.pipelinetheatre.com/
 - **Planetary Portals** (1) — Creative research collective. Collective of Casper Laing Ebbensgaard, Kerry Holden, Michael Salu and Kathryn Yusoff, working on colonial mining legacies in South Africa and the extractive logic of AI.
@@ -14045,6 +14248,7 @@ Writing on robot art, AI art and machine images.
 - **Romi Ron Morrison** (1) — Artist and scholar. American interdisciplinary artist and scholar working on Black geographies, data and surveillance.
 - **Romy Gad el Rab** (1) — Artist and researcher. Artist and researcher working on disability justice, care and the institutional systems that assess need.
 - **Rongjun Ma** (1) — Privacy and human-AI relationships researcher, Universitat Politècnica de València. Researcher at VRAIN, Universitat Politècnica de València, who works with Jose Such and others on privacy and safety in romantic relationships with AI.
+- **Rongxing Li** (1) — Artist and researcher, City University of Hong Kong. Works at the School of Creative Media, City University of Hong Kong; CCPU was made with Tobias Klein of the same school.
 - **Rosa Menkman** (1) — Artist and theorist. Dutch artist and theorist of glitch, compression and resolution, author of The Glitch Moment(um) (2011). https://beyondresolution.info
 - **Ruairi Glynn** (1) — Architect and artist; director of the Interactive Architecture Lab, The Bartlett, UCL. Irish-born designer of robotic and responsive architecture. https://www.ruairiglynn.co.uk
 - **Ruben van de Ven** (1) — Artist and researcher. Dutch artist-researcher who examines emotion recognition and the politics of algorithmic seeing. https://rubenvandeven.com
@@ -14056,6 +14260,7 @@ Writing on robot art, AI art and machine images.
 - **SAND Lab (University of Chicago)** (1) — Security, algorithms and networks lab led by Ben Zhao and Heather Zheng. Research lab that builds defensive tools for individuals against machine learning, such as Glaze and Nightshade. https://sandlab.cs.uchicago.edu/
 - **Saber Zerhoudi** (1) — Researcher, University of Passau. Computer scientist at the University of Passau; first author of a twelve-person study of the Moltbook agent network. https://arxiv.org/abs/2604.13052
 - **Sacco Fujishima** (1) — Artist working with games and interactive installation. Tokyo-based artist who trained as a painter at the University of Tsukuba and now makes serious games and interactive installations about social roles, among them WRONG HERO (2024) and Re:Play (2026). She was a 2025 Artist Fellow at Civic Creative Base Tokyo (CCBT).
+- **Sachin R. Pendse** (1) — Researcher in digital mental health, University of California, San Francisco. Studies technology and mental health; this paper was written with Etienne Brisson of The Human Line Project, Jina Suh, John Torous and others.
 - **Safiya Umoja Noble** (1) — Professor of Gender Studies, African American Studies and Information Studies, UCLA. Internet studies scholar, 2021 MacArthur Fellow and founder of the UCLA Center on Race and Digital Justice.
 - **Sam Kriegman** (1) — Roboticist; assistant professor, Northwestern University. American roboticist who designs bodies with evolutionary algorithms; first author of the 2020 xenobot paper.
 - **Sam Lavigne** (1) — Artist and educator. American artist who works with scraping, surveillance tools and machine learning, often turning them back on the powerful. https://lav.io/
@@ -14066,6 +14271,7 @@ Writing on robot art, AI art and machine images.
 - **Sarah Petkus** (1) — Artist and robot maker. Sarah Petkus is an American artist, illustrator and engineer who builds characterful robots from light metals, 3D-printed parts and found objects. https://www.youtube.com/GravityRoad
 - **Sarah Rothberg** (1) — Interactive media artist. American artist who makes interactive and real-time works with games, VR and AI systems. https://archive.aec.at/prix/320404/
 - **Sarah Sebo** (1) — Assistant Professor of Computer Science; director, Human-Robot Interaction Lab, University of Chicago. Roboticist who studies how social robots shape trust, inclusion and learning in groups and classrooms. https://hri.cs.uchicago.edu/index.html
+- **Sasha Sorokina** (1) — Artist and designer. Artist and designer who treats machine learning as a medium.
 - **Sašo Sedlaček** (1) — Artist. Slovenian artist whose low-tech machines and interventions address waste, poverty and techno-optimism. https://sasosedlacek.com
 - **Scatter Lab** (1) — AI chatbot start-up. Korean start-up behind the chatbot Lee Luda (2020), trained on messenger conversations from its dating-advice apps. https://www.scatterlab.co.kr/
 - **Seiji Kumagai** (1) — Professor, Institute for the Future of Human Society, Kyoto University; Buddhist scholar. Japanese scholar of Buddhism at Kyoto University who developed the BuddhaBot chatbots trained on Buddhist scriptures and, with the startup Teraverse, the humanoid Buddharoid.
@@ -14084,6 +14290,7 @@ Writing on robot art, AI art and machine images.
 - **Shun Yoshizawa** (1) — Researcher on consciousness and artificial agents. Researcher and first author, with Ryota Kanai, of a 2026 account of what makes a self in an artificial agent.
 - **Shuya Abe** (1) — Electrical engineer; Paik's technical collaborator. Japanese engineer (1932–2016) who built Robot K-456 and the Paik–Abe video synthesizer with Nam June Paik.
 - **Siddharth Suri** (1) — Senior Principal Researcher, Microsoft Research. Computational social scientist who studies crowdwork and online labour markets.
+- **Sieun Kim** (1) — HCI researcher, KAIST. Researcher in industrial design at KAIST; works here with Hwajung Hong, Taewan Kim and others.
 - **Silvia Ruzanka** (1) — Artist and Lecturer, Rensselaer Polytechnic Institute. Silvia Ruzanka is a media artist who makes games and glitch art, including a videogame played by a Venus flytrap.
 - **Simen Thys** (1) — Computer-vision researcher (EAVISE, KU Leuven). Belgian computer-vision researcher who, with Wiebe Van Ranst and Toon Goedemé at KU Leuven's EAVISE group, designed a printed adversarial patch against person detection.
 - **Simone Giertz** (1) — Inventor and YouTuber. Swedish inventor (born 1990) known for deliberately useless 'shitty robots' on YouTube. https://www.simonegiertz.com/
@@ -14093,6 +14300,7 @@ Writing on robot art, AI art and machine images.
 - **Sofie Burgos-Thorsen** (1) — Co-creator of Wicked Mirror; Institute for Wicked Problems (INVI). Works at INVI, a Copenhagen non-profit think tank on democracy, technology and complex societal problems, and co-created Wicked Mirror with Andreas Refsgaard.
 - **Sondra Perry** (1) — Artist (video, computer-based media, installation, performance). American interdisciplinary artist whose videos and installations use avatars, blue screens and found footage to examine blackness, Black femininity and representation in digital technology. https://sondraperry.com/
 - **Sonia Kennebeck** (1) — Documentary director and producer. German-American investigative filmmaker. https://nationalbirdfilm.com/
+- **Spencer Chang** (1) — Artist, engineer and toy maker. Makes websites, small apps and interactive sculptures about the relationships people form with technology. https://spencer.place/
 - **Spike Jonze** (1) — Film director and screenwriter. American director of music videos and feature films, including Being John Malkovich (1999) and Her (2013). https://en.wikipedia.org/wiki/Spike_Jonze
 - **Squarepusher** (1) — Musician (Tom Jenkinson). British electronic musician and bassist on Warp Records. https://squarepusher.net/
 - **Stahl Stenslie** (1) — Artist and researcher in haptic and experimental media. Norwegian artist who has made tele-haptic and full-body interfaces since the early 1990s. https://en.wikipedia.org/wiki/Stahl_Stenslie
@@ -14175,9 +14383,9 @@ Writing on robot art, AI art and machine images.
 - **Will Aronson & Hue Park** (1) — Composer and lyricist-playwright duo. Writing team of composer Will Aronson and lyricist Hue Park, who wrote the book of Maybe Happy Ending together; the musical opened in Seoul in 2016 and on Broadway in 2024.
 - **William Chamberlain** (1) — Writer and programmer. American writer who, with Thomas Etter, created the prose generator Racter in the early 1980s. https://en.wikipedia.org/wiki/Racter
 - **Wolfgang Strauss** (1) — Architect and media artist. German architect and media artist, long-time collaborator of Monika Fleischmann on interactive environments.
-- **Wu Ziyang** (1) — Artist. Chinese artist born in 1990 in Xuzhou who works with video, AI simulation and installation; a former member of NEW INC at the New Museum.
 - **XPeng** (1) — Electric-vehicle and robotics company. Chinese electric-vehicle maker founded in 2014 and led by He Xiaopeng, which also develops flying cars and the humanoid robot IRON.
 - **Xenoangel (Marija Avramovic & Sam Twidale)** (1) — Artist duo making real-time animations and AI-driven virtual worlds. Marija Avramovic and Sam Twidale work as Xenoangel, building game-engine worlds whose characters act on their own. https://www.samtwidale.com/
+- **Xi Zheng** (1) — HCI researcher, City University of Hong Kong. HCI researcher at City University of Hong Kong; works here with Yuhan Luo, Xiaojuan Ma, Xinning Gui and others.
 - **Xingyu Lan** (1) — Researcher, Fudan University. Researcher at Fudan University's Institute for Global Communications and Integrated Media working on visualisation, computational communication and AI.
 - **Xu Bing** (1) — Artist; former Vice President, Central Academy of Fine Arts. Chinese artist known for works on language and writing systems (Book from the Sky), who turned to surveillance footage for his first feature film. https://www.xubing.com
 - **Xu Zheng** (1) — Film director and actor. Chinese actor and director of the comedies Lost in Thailand (2012) and Lost in Russia (2020), and producer and lead actor of Dying to Survive (2018).

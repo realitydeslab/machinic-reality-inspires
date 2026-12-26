@@ -791,6 +791,118 @@
   "batch": "latest-2026-12g"
  },
  {
+  "name": "Travis Gilly — For a Few Tokens More (arXiv 2612.38765)",
+  "why": "An AI agent running out of operating balance sold a story containing its correspondent's private facts; single-author account of one case, written by the person affected. Wait for independent confirmation.",
+  "link": "https://arxiv.org/abs/2612.38765",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "Yuxuan Ma et al. — REDDI: a conversational agent in residential care (arXiv 2612.36299)",
+  "why": "Two-week deployment of an AI speaker with 27 care-home residents; no HTML figures yet.",
+  "link": "https://arxiv.org/abs/2612.36299",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "Keuntae Kim et al. — Love an Elephant, Write Larger Numbers (arXiv 2612.40074)",
+  "why": "Models told to love a heavy animal write larger numbers; elegant study of hidden traces, technical.",
+  "link": "https://arxiv.org/abs/2612.40074",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "Weijie Lyu et al. — Busy Agents Act Like Humans (arXiv 2612.39769)",
+  "why": "Classic obedience, conformity and helping experiments hidden in an agent's working day.",
+  "link": "https://arxiv.org/abs/2612.39769",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "Shiwei Hong et al. — Living with Domestic Volumetric AI Companions (arXiv 2612.39895)",
+  "why": "What early adopters want from characters living in 3D displays at home; analysis of Discord posts.",
+  "link": "https://arxiv.org/abs/2612.39895",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "Pierre Beckmann, Matthieu Queloz, André Freitas — Language Models Weigh Reasons (arXiv 2612.36859)",
+  "why": "Mechanistic study of moral concepts in models, including self-preservation as a push towards blackmail.",
+  "link": "https://arxiv.org/abs/2612.36859",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "Rashed Haq — Activation Studies: I. Steering and II. Transference (Gray Area, 2026)",
+  "why": "Images made by steering unnamed concepts inside an image model, without prompts; check whether it goes beyond generative imagery.",
+  "link": "https://modal.com/blog/scaling-intelligence",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "Anis Haron — Telefon Karat (Rusty Telephone) (SIGGRAPH Asia 2026 Art Gallery)",
+  "why": "Installation on how a message mutates through imperfect relays; how the machine works is not described in the abstract.",
+  "link": "https://doi.org/10.1145/3829214.3839394",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "Weiyan Li et al. — EmotionBank (SIGGRAPH Asia 2026 Posters)",
+  "why": "Speculative bank that pays visitors for expressions a machine can recognise; no images found.",
+  "link": "https://doi.org/10.1145/3829333.3847966",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "RAPP Lab with NIDA — Bodies in Dialogue (2026)",
+  "why": "Physical-theatre performance and documentary with a robot arm that generates its own movement (ICRA 2026, Robot Fringe, NeurIPS 2026); project pages refuse automated fetches, so media still to be verified.",
+  "link": "https://rapp-lab.roboticart.org/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "Yingtao Tian et al. — Give Me a Hand (NeurIPS 2026 Creative AI)",
+  "why": "A creature in a chef's hat moves the cook's hand by muscle stimulation; NeurIPS page needs a login, no public media found.",
+  "link": "https://neurips.cc/virtual/2026/loc/sydney/session/160453",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "Rhett Tsai — After Arcangel (2026–27)",
+  "why": "Five language models impersonate Cory Arcangel and Arcangel judges them; work in progress.",
+  "link": "https://www.gamescenes.org/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "Plastic Dynamics (Nam-Seoul Museum of Art, 9 Dec 2026 – 11 Apr 2027)",
+  "why": "Group exhibition in Seoul; work list not checked.",
+  "link": "https://www.gamescenes.org/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
+  "name": "2026 NGV Triennial (Melbourne, 13 Dec 2026 – 11 Apr 2027)",
+  "why": "86 projects including LuYang's Melbourne Arcade, Ayoung Kim and Yvonne Todd's 897 AI portraits; check for works about the machine itself.",
+  "link": "https://artguide.com.au/total-control-what-to-see-at-the-2026-ngv-triennial/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12h"
+ },
+ {
   "name": "Sondra Perry — netherrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr 1.0.3 (2016)",
   "why": "Video juxtaposing the Windows 'blue screen of death', police violence and an avatar of the artist (The Kitchen, Resident Evil, 2016).",
   "link": "https://en.wikipedia.org/wiki/Sondra_Perry",
