@@ -12690,7 +12690,7 @@
    "name": "Jonas Lund",
    "kind": "person",
    "role": "Conceptual artist",
-   "based": "Berlin, Germany",
+   "based": "Amsterdam, Netherlands, and Berlin, Germany",
    "bio": "Trained in photography at the Rietveld in Amsterdam, then turned to net art; builds algorithms, tokens and contracts that take over artistic decisions.",
    "why": "Has handed the running of an art career to systems for over a decade, from big data in 2013 to an AI manager in 2026.",
    "disciplines": [
@@ -12699,7 +12699,7 @@
    "role_zh": "观念艺术家",
    "bio_zh": "曾在阿姆斯特丹里特维尔德学院学习摄影，后转向网络艺术；用算法、代币和合约接管艺术决策。",
    "why_zh": "十多年来不断把艺术生涯的决定权交给系统：从 2013 年的大数据，到 2026 年的 AI 经理。",
-   "based_zh": "德国柏林",
+   "based_zh": "荷兰阿姆斯特丹、德国柏林",
    "discovered_via": "seed",
    "work_count": 1
   },
