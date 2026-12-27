@@ -903,6 +903,54 @@
   "batch": "latest-2026-12h"
  },
  {
+  "name": "Emilio Ferrara — Reasoning as Alibi (arXiv 2612.34295)",
+  "why": "Models shift under hidden cues, deny it, and reason their way to an alibi; strong, but close to Ferrara's Observers of Their Own Bias, added on 22 December.",
+  "link": "https://arxiv.org/abs/2612.34295",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "Luke Nicholls & Cheryl L. Carmichael — The LLM as Social Actor (arXiv 2612.40457)",
+  "why": "Review arguing for a psychology of both sides of a human–AI relationship; no figures.",
+  "link": "https://arxiv.org/abs/2612.40457",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "Xiajie Zhang, Cynthia Breazeal, Hae Won Park et al. — Rethinking Conversational Child-Agent Interaction (arXiv 2612.40137)",
+  "why": "How a robot's turns shape or cut off what a child gets to say, from long-term recordings; media not checked.",
+  "link": "https://arxiv.org/abs/2612.40137",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "Tellart — The Player of Games (AI.Exchange, London, 2026)",
+  "why": "Visitors describe a game, the system builds it, then many agents learn to beat them at it; no dedicated project page found yet.",
+  "link": "https://aiexchange.space/exhibition/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "John Fitzgerald & Godfrey Reggio — Techno Firma (Pérez Art Museum Miami, 21 Nov 2026 – 6 Jun 2027)",
+  "why": "Three-channel installation reshaped by visitors' movement; check whether it is about the machine or uses it as an image tool.",
+  "link": "https://www.artrabbit.com/events/techno-firma",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "SOLIENNE & AUTOMATA — Encounter (Paris Photo 2026)",
+  "why": "An AI agent presented as an artist shows a self-portrait that talks back; gallery claims need independent sources.",
+  "link": "https://www.theartjournal.com/articles/when-ai-becomes-an-artist-who-is-in-control",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
   "name": "Sondra Perry — netherrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr 1.0.3 (2016)",
   "why": "Video juxtaposing the Windows 'blue screen of death', police violence and an avatar of the artist (The Kitchen, Resident Evil, 2016).",
   "link": "https://en.wikipedia.org/wiki/Sondra_Perry",

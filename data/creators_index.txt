@@ -67,6 +67,7 @@ arvind-narayanan | Arvind Narayanan | 1 works
 atm-mizanur-rahman | ATM Mizanur Rahman | 1 works
 atsushi-masumori | Atsushi Masumori | 3 works
 auger-loizeau | Auger-Loizeau | 1 works
+aurora-mititelu | Aurora Mititelu | 1 works
 automato-farm | automato.farm | 5 works
 avi-schiffmann | Avi Schiffmann | 1 works
 ayoung-kim | Ayoung Kim | 3 works
@@ -288,6 +289,7 @@ hanson-robotics | Hanson Robotics | 2 works
 happiest-baby | Happiest Baby (Harvey Karp) | 1 works
 harold-cohen | Harold Cohen | 1 works
 harpreet-sareen | Harpreet Sareen | 1 works
+harry-zhao | Harry Zhao | 1 works
 harun-farocki | Harun Farocki | 6 works
 hasan-elahi | Hasan Elahi | 1 works
 heather-dewey-hagborg | Heather Dewey-Hagborg | 3 works
@@ -328,6 +330,7 @@ isa-willinger | Isa Willinger | 1 works
 isabel-merchante | Isabel Merchante | 1 works
 isao-echizen | Isao Echizen | 1 works
 ivan-henriques | Ivan Henriques | 1 works
+ivana-hromatko | Ivana Hromatko | 1 works
 iyo-bisseck | Iyo Bisseck | 2 works
 j-c-r-licklider | J. C. R. Licklider | 1 works
 jaap-blonk | Jaap Blonk | 1 works
@@ -378,6 +381,7 @@ john-searle | John Searle | 1 works
 johns-hopkins-apl | Johns Hopkins Applied Physics Laboratory | 1 works
 jon-mccormack | Jon McCormack | 1 works
 jon-rafman | Jon Rafman | 1 works
+jonas-lund | Jonas Lund | 1 works
 jonas-simmerlein | Jonas Simmerlein | 1 works
 jonas-voigt | Jonas Voigt | 1 works
 jonathan-birch | Jonathan Birch | 3 works
@@ -571,6 +575,7 @@ milagros-miceli | Milagros Miceli | 1 works
 milo-reed | Milo Reed | 1 works
 milo-talwani | Milo Talwani | 1 works
 mimi-onuoha | Mimi Ọnụọha | 5 works
+mina-huh | Mina Huh | 1 works
 mingjie-bao | Mingjie Bao | 1 works
 mingyang-xu | Mingyang Xu | 1 works
 minne-atairu | Minne Atairu | 2 works
@@ -625,6 +630,7 @@ nouf-aljowaysir | Nouf Aljowaysir | 2 works
 nozomu-kubota | Nozomu Kubota | 2 works
 nye-thompson | Nye Thompson | 2 works
 oio | oio | 1 works
+omar-khan-uiuc | Omar Khan | 1 works
 openai | OpenAI | 4 works
 oriza-hirata | Oriza Hirata | 3 works
 orlan | ORLAN | 1 works
@@ -909,6 +915,7 @@ wolfgang-strauss | Wolfgang Strauss | 1 works
 wu-ziyang | Wu Ziyang | 2 works
 xenoangel | Xenoangel (Marija Avramovic & Sam Twidale) | 1 works
 xi-zheng | Xi Zheng | 1 works
+xiao-zhan | Xiao Zhan | 1 works
 xingyu-lan | Xingyu Lan | 1 works
 xpeng | XPeng | 1 works
 xu-bing | Xu Bing | 1 works

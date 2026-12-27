@@ -24240,15 +24240,17 @@
   "arxiv": "2607.15495",
   "ok": true,
   "type": "arxiv",
-  "error": "HTTPError: HTTP Error 429: Unknown Error",
-  "unverified": true
+  "title": "Verbalizable Representations Form a Global Workspace in Language Models",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2607.15495"
  },
  "arxiv:2612.38943": {
   "arxiv": "2612.38943",
   "ok": true,
   "type": "arxiv",
-  "error": "HTTPError: HTTP Error 429: Unknown Error",
-  "unverified": true
+  "title": "Assessing consciousness during text processing: Neural correlates of the J-space in large language models",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.38943"
  },
  "img:https://arxiv.org/html/2612.31228v1/figures/vaseline-by-modality.png": {
   "url": "https://arxiv.org/html/2612.31228v1/figures/vaseline-by-modality.png",
@@ -24266,8 +24268,9 @@
   "arxiv": "2612.31228",
   "ok": true,
   "type": "arxiv",
-  "error": "HTTPError: HTTP Error 429: Unknown Error",
-  "unverified": true
+  "title": "Refusal Does Not Reliably Generalize When Models Are Embodied",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.31228"
  },
  "img:https://arxiv.org/html/2612.36965v1/Figures/fig_partner_behaviors_excerpts.png": {
   "url": "https://arxiv.org/html/2612.36965v1/Figures/fig_partner_behaviors_excerpts.png",
@@ -24285,8 +24288,9 @@
   "arxiv": "2612.36965",
   "ok": true,
   "type": "arxiv",
-  "error": "HTTPError: HTTP Error 429: Unknown Error",
-  "unverified": true
+  "title": "Investigating AI Behaviors and User Interpretation in Romantic Interactions",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.36965"
  },
  "img:https://arxiv.org/html/2612.38879v1/figures/zeta_ui.png": {
   "url": "https://arxiv.org/html/2612.38879v1/figures/zeta_ui.png",
@@ -24298,8 +24302,9 @@
   "arxiv": "2612.38879",
   "ok": true,
   "type": "arxiv",
-  "error": "HTTPError: HTTP Error 429: Unknown Error",
-  "unverified": true
+  "title": "From Another Me to Someone Else's Companion: How Youth Author Relationships Through AI Characters",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.38879"
  },
  "img:https://arxiv.org/html/2612.31715v1/figures/monthly_keyword_records.png": {
   "url": "https://arxiv.org/html/2612.31715v1/figures/monthly_keyword_records.png",
@@ -24311,8 +24316,9 @@
   "arxiv": "2612.31715",
   "ok": true,
   "type": "arxiv",
-  "error": "HTTPError: HTTP Error 429: Unknown Error",
-  "unverified": true
+  "title": "Understanding AI Psychosis as a Culture-Bound Syndrome: Intervention Approaches for AI-Grounded Interactional Distress",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.31715"
  },
  "img:https://arxiv.org/html/2612.38316v1/fig1_teaser.png": {
   "url": "https://arxiv.org/html/2612.38316v1/fig1_teaser.png",
@@ -24324,7 +24330,174 @@
   "arxiv": "2612.38316",
   "ok": true,
   "type": "arxiv",
-  "error": "HTTPError: HTTP Error 429: Unknown Error",
-  "unverified": true
+  "title": "Beyond the Bedside: Task Boundaries and Readiness Work in Hospital Robotics",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.38316"
+ },
+ "video:youtube:m0H-2tGaYUE": {
+  "url": "https://www.youtube.com/watch?v=m0H-2tGaYUE",
+  "ok": true,
+  "platform": "youtube",
+  "id": "m0H-2tGaYUE",
+  "title": "Iterative Creature AWORM",
+  "author": "YoungPpl",
+  "thumbnail": "https://i.ytimg.com/vi/m0H-2tGaYUE/hqdefault.jpg"
+ },
+ "img:https://cdn.sanity.io/images/o89ybnd0/production/b7d6e7cbfbcdc56b174e01a3d34bd3117090ece0-5184x2963.png?w=1400": {
+  "url": "https://cdn.sanity.io/images/o89ybnd0/production/b7d6e7cbfbcdc56b174e01a3d34bd3117090ece0-5184x2963.png?w=1400",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://cdn.sanity.io/images/o89ybnd0/production/be56723a3fe48a3b923969206b96edab6f1ac67c-5184x3456.png?w=1400": {
+  "url": "https://cdn.sanity.io/images/o89ybnd0/production/be56723a3fe48a3b923969206b96edab6f1ac67c-5184x3456.png?w=1400",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://openresearch.ocadu.ca/5121/14.haslightboxThumbnailVersion/AWORMWithBird.png": {
+  "url": "https://openresearch.ocadu.ca/5121/14.haslightboxThumbnailVersion/AWORMWithBird.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:youtube:wTlTbC7g0gw": {
+  "url": "https://www.youtube.com/watch?v=wTlTbC7g0gw",
+  "ok": true,
+  "platform": "youtube",
+  "id": "wTlTbC7g0gw",
+  "title": "Performance Review, Agent (via Jonas) interviews the Assistants",
+  "author": "Jonas Lund",
+  "thumbnail": "https://i.ytimg.com/vi/wTlTbC7g0gw/hqdefault.jpg"
+ },
+ "img:https://cdn.jonaslund.com/wp-content/uploads/2026/06/06185823/OfficeImpart-JonasLund-MBP-8-1000x750.jpg": {
+  "url": "https://cdn.jonaslund.com/wp-content/uploads/2026/06/06185823/OfficeImpart-JonasLund-MBP-8-1000x750.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://cdn.jonaslund.com/wp-content/uploads/2026/06/10075605/OfficeImpart-JonasLund-Exh-workers-MBP-1-cropped-scaled.jpg": {
+  "url": "https://cdn.jonaslund.com/wp-content/uploads/2026/06/10075605/OfficeImpart-JonasLund-Exh-workers-MBP-1-cropped-scaled.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://cdn.jonaslund.com/wp-content/uploads/2026/09/24112142/IMG_0068-1000x667.jpg": {
+  "url": "https://cdn.jonaslund.com/wp-content/uploads/2026/09/24112142/IMG_0068-1000x667.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:mp4:https://storage.ghost.io/c/25/84/2584b75d-4bd6-4cce-8259-f1d1c65abbb5/content/media/2026/10/abel-and-i-documentation.mp4": {
+  "url": "https://storage.ghost.io/c/25/84/2584b75d-4bd6-4cce-8259-f1d1c65abbb5/content/media/2026/10/abel-and-i-documentation.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://storage.ghost.io/c/25/84/2584b75d-4bd6-4cce-8259-f1d1c65abbb5/content/media/2026/10/abel-and-i-documentation.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://storage.ghost.io/c/25/84/2584b75d-4bd6-4cce-8259-f1d1c65abbb5/content/images/2026/10/abel-and-i-install-2.jpg": {
+  "url": "https://storage.ghost.io/c/25/84/2584b75d-4bd6-4cce-8259-f1d1c65abbb5/content/images/2026/10/abel-and-i-install-2.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://storage.ghost.io/c/25/84/2584b75d-4bd6-4cce-8259-f1d1c65abbb5/content/images/2026/10/abel-and-i-still-1.webp": {
+  "url": "https://storage.ghost.io/c/25/84/2584b75d-4bd6-4cce-8259-f1d1c65abbb5/content/images/2026/10/abel-and-i-still-1.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://storage.ghost.io/c/25/84/2584b75d-4bd6-4cce-8259-f1d1c65abbb5/content/images/size/w1200/2026/10/abel-and-i-install-1.jpg": {
+  "url": "https://storage.ghost.io/c/25/84/2584b75d-4bd6-4cce-8259-f1d1c65abbb5/content/images/size/w1200/2026/10/abel-and-i-install-1.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://www.frontiersin.org/files/Articles/1936740/xml-images/fpsyg-17-1936740-g001.webp": {
+  "url": "https://www.frontiersin.org/files/Articles/1936740/xml-images/fpsyg-17-1936740-g001.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "doi:10.3389/fpsyg.2026.1936740": {
+  "doi": "10.3389/fpsyg.2026.1936740",
+  "ok": true,
+  "type": "doi",
+  "title": "When a feature becomes a bug: evolutionary mismatch in human–robot interaction",
+  "year": 2026,
+  "venue": "Frontiers in Psychology",
+  "url": "https://doi.org/10.3389/fpsyg.2026.1936740"
+ },
+ "img:https://arxiv.org/html/2612.36989v1/Figs/chat1.PNG": {
+  "url": "https://arxiv.org/html/2612.36989v1/Figs/chat1.PNG",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2612.36989v1/Figs/soulon-notificationin.jpg": {
+  "url": "https://arxiv.org/html/2612.36989v1/Figs/soulon-notificationin.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.36989": {
+  "arxiv": "2612.36989",
+  "ok": true,
+  "type": "arxiv",
+  "title": "The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.36989"
+ },
+ "img:https://arxiv.org/html/2612.36538v1/figures/teaser5.png": {
+  "url": "https://arxiv.org/html/2612.36538v1/figures/teaser5.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2612.36538v1/figures/sound2.png": {
+  "url": "https://arxiv.org/html/2612.36538v1/figures/sound2.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.36538": {
+  "arxiv": "2612.36538",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Designing Accessible Oversight of Household Robots with Blind and Low-Vision People",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.36538"
+ },
+ "img:https://arxiv.org/html/2612.35364v1/figures/fig1-sim-top.jpg": {
+  "url": "https://arxiv.org/html/2612.35364v1/figures/fig1-sim-top.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://arxiv.org/html/2612.35364v1/figures/fig1-sim-bottom.jpg": {
+  "url": "https://arxiv.org/html/2612.35364v1/figures/fig1-sim-bottom.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.35364": {
+  "arxiv": "2612.35364",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Sharing the Sidewalk by Design: Exploring Universal Design Principles for Last-Mile Delivery Robots with and for People of Diverse Abilities",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.35364"
+ },
+ "ytmax:m0H-2tGaYUE": {
+  "url": "https://i.ytimg.com/vi/m0H-2tGaYUE/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:wTlTbC7g0gw": {
+  "url": "https://i.ytimg.com/vi/wTlTbC7g0gw/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

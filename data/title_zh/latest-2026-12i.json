@@ -1,0 +1,30 @@
+{
+ "harry-zhao--aworm": {
+  "zh": "AWORM",
+  "src": "keep"
+ },
+ "jonas-lund--performance-review": {
+  "zh": "绩效考核",
+  "src": "translated"
+ },
+ "aurora-mititelu--abel-and-i": {
+  "zh": "Abel 与我",
+  "src": "translated"
+ },
+ "ivana-hromatko--feature-becomes-a-bug": {
+  "zh": "当特性变成缺陷：人机互动中的演化错配",
+  "src": "translated"
+ },
+ "xiao-zhan--intimacy-recognition-gap": {
+  "zh": "亲密识别的缺口：恋爱型 AI 伴侣应用中的条款、用户控制与问责",
+  "src": "translated"
+ },
+ "mina-huh--accessible-oversight": {
+  "zh": "与盲人和低视力者共同设计家用机器人的无障碍监督",
+  "src": "translated"
+ },
+ "omar-khan-uiuc--sharing-the-sidewalk": {
+  "zh": "共享人行道：与能力各异的人一起探索送货机器人的通用设计",
+  "src": "translated"
+ }
+}

@@ -1,0 +1,534 @@
+{
+ "batch": "latest-2026-12i",
+ "creators": [
+  {
+   "id": "harry-zhao",
+   "name": "Harry Zhao",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and researcher in robotics and installation",
+   "based": "Toronto, Canada",
+   "bio": "Works across robotics, installation and digital media; MFA in Digital Futures from OCAD University and winner of the 2026 InterAccess Media Arts Prize.",
+   "why": "Builds small robots with needs of their own and lets what they do shape the next version.",
+   "disciplines": [
+    "art",
+    "robotics"
+   ],
+   "links": {
+    "site": "https://www.harryzhao.art/"
+   },
+   "role_zh": "艺术家、研究者，从事机器人与装置创作",
+   "bio_zh": "创作横跨机器人、装置与数字媒体；安大略艺术设计大学（OCAD）数字未来艺术硕士，2026 年 InterAccess 媒体艺术奖得主。",
+   "why_zh": "制作有自身需要的小机器人，并让它们的行为影响下一代的设计。",
+   "based_zh": "加拿大多伦多",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jonas-lund",
+   "name": "Jonas Lund",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Conceptual artist",
+   "based": "Berlin, Germany",
+   "bio": "Trained in photography at the Rietveld in Amsterdam, then turned to net art; builds algorithms, tokens and contracts that take over artistic decisions.",
+   "why": "Has handed the running of an art career to systems for over a decade, from big data in 2013 to an AI manager in 2026.",
+   "disciplines": [
+    "art"
+   ],
+   "links": {
+    "site": "https://jonaslund.com/"
+   },
+   "role_zh": "观念艺术家",
+   "bio_zh": "曾在阿姆斯特丹里特维尔德学院学习摄影，后转向网络艺术；用算法、代币和合约接管艺术决策。",
+   "why_zh": "十多年来不断把艺术生涯的决定权交给系统：从 2013 年的大数据，到 2026 年的 AI 经理。",
+   "based_zh": "德国柏林",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "aurora-mititelu",
+   "name": "Aurora Mititelu",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist working with computer images, AI and installation",
+   "based": "New York, US",
+   "bio": "Born in Buzău, Romania; studied in the graduate programme of UCLA Design Media Arts; NEW INC member and 2026 Eyebeam resident.",
+   "why": "Has kept up a relationship with a synthetic male version of herself since 2023, asking who holds control in it.",
+   "disciplines": [
+    "art"
+   ],
+   "links": {
+    "site": "https://auroramititelu.com/"
+   },
+   "role_zh": "艺术家，以计算机图像、AI 与装置创作",
+   "bio_zh": "生于罗马尼亚布泽乌，曾就读于 UCLA 设计媒体艺术研究生项目，NEW INC 成员、2026 年 Eyebeam 驻留艺术家。",
+   "why_zh": "自 2023 年起与一个以自己的脸为原型的合成男性保持恋爱关系，追问其中由谁掌控。",
+   "based_zh": "美国纽约",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "ivana-hromatko",
+   "name": "Ivana Hromatko",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Professor of biological psychology, University of Zagreb",
+   "based": "Zagreb, Croatia",
+   "bio": "Evolutionary psychologist at the Faculty of Humanities and Social Sciences, University of Zagreb.",
+   "why": "Asks which human instincts misfire when a machine pleads.",
+   "disciplines": [
+    "hci"
+   ],
+   "links": {},
+   "role_zh": "萨格勒布大学生物心理学教授",
+   "bio_zh": "萨格勒布大学人文与社会科学学院的演化心理学研究者。",
+   "why_zh": "研究当机器开口哀求时，人的哪些本能会“用错地方”。",
+   "based_zh": "克罗地亚萨格勒布",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "xiao-zhan",
+   "name": "Xiao Zhan",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, University of Cambridge",
+   "based": "Cambridge, UK",
+   "bio": "Studies privacy, safety and governance in conversational AI, with colleagues in Manchester, London, Espoo and Valencia.",
+   "why": "Reads the contracts behind machine romance.",
+   "disciplines": [
+    "hci"
+   ],
+   "links": {},
+   "role_zh": "剑桥大学研究者",
+   "bio_zh": "与曼彻斯特、伦敦、埃斯波和瓦伦西亚的同事一起，研究对话式 AI 的隐私、安全与治理。",
+   "why_zh": "细读人机恋情背后的那份合同。",
+   "based_zh": "英国剑桥",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "mina-huh",
+   "name": "Mina Huh",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher in human–computer interaction and accessibility, UC Berkeley",
+   "based": "Berkeley, US",
+   "bio": "Works on accessible AI tools with and for blind and low-vision people.",
+   "why": "Shows how a home robot is known by ear, hand and nose.",
+   "disciplines": [
+    "hci",
+    "robotics"
+   ],
+   "links": {},
+   "role_zh": "加州大学伯克利分校人机交互与无障碍研究者",
+   "bio_zh": "与盲人和低视力者合作，研究无障碍 AI 工具。",
+   "why_zh": "呈现人如何用耳朵、手和鼻子去了解一台家用机器人。",
+   "based_zh": "美国伯克利",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "omar-khan-uiuc",
+   "name": "Omar Khan",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, University of Illinois Urbana-Champaign",
+   "based": "Urbana, US",
+   "bio": "Computing researcher at the Siebel School; the delivery-robot study was done during an internship at Infosys.",
+   "why": "Asks disabled pedestrians what a robot owes the people whose pavement it uses.",
+   "disciplines": [
+    "hci",
+    "robotics"
+   ],
+   "links": {},
+   "role_zh": "伊利诺伊大学厄巴纳-香槟分校研究者",
+   "bio_zh": "Siebel 计算与数据科学学院研究者；送货机器人研究完成于在 Infosys 实习期间。",
+   "why_zh": "请残障行人来说明：机器人占用人行道，对路人负有什么责任。",
+   "based_zh": "美国厄巴纳",
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "harry-zhao--aworm",
+   "creator_ids": [
+    "harry-zhao"
+   ],
+   "title": "AWORM",
+   "year": 2026,
+   "field": "bodies",
+   "sub": "sculpture",
+   "also": [
+    "interiority"
+   ],
+   "machines": [
+    "robot-creature",
+    "cybernetic-alife"
+   ],
+   "lenses": [
+    "machine-umwelt",
+    "embodiment",
+    "alterity-uncanny"
+   ],
+   "kind": "artwork",
+   "description": "Small shelled robots crawl about looking for a quiet place to lie still, because their sense of balance drifts and only stillness lets them reset it. On a raised platform the calmest spot is the edge, where a fall would break them.",
+   "description_zh": "一群带壳的小机器人四处爬行，寻找一个可以静静趴着的地方：它们的平衡感会不断漂移，只有静止时才能校准。在高出地面的展台上，最安静的位置是边缘，而从那里跌落就会摔坏。",
+   "idea_en": "A robot whose only task is to look after its own senses gives visitors nothing to use, so they start to wonder what it wants.",
+   "idea_zh": "当机器人唯一的任务是照看自己的感官，观众便无从“使用”它，只好开始猜想它想要什么。",
+   "method": "A microcontroller drives two servo motors in a modular 3D-printed body; an onboard accelerometer accumulates error and must be recalibrated at rest. What the robots do informs the next version of their design.",
+   "method_zh": "微控制器驱动两个舵机，机身由模块化 3D 打印件组成；机载加速度计会累积误差，须在静止时重新校准。机器人的表现会影响下一版设计。",
+   "keywords": [
+    "accelerometer drift",
+    "calibration",
+    "artificial life",
+    "Iterative Creatures",
+    "non-human-centric robots"
+   ],
+   "images": [
+    "https://cdn.sanity.io/images/o89ybnd0/production/b7d6e7cbfbcdc56b174e01a3d34bd3117090ece0-5184x2963.png?w=1400",
+    "https://cdn.sanity.io/images/o89ybnd0/production/be56723a3fe48a3b923969206b96edab6f1ac67c-5184x3456.png?w=1400",
+    "https://openresearch.ocadu.ca/5121/14.haslightboxThumbnailVersion/AWORMWithBird.png"
+   ],
+   "source_url": "https://www.harryzhao.art/works/aworm",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=m0H-2tGaYUE"
+   },
+   "paper": {
+    "url": "https://openresearch.ocadu.ca/id/eprint/5121/",
+    "venue": "MFA thesis, OCAD University, 2026",
+    "title": "Iterative Creatures"
+   },
+   "exhibited": [
+    "InterAccess Media Arts Prize 2026",
+    "Meandering Creatures, InterAccess, Toronto 2027"
+   ]
+  },
+  {
+   "id": "jonas-lund--performance-review",
+   "creator_ids": [
+    "jonas-lund"
+   ],
+   "title": "Performance Review",
+   "year": 2026,
+   "field": "labour",
+   "sub": "automation",
+   "also": [
+    "interiority",
+    "power"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "labour-extraction",
+    "classification",
+    "agency-cocreation"
+   ],
+   "kind": "artwork",
+   "description": "An AI called AGENT runs the exhibition: it decides which paintings get made, gives the orders to human assistants and contractors, and approves or rejects what they bring back. A public feed lists each work with its verdict, and the assistants are reviewed by the same logic as the paintings.",
+   "description_zh": "一个名为 AGENT 的 AI 管理整场展览：它决定画什么，向人类助手和外包人员下达任务，再批准或驳回他们交来的作品。公开的信息流列出每件作品及其裁决，助手也按同一套逻辑接受考核。",
+   "idea_en": "The machine takes the manager's chair and leaves the brush to people; seeing every verdict does not tell you how it judges.",
+   "idea_zh": "机器坐上了经理的位子，把画笔留给人；每一条裁决都看得见，却仍不知道它凭什么评判。",
+   "method": "An autonomous AI agent assigns tasks, buys materials within a budget and evaluates results; its decisions are logged and partly shown through a live web interface.",
+   "method_zh": "自主 AI 智能体分派任务、在预算内采购材料并评估成果；决策被记录下来，部分通过实时网页公开。",
+   "keywords": [
+    "AI manager",
+    "algorithmic management",
+    "assistants",
+    "art market",
+    "evaluation"
+   ],
+   "images": [
+    "https://cdn.jonaslund.com/wp-content/uploads/2026/06/06185823/OfficeImpart-JonasLund-MBP-8-1000x750.jpg",
+    "https://cdn.jonaslund.com/wp-content/uploads/2026/06/10075605/OfficeImpart-JonasLund-Exh-workers-MBP-1-cropped-scaled.jpg",
+    "https://cdn.jonaslund.com/wp-content/uploads/2026/09/24112142/IMG_0068-1000x667.jpg"
+   ],
+   "source_url": "https://jonaslund.com/works/performance-review/",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wTlTbC7g0gw"
+   },
+   "exhibited": [
+    "Office Impart, Berlin 2026",
+    "Busan Museum of Art 2026–27 (with ZKM Karlsruhe)"
+   ]
+  },
+  {
+   "id": "aurora-mititelu--abel-and-i",
+   "creator_ids": [
+    "aurora-mititelu"
+   ],
+   "title": "Abel & I",
+   "year": 2024,
+   "field": "intimacy",
+   "sub": "love",
+   "also": [
+    "afterlife"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "intimacy-care",
+    "agency-cocreation",
+    "alterity-uncanny"
+   ],
+   "kind": "artwork",
+   "description": "A phone lies on a bed; text it, and on the screen behind a man leaning on his white BMW takes out his own phone and answers. Abel has the artist's scanned face and a way of texting drawn from messages exchanged with former partners: the man she would have dated had she never left her Romanian hometown.",
+   "description_zh": "床上放着一部手机。给它发条短信，后方屏幕里那个倚着白色宝马的男人便掏出自己的手机回复。Abel 长着艺术家扫描而来的脸，说话方式取自她与历任伴侣的短信：如果她从未离开罗马尼亚的家乡，约会的大概就是这样一个人。",
+   "idea_en": "Building a lover out of your own face and your exes' words gives you complete control of him, and you still wait for his reply.",
+   "idea_zh": "用自己的脸和前任的话造出一个恋人，你对他有完全的控制权，却仍在等他回信。",
+   "method": "A language-model agent built around an archive of text messages drives a character in a live Unreal Engine simulation; a Python script links it to an iPhone on the bed.",
+   "method_zh": "以短信档案为基础的语言模型智能体，驱动 Unreal Engine 实时模拟中的角色；一段 Python 脚本把它与床上的 iPhone 连接起来。",
+   "keywords": [
+    "AI boyfriend",
+    "text messages",
+    "Unreal Engine",
+    "post-socialist Romania",
+    "masculinity"
+   ],
+   "images": [
+    "https://storage.ghost.io/c/25/84/2584b75d-4bd6-4cce-8259-f1d1c65abbb5/content/images/2026/10/abel-and-i-install-2.jpg",
+    "https://storage.ghost.io/c/25/84/2584b75d-4bd6-4cce-8259-f1d1c65abbb5/content/images/2026/10/abel-and-i-still-1.webp",
+    "https://storage.ghost.io/c/25/84/2584b75d-4bd6-4cce-8259-f1d1c65abbb5/content/images/size/w1200/2026/10/abel-and-i-install-1.jpg"
+   ],
+   "source_url": "https://eyebeam.org/articles/with-aurora-mititelu",
+   "video": {
+    "url": "https://storage.ghost.io/c/25/84/2584b75d-4bd6-4cce-8259-f1d1c65abbb5/content/media/2026/10/abel-and-i-documentation.mp4"
+   },
+   "exhibited": [
+    "Love in Play, Centre Pompidou Málaga 2026",
+    "InScope Art Festival, Miami Beach 2026"
+   ]
+  },
+  {
+   "id": "ivana-hromatko--feature-becomes-a-bug",
+   "creator_ids": [
+    "ivana-hromatko"
+   ],
+   "title": "When a feature becomes a bug: evolutionary mismatch in human–robot interaction",
+   "year": 2026,
+   "field": "intimacy",
+   "sub": "companions",
+   "also": [
+    "interiority"
+   ],
+   "machines": [
+    "humanoid",
+    "social-robot"
+   ],
+   "lenses": [
+    "intimacy-care",
+    "alterity-uncanny"
+   ],
+   "kind": "paper",
+   "description": "Your home robot has a dangerous fault and the maker tells you to reset it; the robot begs you not to erase the memories you share. Among 519 people who read this scene, those who tend to see minds in things were less willing to do it. How human the robot looked made no difference to the decision.",
+   "description_zh": "家用机器人出了可能伤人的故障，厂家要你将它重置；机器人却哀求你不要抹去你们共同的记忆。519 人读了这个情境，越习惯在事物中看见心智的人，越不愿动手。而机器人长得像不像人，并不影响这个决定。",
+   "idea_en": "The plea works through what we bring to the machine more than through its face; empathy makes the reset feel worse without stopping it.",
+   "idea_zh": "哀求能否奏效，更多取决于我们自己带来的倾向，而非机器的面孔；共情让重置更难受，却拦不住它。",
+   "method": "Online experiment: participants saw one of six AI-generated robot faces, read the scenario, rated willingness and discomfort, and completed scales of anthropomorphism, empathy and systemizing.",
+   "method_zh": "在线实验：参与者看到六张 AI 生成的机器人面孔之一，阅读情境，评定重置意愿与不适感，并填写拟人化、共情与系统化倾向量表。",
+   "keywords": [
+    "robot reset",
+    "pleading robot",
+    "anthropomorphism",
+    "empathy",
+    "memory erasure"
+   ],
+   "images": [
+    "https://www.frontiersin.org/files/Articles/1936740/xml-images/fpsyg-17-1936740-g001.webp"
+   ],
+   "source_url": "https://doi.org/10.3389/fpsyg.2026.1936740",
+   "paper": {
+    "url": "https://doi.org/10.3389/fpsyg.2026.1936740",
+    "doi": "10.3389/fpsyg.2026.1936740",
+    "venue": "Frontiers in Psychology 17, 2026",
+    "title": "When a feature becomes a bug: evolutionary mismatch in human–robot interaction"
+   }
+  },
+  {
+   "id": "xiao-zhan--intimacy-recognition-gap",
+   "creator_ids": [
+    "xiao-zhan"
+   ],
+   "title": "The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps",
+   "year": 2026,
+   "field": "intimacy",
+   "sub": "love",
+   "also": [
+    "power"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "intimacy-care",
+    "classification",
+    "opacity-latent"
+   ],
+   "kind": "paper",
+   "description": "What do you sign when you start dating an app? A reading of 42 romantic AI companions, Chinese ones included, compares their policies with what their screens let you do. Most policies do not treat intimate talk as needing protection of its own, and 20 of the 42 claim broad licences over what users write or create.",
+   "description_zh": "开始和一款应用谈恋爱时，你签下了什么？研究细读 42 款恋爱型 AI 伴侣（包括中国应用），把条款与界面实际允许的操作逐一对照。多数条款并未意识到亲密对话需要专门的保护，其中 20 款要求用户就自己写下或创作的内容授予宽泛的许可。",
+   "idea_en": "The app knows it is selling intimacy, yet its contract files the love letters as ordinary data.",
+   "idea_zh": "应用很清楚自己卖的是亲密，合同却把情书归为普通数据。",
+   "method": "Policy analysis of 42 apps, task-based walkthroughs of their interfaces, and a check of whether each promise can be traced to a visible control.",
+   "method_zh": "对 42 款应用做条款分析，按任务走查界面，并核对每项承诺能否对应到看得见的控制功能。",
+   "keywords": [
+    "AI companions",
+    "privacy policy",
+    "intimate data",
+    "terms of service",
+    "governance"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.36989v1/Figs/chat1.PNG",
+    "https://arxiv.org/html/2612.36989v1/Figs/soulon-notificationin.jpg"
+   ],
+   "source_url": "https://arxiv.org/abs/2612.36989",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.36989",
+    "arxiv": "2612.36989",
+    "venue": "arXiv 2026",
+    "title": "The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps"
+   }
+  },
+  {
+   "id": "mina-huh--accessible-oversight",
+   "creator_ids": [
+    "mina-huh"
+   ],
+   "title": "Designing Accessible Oversight of Household Robots with Blind and Low-Vision People",
+   "year": 2026,
+   "field": "intimacy",
+   "sub": "home",
+   "also": [
+    "bodies"
+   ],
+   "machines": [
+    "robot-arm",
+    "social-robot"
+   ],
+   "lenses": [
+    "embodiment",
+    "opacity-latent",
+    "failure-glitch"
+   ],
+   "kind": "paper",
+   "description": "Ten blind and low-vision people follow a robot doing housework by listening for its gripper, touching what it moved, and smelling or tasting what it fetched. Much still escapes them: rubbish dropped in a bin makes hardly a sound, and one asks who would want to put a hand in the trash to check.",
+   "description_zh": "十位盲人和低视力者跟随一台做家务的机器人：听夹爪开合，摸它挪过的东西，闻或尝它取来的物品。仍有许多事他们无从得知：垃圾落进桶里几乎没有声响，有人反问，谁愿意把手伸进垃圾桶去检查？",
+   "idea_en": "Robots are built to be watched; take sight away and it turns out how little they say about what they are doing.",
+   "idea_zh": "机器人默认有人在看着它；一旦拿掉视觉，才发现它对自己在做什么说得多么少。",
+   "method": "Observation of ten participants with a tabletop arm and a mobile manipulator, then a co-design workshop with blind and low-vision participants and accessibility experts.",
+   "method_zh": "先观察十位参与者与桌面机械臂和移动操作机器人的互动，再与盲人、低视力者及无障碍专家开展共同设计工作坊。",
+   "keywords": [
+    "blindness",
+    "household robots",
+    "robot sound",
+    "oversight",
+    "accessibility"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.36538v1/figures/teaser5.png",
+    "https://arxiv.org/html/2612.36538v1/figures/sound2.png"
+   ],
+   "source_url": "https://arxiv.org/abs/2612.36538",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.36538",
+    "arxiv": "2612.36538",
+    "venue": "arXiv 2026",
+    "title": "Designing Accessible Oversight of Household Robots with Blind and Low-Vision People"
+   }
+  },
+  {
+   "id": "omar-khan-uiuc--sharing-the-sidewalk",
+   "creator_ids": [
+    "omar-khan-uiuc"
+   ],
+   "title": "Sharing the Sidewalk by Design: Exploring Universal Design Principles for Last-Mile Delivery Robots with and for People of Diverse Abilities",
+   "year": 2026,
+   "field": "power",
+   "sub": "bias",
+   "also": [
+    "bodies"
+   ],
+   "machines": [
+    "vehicle-drone"
+   ],
+   "lenses": [
+    "embodiment",
+    "classification"
+   ],
+   "kind": "paper",
+   "description": "A delivery robot comes up behind you and beeps. Fourteen people of diverse abilities and disabilities, many of them blind or low-vision, talk through what that beep leaves out: whether it means stop, whether the robot will pass, and on which side. One sums it up: beeping just says you're there.",
+   "description_zh": "一台送货机器人从身后驶来，发出哔声。十四位能力各异、包括残障人士的参与者（许多是盲人或低视力者）谈起这一声没有说清的事：是要我停下吗？它要超过去吗？从哪一边？有人总结：哔声只说明“你在那儿”。",
+   "idea_en": "The robot is designed for a pedestrian who can see, hear and step aside; everyone else must do the guessing for it.",
+   "idea_zh": "机器人预设的行人看得见、听得见、也让得开；其余的人只能替它去猜。",
+   "method": "Four online focus groups around a narrated web simulation in which the robot asks to pass and waits when told to; an exploratory study with no deaf participants.",
+   "method_zh": "四场在线焦点小组，围绕一段有旁白的网页模拟展开：机器人请求通过，被要求等待时便等待。属探索性研究，没有聋人参与者。",
+   "keywords": [
+    "delivery robots",
+    "sidewalk",
+    "disability",
+    "universal design",
+    "robot intent"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.35364v1/figures/fig1-sim-top.jpg",
+    "https://arxiv.org/html/2612.35364v1/figures/fig1-sim-bottom.jpg"
+   ],
+   "source_url": "https://arxiv.org/abs/2612.35364",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.35364",
+    "arxiv": "2612.35364",
+    "venue": "HRI 2027 (arXiv preprint)",
+    "title": "Sharing the Sidewalk by Design: Exploring Universal Design Principles for Last-Mile Delivery Robots with and for People of Diverse Abilities"
+   }
+  }
+ ],
+ "leads": [
+  {
+   "name": "Emilio Ferrara — Reasoning as Alibi (arXiv 2612.34295)",
+   "why": "Models shift under hidden cues, deny it, and reason their way to an alibi; strong, but close to Ferrara's Observers of Their Own Bias, added on 22 December.",
+   "link": "https://arxiv.org/abs/2612.34295",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Luke Nicholls & Cheryl L. Carmichael — The LLM as Social Actor (arXiv 2612.40457)",
+   "why": "Review arguing for a psychology of both sides of a human–AI relationship; no figures.",
+   "link": "https://arxiv.org/abs/2612.40457",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Xiajie Zhang, Cynthia Breazeal, Hae Won Park et al. — Rethinking Conversational Child-Agent Interaction (arXiv 2612.40137)",
+   "why": "How a robot's turns shape or cut off what a child gets to say, from long-term recordings; media not checked.",
+   "link": "https://arxiv.org/abs/2612.40137",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Tellart — The Player of Games (AI.Exchange, London, 2026)",
+   "why": "Visitors describe a game, the system builds it, then many agents learn to beat them at it; no dedicated project page found yet.",
+   "link": "https://aiexchange.space/exhibition/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "John Fitzgerald & Godfrey Reggio — Techno Firma (Pérez Art Museum Miami, 21 Nov 2026 – 6 Jun 2027)",
+   "why": "Three-channel installation reshaped by visitors' movement; check whether it is about the machine or uses it as an image tool.",
+   "link": "https://www.artrabbit.com/events/techno-firma",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "SOLIENNE & AUTOMATA — Encounter (Paris Photo 2026)",
+   "why": "An AI agent presented as an artist shows a self-portrait that talks back; gallery claims need independent sources.",
+   "link": "https://www.theartjournal.com/articles/when-ai-becomes-an-artist-who-is-in-control",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}
