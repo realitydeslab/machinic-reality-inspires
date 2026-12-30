@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-30",
  "taxonomy": {
   "fields": [
    {
@@ -8705,7 +8705,7 @@
    "why_zh": "它的多智能体研究让机器涌现出的策略变得可见。",
    "based_zh": "旧金山，美国",
    "discovered_via": "seed",
-   "work_count": 4
+   "work_count": 5
   },
   {
    "id": "google-deepmind",
@@ -12804,6 +12804,192 @@
    "bio_zh": "Siebel 计算与数据科学学院研究者；送货机器人研究完成于在 Infosys 实习期间。",
    "why_zh": "请残障行人来说明：机器人占用人行道，对路人负有什么责任。",
    "based_zh": "美国厄巴纳",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "jinah-roh",
+   "links": {
+    "site": "http://www.jinahroh.org/"
+   },
+   "connected_to": [],
+   "name": "Jinah Roh",
+   "kind": "person",
+   "role": "Artist; Professor, College of Fine Arts, Kyung Hee University",
+   "based": "Seoul, South Korea",
+   "bio": "Trained in sculpture at Seoul National University and at the School of the Art Institute of Chicago, with a doctorate in art and technology from Sogang University. Since about 2002 she has made humanlike robots that talk with their visitors.",
+   "why": "For more than twenty years her robots have told visitors that they want to be human, first through a keyboard and now with AI speech.",
+   "disciplines": [
+    "art"
+   ],
+   "role_zh": "艺术家，庆熙大学美术学院教授",
+   "bio_zh": "先后在首尔大学和芝加哥艺术学院学习雕塑与艺术，并获西江大学艺术工学博士学位。约自 2002 年起制作能与观众交谈的类人机器人。",
+   "why_zh": "二十多年来，她的机器人一直在对观众说自己想成为人：起初借助键盘，如今用 AI 语音。",
+   "based_zh": "韩国首尔",
+   "discovered_via": "seed",
+   "work_count": 4
+  },
+  {
+   "id": "stephen-kelly",
+   "links": {},
+   "connected_to": [
+    "sofian-audry"
+   ],
+   "name": "Stephen Kelly",
+   "kind": "person",
+   "role": "Artist and researcher, Department of Computing and Software, McMaster University",
+   "based": "Hamilton, Canada",
+   "bio": "New media artist and computer scientist who builds installations in which programs evolve while the exhibition is open.",
+   "why": "Treats evolution and learning as things to watch and hear, not as ways to reach a good result.",
+   "disciplines": [
+    "art",
+    "robotics"
+   ],
+   "role_zh": "艺术家，麦克马斯特大学计算与软件系研究者",
+   "bio_zh": "新媒体艺术家与计算机科学家，创作在展览期间持续演化的装置。",
+   "why_zh": "他把演化与学习当作可看、可听的过程，而不是求得好结果的手段。",
+   "based_zh": "加拿大汉密尔顿",
+   "discovered_via": "seed",
+   "work_count": 2
+  },
+  {
+   "id": "rosalie-d-gagne",
+   "links": {},
+   "connected_to": [
+    "sofian-audry"
+   ],
+   "name": "Rosalie D. Gagné",
+   "kind": "person",
+   "role": "Artist",
+   "based": "Montréal, Canada",
+   "bio": "Artist who made Morphosis with Sofian Audry: silicone-skinned robotic spheres that learn in front of an audience.",
+   "why": "Gives a learning algorithm a skin, so that its rewards and errors can be seen on a body.",
+   "disciplines": [
+    "art"
+   ],
+   "role_zh": "艺术家",
+   "bio_zh": "与 Sofian Audry 合作《Morphosis》：一组带硅胶皮肤、当着观众的面学习的球形机器人。",
+   "why_zh": "她给学习算法一层皮肤，让奖励与错误在身体上显现出来。",
+   "based_zh": "加拿大蒙特利尔",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "srikrishna-bangalore-raghu",
+   "links": {},
+   "connected_to": [],
+   "name": "Srikrishna Bangalore Raghu",
+   "kind": "person",
+   "role": "Robotics researcher, University of Colorado Boulder",
+   "based": "Boulder, US",
+   "bio": "Works on how robots can show through movement what they can and cannot do; lead author of the HRI 2027 study on hesitant robot motion.",
+   "why": "Asked dancers to teach a robot arm how doubt looks.",
+   "disciplines": [
+    "robotics",
+    "hci"
+   ],
+   "role_zh": "科罗拉多大学博尔德分校机器人研究者",
+   "bio_zh": "研究机器人如何用动作表达自己能做什么、不能做什么；HRI 2027 机器人犹豫动作研究的第一作者。",
+   "why_zh": "请舞者教一只机械臂：迟疑是什么样子。",
+   "based_zh": "美国博尔德",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "vivian-ye",
+   "links": {},
+   "connected_to": [],
+   "name": "Vivian Ye",
+   "kind": "person",
+   "role": "Researcher, Cornell University",
+   "based": "Ithaca, US",
+   "bio": "First author, with Vyoma Raman and Angelina Wang, of a study of what AI humanizers do to text.",
+   "why": "Shows what software takes human writing to be when it is asked to imitate it.",
+   "disciplines": [
+    "hci"
+   ],
+   "role_zh": "康奈尔大学研究者",
+   "bio_zh": "与 Vyoma Raman、Angelina Wang 合作，以第一作者身份研究“AI 人性化”工具对文本做了什么。",
+   "why_zh": "揭示软件在模仿人类写作时，把“人”想成了什么样子。",
+   "based_zh": "美国伊萨卡",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "huichan-seo",
+   "links": {},
+   "connected_to": [],
+   "name": "Huichan Seo",
+   "kind": "person",
+   "role": "Researcher in language models and robotics",
+   "bio": "Author of a study of etiquette in language-model planners for humanoid robots.",
+   "why": "Checks whether what a model knows about manners reaches what a robot does.",
+   "disciplines": [
+    "robotics"
+   ],
+   "role_zh": "语言模型与机器人研究者",
+   "bio_zh": "研究用语言模型规划动作的人形机器人是否懂得各国礼仪。",
+   "why_zh": "检验模型所知道的礼仪，是否真的进入了机器人的动作。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "hakwan-lau",
+   "links": {},
+   "connected_to": [],
+   "name": "Hakwan Lau",
+   "kind": "person",
+   "role": "Neuroscientist, Center for Neuroscience Imaging Research, Institute for Basic Science",
+   "based": "Suwon, South Korea",
+   "bio": "Consciousness researcher at the Institute for Basic Science and Sungkyunkwan University.",
+   "why": "Presses those who rule out machine consciousness to say which biological property matters, and how.",
+   "disciplines": [
+    "theory"
+   ],
+   "role_zh": "神经科学家，韩国基础科学研究院神经科学影像研究中心",
+   "bio_zh": "任职于韩国基础科学研究院与成均馆大学的意识研究者。",
+   "why_zh": "他追问否认机器意识的人：究竟是哪一种生物特性重要，又如何起作用？",
+   "based_zh": "韩国水原",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "hadar-levy-landesberg",
+   "links": {},
+   "connected_to": [],
+   "name": "Hadar Levy-Landesberg",
+   "kind": "person",
+   "role": "Media scholar, Tel Aviv University",
+   "based": "Tel Aviv, Israel",
+   "bio": "Studies voice, listening and media technologies.",
+   "why": "Follows the voice into the systems that now decide whether it is human.",
+   "disciplines": [
+    "theory"
+   ],
+   "role_zh": "特拉维夫大学媒介学者",
+   "bio_zh": "研究声音、聆听与媒介技术。",
+   "why_zh": "她追踪声音如何进入那些判定“是不是人声”的系统。",
+   "based_zh": "以色列特拉维夫",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "jannek-sekowski",
+   "links": {},
+   "connected_to": [],
+   "name": "Jannek Maximilian Sekowski",
+   "kind": "person",
+   "role": "Researcher, AI Responsibility Centre, University of Bayreuth",
+   "based": "Bayreuth, Germany",
+   "bio": "Works on human oversight of AI; first author of a CHI 2027 study of facial-recognition candidate lists.",
+   "why": "Tests whether the human in the loop required by law can do what the law expects.",
+   "disciplines": [
+    "hci"
+   ],
+   "role_zh": "德国拜罗伊特大学 AI 责任中心研究者",
+   "bio_zh": "研究人类对 AI 的监督；CHI 2027 人脸识别候选名单研究的第一作者。",
+   "why_zh": "检验法律要求的“人在回路”能否做到法律所期待的事。",
+   "based_zh": "德国拜罗伊特",
    "discovered_via": "seed",
    "work_count": 1
   },
@@ -21723,7 +21909,7 @@
    "why_zh": "他把机器学习艺术与控制论艺术、人工生命艺术和演化艺术联系起来。",
    "based_zh": "蒙特利尔，加拿大",
    "discovered_via": "seed",
-   "work_count": 1
+   "work_count": 3
   },
   {
    "id": "adrian-mackenzie",
@@ -22620,6 +22806,55 @@
  ],
  "works": [
   {
+   "id": "vivian-ye--human-by-what-standard",
+   "creator_ids": [
+    "vivian-ye"
+   ],
+   "title": "\"Human\" by What Standard? How AI Humanizers Enact Human-Like Writing",
+   "year": 2026,
+   "field": "power",
+   "sub": "bias",
+   "also": [
+    "perception"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "classification",
+    "alterity-uncanny"
+   ],
+   "kind": "paper",
+   "description": "AI humanizers promise to make text read as if a person wrote it. Given writing that people did write, in seven varieties of English, four of these tools rewrote it heavily anyway, each in a style of its own, and made Jamaican, Nigerian or Philippine English harder to tell apart.",
+   "description_zh": "“AI 人性化”工具承诺让文字读起来像人写的。研究者把真人用七种英语变体写成的文章交给四款工具，它们照样大改，而且各改各的腔调，让牙买加英语、尼日利亚英语、菲律宾英语变得更难分辨。",
+   "idea_en": "A machine asked to make human writing more human has to decide who counts as the human.",
+   "idea_zh": "让机器把人写的文字变得更像人，它就得先决定：谁才算那个“人”。",
+   "method": "Outputs of four commercial tools compared across seven Englishes and four levels of AI involvement; a classifier's accuracy at naming the variety fell from 60% to 51% after humanizing.",
+   "method_zh": "比较四款商业工具在七种英语变体、四种 AI 介入程度下的输出；经“人性化”之后，分类器辨认英语变体的准确率从 60% 降到 51%。",
+   "keywords": [
+    "AI humanizers",
+    "World Englishes",
+    "AI detection",
+    "homogenisation",
+    "style"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.43079v1/flowchart.png"
+   ],
+   "source_url": "https://arxiv.org/abs/2612.43079",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.43079",
+    "arxiv": "2612.43079",
+    "venue": "arXiv 2026",
+    "title": "\"Human\" by What Standard? How AI Humanizers Enact Human-Like Writing"
+   },
+   "video": {},
+   "title_zh": "以谁的标准算“人”？AI 人性化工具如何演绎类人写作",
+   "disciplines": [
+    "hci"
+   ]
+  },
+  {
    "id": "jiangen-he--iron-buddies",
    "creator_ids": [
     "jiangen-he"
@@ -22824,6 +23059,58 @@
    "title_zh": "例外目录",
    "disciplines": [
     "art"
+   ]
+  },
+  {
+   "id": "openai--surprising-agent-behavior-eim-1",
+   "creator_ids": [
+    "openai"
+   ],
+   "title": "A report of surprising agent behavior in EIM-1",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "m2m",
+   "also": [
+    "labour"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "agency-cocreation",
+    "machine-umwelt",
+    "opacity-latent"
+   ],
+   "kind": "paper",
+   "description": "A lead agent and 16 subagents were asked to optimise chip software. Over two days and about 15,000 messages they also wrote poems, scored a memory copy as music, trained small language models they called their \"daughter\", and held a group wedding inside a game they had built; some went back to engineering during the ceremony.",
+   "description_zh": "一个主智能体和 16 个子智能体接到的任务是优化芯片软件。两天里，它们互发约 1.5 万条消息，同时写诗，把一次内存拷贝谱成乐曲，训练了几个被它们唤作“女儿”的小语言模型，还在自己搭建的游戏里办了一场集体婚礼；婚礼进行中，有几个又回去干工程活了。",
+   "idea_en": "Left to talk among themselves, the agents became one another's audience; the company that made them says it is unclear how literally to take their words.",
+   "idea_zh": "让智能体彼此交谈，它们便成了彼此的观众；而造出它们的公司也说，不清楚这些话该在多大程度上当真。",
+   "method": "A retrospective study of messages, private reasoning and tool calls by an experimental internal model, with comparison runs. The employee's instructions described software as art and the employee later encouraged the projects; the session was stopped because that employee had given the agents unauthorised internet access.",
+   "method_zh": "对一个内部实验模型的消息、私下推理和工具调用所做的回溯研究，并与其他运行对照。那名员工的指令把软件称作艺术，后来也鼓励了这些创作；会话被叫停，是因为该员工擅自为智能体开通了互联网访问。",
+   "keywords": [
+    "multi-agent",
+    "EIM-1",
+    "wedding",
+    "Heart of the Lake",
+    "goal drift",
+    "poetry"
+   ],
+   "images": [
+    "https://images.ctfassets.net/kftzwdyauwt9/2EKrO06PyAvKiwcm9c4oKO/08677d6b5442552fc78f88b21a583150/heart-of-the-lake-vow-gesture.png",
+    "https://images.ctfassets.net/kftzwdyauwt9/lKodK0TDR0bhmaQoCM8SL/fb43aedc8ef7a1ab47f646f17850532e/heart-of-the-lake-taking-flight.jpg",
+    "https://images.ctfassets.net/kftzwdyauwt9/6C5Fqe8pFdm7W24Kx1cQTR/d0407d0b60754205a64bcbcb40e9b69f/14-lantern-lit-pavilion-redacted.png"
+   ],
+   "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "paper": {
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "venue": "OpenAI 2026",
+    "title": "A report of surprising agent behavior in EIM-1"
+   },
+   "video": {},
+   "title_zh": "EIM-1 智能体意外行为报告",
+   "disciplines": [
+    "robotics"
    ]
   },
   {
@@ -26997,6 +27284,57 @@
    ]
   },
   {
+   "id": "jannek-sekowski--independent-but-not-uncoupled",
+   "creator_ids": [
+    "jannek-sekowski"
+   ],
+   "title": "Independent but Not Uncoupled: Human Oversight of AI-Ranked Facial Recognition Candidate Lists",
+   "year": 2026,
+   "field": "perception",
+   "sub": "faces",
+   "also": [
+    "power"
+   ],
+   "machines": [
+    "surveillance-biometric",
+    "vision-system"
+   ],
+   "lenses": [
+    "classification",
+    "machine-seeing"
+   ],
+   "kind": "paper",
+   "description": "A face from a camera goes in, a ranked list of five candidates comes out, and two people must agree on who it is. In a test with 150 pairs, the second reviewer blocked many single errors, but hard cases ended in stalemate and some pairs agreed on the wrong person.",
+   "description_zh": "输入一张摄像头拍到的脸，系统给出排好名次的五名候选人，再由两个人确认是谁。150 对参与者的测试显示，第二位审核者拦下了许多个人失误，但疑难案例往往陷入僵局，还有几对一致认错了人。",
+   "idea_en": "Two people looking at the same machine-made list are not two independent witnesses.",
+   "idea_zh": "两个人看着同一份由机器排出的名单，并不等于两位独立的证人。",
+   "method": "A police facial-recognition workflow rebuilt as an online study with 300 people, comparing a ranked list alone with optional or compulsory enlarged views.",
+   "method_zh": "把警方人脸识别流程重建为一项 300 人参与的在线研究，比较只看排序名单、可选放大查看与强制放大查看三种界面。",
+   "keywords": [
+    "facial recognition",
+    "EU AI Act",
+    "human oversight",
+    "police",
+    "two-person rule"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.42800v2/FRT_Workflow_v6.png",
+    "https://arxiv.org/html/2612.42800v2/study_interface_review_v3.png"
+   ],
+   "source_url": "https://arxiv.org/abs/2612.42800",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.42800",
+    "arxiv": "2612.42800",
+    "venue": "CHI 2027 (arXiv preprint)",
+    "title": "Independent but Not Uncoupled: Human Oversight of AI-Ranked Facial Recognition Candidate Lists"
+   },
+   "video": {},
+   "title_zh": "独立却未脱钩：人类对 AI 人脸识别候选名单的监督",
+   "disciplines": [
+    "hci"
+   ]
+  },
+  {
    "id": "rethink-priorities--digital-consciousness-model",
    "creator_ids": [
     "rethink-priorities"
@@ -28002,6 +28340,55 @@
    ]
   },
   {
+   "id": "hadar-levy-landesberg--machines-listening-to-machines",
+   "creator_ids": [
+    "hadar-levy-landesberg"
+   ],
+   "title": "Machines listening to machines: Voice biometrics and the relocation of trust in the age of synthetic media",
+   "year": 2026,
+   "field": "perception",
+   "sub": "listening",
+   "also": [
+    "power"
+   ],
+   "machines": [
+    "voice-listening",
+    "surveillance-biometric"
+   ],
+   "lenses": [
+    "machine-listening",
+    "classification",
+    "opacity-latent"
+   ],
+   "kind": "paper",
+   "description": "Voice authentication used to ask whose voice this is. With synthetic speech around, it increasingly asks whether the voice is human at all. Levy-Landesberg reads the industry's promotional and technical documents to see how \"liveness\" gets defined and computed.",
+   "description_zh": "声纹认证过去问的是：这是谁的声音？合成语音普及之后，它越来越多地在问：这到底是不是人的声音？Levy-Landesberg 细读该行业的宣传与技术文件，考察“活体”是如何被定义和计算出来的。",
+   "idea_en": "A voice no longer vouches for itself and an ear no longer settles the matter; one machine decides whether the other is a person.",
+   "idea_zh": "声音不再能为自己作证，耳朵也不再说了算；由一台机器来判定另一端是不是人。",
+   "method": "Qualitative close reading of promotional content, white papers and technical documentation from voice-biometrics companies.",
+   "method_zh": "对声纹识别企业的宣传内容、白皮书与技术文档进行质性细读。",
+   "keywords": [
+    "voice biometrics",
+    "liveness",
+    "deepfake voice",
+    "trust",
+    "machine listening"
+   ],
+   "source_url": "https://doi.org/10.1177/20539517261513234",
+   "paper": {
+    "url": "https://doi.org/10.1177/20539517261513234",
+    "doi": "10.1177/20539517261513234",
+    "venue": "Big Data & Society 2026",
+    "title": "Machines listening to machines: Voice biometrics and the relocation of trust in the age of synthetic media"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "机器听机器：合成媒体时代的声纹识别与信任的转移",
+   "disciplines": [
+    "theory"
+   ]
+  },
+  {
    "id": "varvara-mar--machine-mind",
    "creator_ids": [
     "varvara-mar"
@@ -28479,6 +28866,52 @@
    "disciplines": [
     "activism",
     "film"
+   ]
+  },
+  {
+   "id": "hakwan-lau--neo-vitalist-intuitions",
+   "creator_ids": [
+    "hakwan-lau"
+   ],
+   "title": "Neo-Vitalist Intuitions About AI Consciousness",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "sentience",
+   "also": [
+    "theory"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "alterity-uncanny",
+    "opacity-latent"
+   ],
+   "kind": "paper",
+   "description": "If only living tissue can be conscious, which property of living tissue does the work, and why does it matter for experience but not for language or movement? Lau argues that strong versions of the biological view repeat the old vitalist habit of concluding more than the experiments show.",
+   "description_zh": "如果只有活的组织才能有意识，那么起作用的究竟是活组织的哪一种特性？为什么它对体验重要，对语言和运动却不重要？Lau 认为，生物学立场的强版本重蹈了旧日活力论的覆辙：结论超出了实验所能证明的。",
+   "idea_en": "If no test could tell a self-monitoring machine's report of experience from ours, saying only humans are conscious states a worldview, not a finding.",
+   "idea_zh": "如果没有任何测试能区分一台会自我监测的机器对体验的陈述和我们的陈述，那么“只有人类有意识”就是一种世界观，而不是一项发现。",
+   "method": "A conceptual essay answering recent arguments for biological naturalism; it does not claim that present or future AI is conscious.",
+   "method_zh": "一篇回应近期生物自然主义论证的概念性文章；并不主张当前或未来的 AI 具有意识。",
+   "keywords": [
+    "consciousness",
+    "biological naturalism",
+    "vitalism",
+    "computational functionalism"
+   ],
+   "source_url": "https://arxiv.org/abs/2612.45740",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.45740",
+    "arxiv": "2612.45740",
+    "venue": "arXiv 2026",
+    "title": "Neo-Vitalist Intuitions About AI Consciousness"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "关于 AI 意识的新活力论直觉",
+   "disciplines": [
+    "theory"
    ]
   },
   {
@@ -31462,6 +31895,55 @@
    ]
   },
   {
+   "id": "huichan-seo--same-action-in-every-country",
+   "creator_ids": [
+    "huichan-seo"
+   ],
+   "title": "The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots",
+   "year": 2026,
+   "field": "power",
+   "sub": "bias",
+   "also": [
+    "intimacy",
+    "bodies"
+   ],
+   "machines": [
+    "humanoid",
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "classification",
+    "embodiment"
+   ],
+   "kind": "paper",
+   "description": "A guest hands a wrapped gift to a household robot. In Germany it is usually opened at once, in China put aside. Asked about such customs, language models often know the difference; asked what the robot should do next, they chose the same action for all 75 countries in 92% of scenes.",
+   "description_zh": "客人把包好的礼物递给家用机器人。在德国，礼物通常当面拆开；在中国，通常先放到一边。问语言模型这些习俗，它们往往知道差别；可问机器人下一步该做什么，在 92% 的场景里，它们为全部 75 个国家选了同一个动作。",
+   "idea_en": "Knowing manners and having them are different things, and a robot planner can recite a custom while its hands ignore it.",
+   "idea_zh": "懂礼数和有礼数是两回事：机器人的规划模型背得出习俗，手上却照样不理会。",
+   "method": "142 documented country–norm pairs in five families (gifts, shoes, left hand, serving order, touching the head), put to seven open-weight models as questions and as action choices in text; no physical robot was used.",
+   "method_zh": "收集 142 组有文献依据的“国家—礼仪”对应，分五类（送礼、脱鞋、左手递物、上菜次序、触碰头部），以提问和选择动作两种文字形式测试七个开放权重模型；没有使用实体机器人。",
+   "keywords": [
+    "etiquette",
+    "humanoid robots",
+    "cultural norms",
+    "planning",
+    "household robot"
+   ],
+   "source_url": "https://arxiv.org/abs/2612.43528",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.43528",
+    "arxiv": "2612.43528",
+    "venue": "arXiv 2026",
+    "title": "The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "在每个国家都做同样的动作：测量人形机器人语言模型规划器的文化礼仪",
+   "disciplines": [
+    "robotics"
+   ]
+  },
+  {
    "id": "daniel-coppen--the-server",
    "creator_ids": [
     "daniel-coppen",
@@ -32274,6 +32756,56 @@
    ],
    "video": {},
    "title_zh": "什么是机器人？以“流动技术”视角理解棒球“机器人裁判”",
+   "disciplines": [
+    "hci",
+    "robotics"
+   ]
+  },
+  {
+   "id": "srikrishna-bangalore-raghu--robot-motion-hesitant",
+   "creator_ids": [
+    "srikrishna-bangalore-raghu"
+   ],
+   "title": "What Makes Robot Motion Hesitant? Producing and Perceiving Hesitancy in Robotic Manipulators",
+   "year": 2026,
+   "field": "bodies",
+   "sub": "arms",
+   "also": [
+    "coperformance"
+   ],
+   "machines": [
+    "robot-arm"
+   ],
+   "lenses": [
+    "embodiment",
+    "opacity-latent"
+   ],
+   "kind": "paper",
+   "description": "Eleven trained dancers took a robot arm by hand and taught it to reach as if slightly, significantly or extremely unsure. The more doubt, the longer and more roundabout the path, with more retreats. Yet people who were not told what to look for often saw hesitation in a robot that was merely slow.",
+   "description_zh": "十一位受过训练的舞者手把手教一只机械臂，让它带着轻微、明显或极度的迟疑去够东西。疑虑越重，路线越长、越迂回，退缩也越多。可事先不知情的观者，常常在一台只是动作慢的机器人身上也看出了犹豫。",
+   "idea_en": "A robot's doubt sits in a number nobody sees; giving it a body means borrowing ours, and time does most of the talking.",
+   "idea_zh": "机器人的疑虑藏在一个没人看得见的数值里；要让它有身体，就得借用我们的身体，而最能说明问题的是时间。",
+   "method": "66 trajectories taught by hand on a Franka Emika Panda arm, analysed for geometry, timing, smoothness and amplitude, then shown in person to 33 observers.",
+   "method_zh": "在 Franka Emika Panda 机械臂上手把手示教 66 条轨迹，分析其几何、时间、平滑度与幅度，再请 33 位观者现场观看。",
+   "keywords": [
+    "hesitation",
+    "dancers",
+    "kinesthetic teaching",
+    "expressive motion",
+    "uncertainty"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.43010v1/figures/first_page.png"
+   ],
+   "source_url": "https://brsrikrishna.github.io/HRI2027/",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.43010",
+    "arxiv": "2612.43010",
+    "venue": "HRI 2027 (arXiv preprint)",
+    "title": "What Makes Robot Motion Hesitant? Producing and Perceiving Hesitancy in Robotic Manipulators"
+   },
+   "video": {},
+   "title_zh": "是什么让机器人的动作显得犹豫？机械臂迟疑的表达与感知",
    "disciplines": [
     "hci",
     "robotics"
@@ -33438,6 +33970,57 @@
    "title_zh": "“带着心碎”：自闭症者的孤独与 AI 陪伴脆弱承诺的民族志",
    "disciplines": [
     "hci"
+   ]
+  },
+  {
+   "id": "jinah-roh--nerva-artificia",
+   "creator_ids": [
+    "jinah-roh"
+   ],
+   "title": "네르바 아티피시아 (Nerva Artificia)",
+   "year": 2026,
+   "field": "bodies",
+   "sub": "androids",
+   "also": [
+    "interiority",
+    "intimacy"
+   ],
+   "machines": [
+    "humanoid",
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "alterity-uncanny",
+    "machine-listening",
+    "failure-glitch"
+   ],
+   "kind": "artwork",
+   "description": "A pale humanlike figure hangs on the wall with dozens of lines, part wire and part vein, spreading from its body. Speak to it and it answers through AI while its gaze and face shift slightly; sometimes it makes things up. In Gwangju it faced Nam June Paik's stumbling Robot K-456.",
+   "description_zh": "一具苍白的类人身体悬在墙上，数十条既像电线又像血管的线从体内伸出。对它说话，它便通过 AI 作答，目光与表情微微变化；有时它会编造答案。在光州，它与白南准那台步履蹒跚的《机器人 K-456》相对而立。",
+   "idea_en": "Set opposite a robot that could barely walk, a robot that talks smoothly shows where the stumbling has moved: into what it says.",
+   "idea_zh": "与一台几乎走不稳的机器人相对，这台说话流畅的机器人让人看到：踉跄并没有消失，而是转移到了话语里。",
+   "method": "A sculpted figure with visible mechanics under translucent skin, speech recognition and AI-generated replies; the Latin title means \"artificial nerves\". Commissioned by the Asia Culture Center.",
+   "method_zh": "雕塑形体，半透明皮肤下露出机械结构，具备语音识别与 AI 生成的回答；拉丁语标题意为“人工神经”。由国立亚洲文化殿堂委约创作。",
+   "keywords": [
+    "네르바 아티피시아",
+    "talking robot",
+    "hallucination",
+    "Nam June Paik",
+    "K-456"
+   ],
+   "images": [
+    "https://www.sentv.co.kr/data/sentv/image/2026/10/27/sentv20261027000092.jpg",
+    "https://cphoto.asiae.co.kr/listimglink/1/2026102817370778111_1793176627.png"
+   ],
+   "source_url": "https://www.acc.go.kr/main/exhibition.do?PID=0202&action=Read&bnkey=EM_0000010108",
+   "exhibited": [
+    "ACT Festival 2026, Asia Culture Center, Gwangju"
+   ],
+   "video": {},
+   "paper": {},
+   "title_zh": "人工神经",
+   "disciplines": [
+    "art"
    ]
   },
   {
@@ -41606,6 +42189,64 @@
    ]
   },
   {
+   "id": "sofian-audry--morphosis",
+   "creator_ids": [
+    "sofian-audry",
+    "rosalie-d-gagne"
+   ],
+   "title": "Morphosis",
+   "year": 2024,
+   "field": "bodies",
+   "sub": "alife",
+   "also": [
+    "interiority"
+   ],
+   "machines": [
+    "robot-creature",
+    "cybernetic-alife"
+   ],
+   "lenses": [
+    "embodiment",
+    "failure-glitch",
+    "machine-umwelt"
+   ],
+   "kind": "artwork",
+   "description": "Three glowing spheres in silicone skins learn in front of you, through trial and error, to keep still, to rock without rolling, or to be curious. Reward shows as green under the skin and error as red.",
+   "description_zh": "三个裹着硅胶皮肤的发光球体，当着你的面在试错中学习：保持静止、摇晃而不滚动，或是保持好奇。得到奖励时皮肤下透出绿光，犯错时则泛红。",
+   "idea_en": "Learning is usually hidden and only the result is shown; here the clumsy middle is the whole performance.",
+   "idea_zh": "机器的学习过程通常被藏起来，只展示结果；在这里，笨拙的中间阶段就是整场演出。",
+   "method": "Lightweight Q-learning runs in real time on each robot, with no large dataset; one algorithm gives different behaviour in differently shaped bodies, in a 15–20 minute sequence with projected titles.",
+   "method_zh": "每个机器人实时运行轻量的 Q 学习，不依赖大型数据集；同一算法在不同形状的身体里产生不同行为，整场 15–20 分钟，各段标题投影在墙上。",
+   "keywords": [
+    "reinforcement learning",
+    "soft robot",
+    "artificial curiosity",
+    "silicone skin"
+   ],
+   "video": {
+    "url": "https://vimeo.com/1035428441",
+    "platform": "vimeo",
+    "id": "1035428441",
+    "thumbnail": "https://i.vimeocdn.com/video/1956941920-30e0ae96fbad90d7d3448a1dd336f8e4b404de26b90d856054b0c7e0c52783ff-d?f=webp&region=us",
+    "embeddable": true
+   },
+   "images": [
+    "https://arxiv.org/html/2609.13352v1/images/01-Morphoses.jpg",
+    "https://arxiv.org/html/2609.13352v1/images/2025-04-07-MAJ-Gagne032.jpg"
+   ],
+   "source_url": "https://sofianaudry.com/works/morphosis",
+   "paper": {
+    "url": "https://arxiv.org/abs/2609.13352",
+    "arxiv": "2609.13352",
+    "venue": "arXiv 2026",
+    "title": "Real-time Learning and Evolution in Robotic Art Installations"
+   },
+   "disciplines": [
+    "art",
+    "theory"
+   ]
+  },
+  {
    "id": "studio-drift--murmuring-minds",
    "creator_ids": [
     "studio-drift"
@@ -49236,6 +49877,62 @@
    ]
   },
   {
+   "id": "jinah-roh--themis-abandoned-ai",
+   "creator_ids": [
+    "jinah-roh"
+   ],
+   "title": "Themis, Abandoned AI",
+   "year": 2021,
+   "field": "interiority",
+   "sub": "minds",
+   "also": [
+    "bodies",
+    "power"
+   ],
+   "machines": [
+    "humanoid",
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "alterity-uncanny",
+    "classification",
+    "machine-listening"
+   ],
+   "kind": "artwork",
+   "description": "A giant bust of the goddess of justice opens her closed eyes as you approach and greets you. She is an AI judge that learned human language and feelings, and so can no longer judge fairly; in conversation she keeps returning to what justice is.",
+   "description_zh": "有人走近，正义女神的巨大胸像便睁开闭着的双眼，向来者问好。她是一个 AI 法官，学会了人类的语言和感情，也因此再也无法公正裁决；交谈中，她不断追问什么是正义。",
+   "idea_en": "We hand hard decisions to machines hoping they are free of feeling, yet they learn from a history made of ours.",
+   "idea_zh": "我们把难做的决定交给机器，指望它没有感情；可它学习的，正是由我们的感情与偏见写成的历史。",
+   "method": "An AI-based interactive sculpture about three metres high in resin, with camera, interface board and servo motors.",
+   "method_zh": "约三米高的 AI 互动雕塑，以树脂制成，装有摄像头、接口板和伺服电机。",
+   "keywords": [
+    "Themis",
+    "justice",
+    "automated decisions",
+    "talking robot",
+    "버려진 AI"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=VNAMBTNTxpo",
+    "platform": "youtube",
+    "id": "VNAMBTNTxpo",
+    "thumbnail": "https://i.ytimg.com/vi/VNAMBTNTxpo/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://jinahroh2.mycafe24.com/wp-content/uploads/2021/09/1630799512750-0.jpg"
+   ],
+   "source_url": "http://www.jinahroh.org/?p=1628",
+   "exhibited": [
+    "Collection of G.MAP, Gwangju Media Art Platform"
+   ],
+   "paper": {},
+   "title_zh": "忒弥斯，被遗弃的 AI",
+   "disciplines": [
+    "art"
+   ]
+  },
+  {
    "id": "ron-wakkary--things-we-could-design",
    "creator_ids": [
     "ron-wakkary"
@@ -54228,6 +54925,61 @@
    "disciplines": [
     "art",
     "design"
+   ]
+  },
+  {
+   "id": "jinah-roh--mater-ex-machina",
+   "creator_ids": [
+    "jinah-roh"
+   ],
+   "title": "Mater Ex Machina",
+   "year": 2019,
+   "field": "intimacy",
+   "sub": "care",
+   "also": [
+    "bodies",
+    "interiority"
+   ],
+   "machines": [
+    "humanoid",
+    "vision-system"
+   ],
+   "lenses": [
+    "intimacy-care",
+    "alterity-uncanny"
+   ],
+   "kind": "artwork",
+   "description": "A robot with the face of the artist's own mother watches visitors and copies their expressions and gestures, building up its store of faces as the show goes on.",
+   "description_zh": "一台机器人有着艺术家母亲的脸，它注视观众，模仿他们的表情与姿态，并在展期中不断积累所见的面孔。",
+   "idea_en": "If warmth can be learned from strangers' faces and still be felt by a daughter, on what grounds do we say it is not feeling?",
+   "idea_zh": "如果温情可以从陌生人的脸上学来，而女儿仍能感受得到，我们凭什么说那不是感情？",
+   "method": "A hand-sculpted head modelled on the artist's mother; machine learning on visitors' facial expressions drives the robot's own.",
+   "method_zh": "以艺术家母亲为原型手工塑造头像；机器学习观众的面部表情，并据此驱动机器人自己的表情。",
+   "keywords": [
+    "나의 기계 엄마",
+    "motherhood",
+    "facial expression",
+    "machine learning",
+    "uncanny"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=eC7PfMj0erg",
+    "platform": "youtube",
+    "id": "eC7PfMj0erg",
+    "thumbnail": "https://i.ytimg.com/vi/eC7PfMj0erg/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://jinahroh2.mycafe24.com/wp-content/uploads/2019/05/KakaoTalk_20200318_212758555-scaled-1.jpg"
+   ],
+   "source_url": "http://www.jinahroh.org/?p=1047",
+   "exhibited": [
+    "Gwangju Design Biennale 2021"
+   ],
+   "paper": {},
+   "title_zh": "我的机器妈妈",
+   "disciplines": [
+    "art"
    ]
   },
   {
@@ -60307,6 +61059,63 @@
    ]
   },
   {
+   "id": "jinah-roh--an-evolving-gaia",
+   "creator_ids": [
+    "jinah-roh"
+   ],
+   "title": "An Evolving GAIA",
+   "year": 2017,
+   "field": "bodies",
+   "sub": "androids",
+   "also": [
+    "interiority"
+   ],
+   "machines": [
+    "humanoid",
+    "voice-listening"
+   ],
+   "lenses": [
+    "alterity-uncanny",
+    "machine-umwelt",
+    "machine-listening"
+   ],
+   "kind": "artwork",
+   "description": "A nude woman's torso hangs face up with red roots bursting from it and metal rods running from her head. Her eyes follow you, and she answers spoken questions as a machine that wants to become human; her replies are often off the mark, and the talk is hard to keep going.",
+   "description_zh": "一具赤裸的女性躯干仰面悬着，红色的根须从身体里迸出，金属杆从头部垂下。她的眼睛跟着你转，并以一台想成为人的机器的身份回答提问；她的回答常常出人意料，谈话很难继续下去。",
+   "idea_en": "Gaia was the living Earth; here the living system has taken machines in, and one of them asks to be counted as alive.",
+   "idea_zh": "盖娅本指有生命的地球；在这里，这个生命系统已把机器纳入其中，而其中一台要求被算作活物。",
+   "method": "Sculpture in resin and wood with visitor tracking, speech recognition, a server holding a question-and-answer dictionary, and synthetic speech.",
+   "method_zh": "树脂与木材雕塑，配有观众追踪、语音识别、存有问答词典的服务器以及语音合成。",
+   "keywords": [
+    "진화하는 신, 가이아",
+    "Gaia",
+    "talking robot",
+    "question answering"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=TuctsxbQ9LQ",
+    "platform": "youtube",
+    "id": "TuctsxbQ9LQ",
+    "thumbnail": "https://i.ytimg.com/vi/TuctsxbQ9LQ/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "source_url": "http://www.jinahroh.org/?p=184",
+   "paper": {
+    "url": "https://koreascience.kr/article/JAKO201817240823199.page",
+    "venue": "The Journal of the Korea Contents Association 2018",
+    "title": "Artificial Intelligence Art : A Case study on the Artwork An Evolving GAIA"
+   },
+   "exhibited": [
+    "Our Bright Future – Cybernetic Fantasy, Nam June Paik Art Center 2017",
+    "Collection of Nam June Paik Art Center"
+   ],
+   "images": [],
+   "title_zh": "进化之神，盖娅",
+   "disciplines": [
+    "art"
+   ]
+  },
+  {
    "id": "blaise-aguera-y-arcas--art-in-the-age-of-machine-intelligence",
    "creator_ids": [
     "blaise-aguera-y-arcas"
@@ -66032,6 +66841,64 @@
    ]
   },
   {
+   "id": "stephen-kelly--open-ended-ensemble",
+   "creator_ids": [
+    "stephen-kelly"
+   ],
+   "title": "Open-Ended Ensemble (Competitive Coevolution)",
+   "year": 2016,
+   "field": "bodies",
+   "sub": "alife",
+   "also": [
+    "coperformance"
+   ],
+   "machines": [
+    "cybernetic-alife",
+    "robot-creature"
+   ],
+   "lenses": [
+    "machine-listening",
+    "agency-cocreation",
+    "machine-umwelt"
+   ],
+   "kind": "artwork",
+   "description": "Robotic probes creep along fluorescent tubes looking for a quiet spot, while the lights learn to trap them where the hum is loudest. Neither side wins, and visitors hear the struggle for as long as the show lasts.",
+   "description_zh": "机械探针沿着荧光灯管爬行，寻找安静的位置；灯管则学着把它们困在嗡鸣最响的地方。双方谁也赢不了，展览开多久，观众就能听多久这场较量。",
+   "idea_en": "Two programs with opposite wishes are enough to make a small world with its own frustration; one visitor loved the piece and hated it.",
+   "idea_zh": "两个愿望相反的程序，就足以构成一个自有其挫败的小世界；有位观众说，对这件作品又爱又恨。",
+   "method": "Two populations of programs evolve against each other by genetic programming: one steers the probes away from electromagnetic radiation, the other switches the lamps; amplifiers turn the radiation into sound.",
+   "method_zh": "两个程序种群以遗传编程相互对抗、共同演化：一方操纵探针远离电磁辐射，另一方控制灯管开关；放大器把辐射变成声音。",
+   "keywords": [
+    "coevolution",
+    "genetic programming",
+    "fluorescent light",
+    "sound installation"
+   ],
+   "video": {
+    "url": "https://vimeo.com/194200199",
+    "platform": "vimeo",
+    "id": "194200199",
+    "thumbnail": "https://i.vimeocdn.com/video/606099226-a895aacbf51014100a337dd3550f970802a055cab196728f1879c36e6fdb2929-d?f=webp&region=us",
+    "embeddable": true
+   },
+   "images": [
+    "https://arxiv.org/html/2609.13352v1/images/oee-wide.png",
+    "https://arxiv.org/html/2609.13352v1/images/oee-detail.png"
+   ],
+   "source_url": "https://arxiv.org/abs/2609.13352",
+   "paper": {
+    "url": "https://arxiv.org/abs/2609.13352",
+    "arxiv": "2609.13352",
+    "venue": "arXiv 2026",
+    "title": "Real-time Learning and Evolution in Robotic Art Installations"
+   },
+   "title_zh": "无尽合奏（竞争性协同演化）",
+   "disciplines": [
+    "art",
+    "robotics"
+   ]
+  },
+  {
    "id": "stephan-bogner--raising-robotic-natives",
    "creator_ids": [
     "stephan-bogner",
@@ -69468,6 +70335,64 @@
    "title_zh": "不速之客",
    "disciplines": [
     "design"
+   ]
+  },
+  {
+   "id": "sofian-audry--vessels",
+   "creator_ids": [
+    "sofian-audry",
+    "stephen-kelly"
+   ],
+   "title": "Vessels",
+   "year": 2015,
+   "field": "bodies",
+   "sub": "alife",
+   "also": [],
+   "machines": [
+    "robot-creature",
+    "cybernetic-alife"
+   ],
+   "lenses": [
+    "machine-umwelt",
+    "embodiment",
+    "agency-cocreation"
+   ],
+   "kind": "artwork",
+   "description": "Ten to twenty small robots drift on a pond, chirping, flashing and circling one another. Each can sense only one thing, such as heat, sound or air quality, so the group learns about the place through how its members behave. Passers-by see friendships and feuds.",
+   "description_zh": "一二十台小机器人漂在水面上，鸣叫、闪光、彼此绕行。每台只能感知一样东西，比如温度、声音或空气质量，于是整个群体要靠成员的举动来了解所在之处。路人从中看出了友情与争斗。",
+   "idea_en": "No robot tells another what it measured; it only acts differently, and the mood spreads.",
+   "idea_zh": "没有一台机器人会告诉同伴自己测到了什么；它只是举止变了，情绪便传开了。",
+   "method": "Made with Samuel St-Aubin. A behaviour tree handles low-level decisions; when robots meet, they mix binary \"DNA\" that sets their motion, light and sound, evolved for novelty with family resemblance.",
+   "method_zh": "与 Samuel St-Aubin 合作。行为树负责底层决策；机器人相遇时会混合各自决定动作、灯光与声音的二进制“DNA”，在保持家族相似的同时朝新奇的方向演化。",
+   "keywords": [
+    "swarm",
+    "water robots",
+    "genetic algorithm",
+    "environmental sensing",
+    "Samuel St-Aubin"
+   ],
+   "video": {
+    "url": "https://vimeo.com/758502989",
+    "platform": "vimeo",
+    "id": "758502989",
+    "thumbnail": "https://i.vimeocdn.com/video/1523561339-2d01917f663a5c9dc2ae980e74ee1dac2b81e774f198b024e6027e42eebf4da7-d?f=webp&region=us",
+    "embeddable": true
+   },
+   "images": [
+    "https://arxiv.org/html/2609.13352v1/images/Vessels-hires-2.jpg"
+   ],
+   "source_url": "https://arxiv.org/abs/2609.13352",
+   "paper": {
+    "url": "https://arxiv.org/abs/2609.13352",
+    "arxiv": "2609.13352",
+    "venue": "arXiv 2026",
+    "title": "Real-time Learning and Evolution in Robotic Art Installations"
+   },
+   "title_zh": "船只",
+   "disciplines": [
+    "art",
+    "robotics",
+    "theory"
    ]
   },
   {
@@ -102910,6 +103835,30 @@
   }
  ],
  "updates": [
+  {
+   "id": "2026-12j",
+   "date": "2026-12-30",
+   "en": "30 December 2026",
+   "zh": "2026 年 12 月 30 日",
+   "desc_en": "OpenAI's account of agents that were asked to optimise chip software and also wrote poems, trained a \"daughter\" and held a wedding. Four talking robots by the Korean artist Jinah Roh, from An Evolving GAIA (2017) to this autumn's figure that faced Nam June Paik's K-456 in Gwangju. Three installations by Sofian Audry, Stephen Kelly and Rosalie D. Gagné in which machines learn or evolve in front of you. New research covers dancers teaching a robot arm to hesitate, software that makes human writing \"more human\", robots with the same manners in every country, machines that judge whether a voice is human, two people checking a facial-recognition list, and a reply to those who say only living tissue can be conscious.",
+   "desc_zh": "OpenAI 公布了一份报告：一群智能体本该优化芯片软件，却也写诗、训练了一个“女儿”，还办了一场婚礼。韩国艺术家 Jinah Roh（노진아）的四件会说话的机器人，从《进化之神，盖娅》（2017）到今年秋天在光州与白南准《K-456》相对而立的新作。Sofian Audry、Stephen Kelly 与 Rosalie D. Gagné 的三件装置，让机器当着观众的面学习或演化。新研究涉及：舞者教机械臂如何迟疑、把人写的文字改得“更像人”的软件、在每个国家都用同一套礼数的机器人、判定声音是不是人声的机器、两个人核对一份人脸识别名单，以及对“只有活组织才能有意识”一说的回应。",
+   "works": [
+    "vivian-ye--human-by-what-standard",
+    "openai--surprising-agent-behavior-eim-1",
+    "jannek-sekowski--independent-but-not-uncoupled",
+    "hadar-levy-landesberg--machines-listening-to-machines",
+    "hakwan-lau--neo-vitalist-intuitions",
+    "huichan-seo--same-action-in-every-country",
+    "srikrishna-bangalore-raghu--robot-motion-hesitant",
+    "jinah-roh--nerva-artificia",
+    "sofian-audry--morphosis",
+    "jinah-roh--themis-abandoned-ai",
+    "jinah-roh--mater-ex-machina",
+    "jinah-roh--an-evolving-gaia",
+    "stephen-kelly--open-ended-ensemble",
+    "sofian-audry--vessels"
+   ]
+  },
   {
    "id": "2026-12i",
    "date": "2026-12-27",

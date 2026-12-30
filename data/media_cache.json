@@ -24499,5 +24499,226 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "img:https://images.ctfassets.net/kftzwdyauwt9/2EKrO06PyAvKiwcm9c4oKO/08677d6b5442552fc78f88b21a583150/heart-of-the-lake-vow-gesture.png": {
+  "url": "https://images.ctfassets.net/kftzwdyauwt9/2EKrO06PyAvKiwcm9c4oKO/08677d6b5442552fc78f88b21a583150/heart-of-the-lake-vow-gesture.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://images.ctfassets.net/kftzwdyauwt9/lKodK0TDR0bhmaQoCM8SL/fb43aedc8ef7a1ab47f646f17850532e/heart-of-the-lake-taking-flight.jpg": {
+  "url": "https://images.ctfassets.net/kftzwdyauwt9/lKodK0TDR0bhmaQoCM8SL/fb43aedc8ef7a1ab47f646f17850532e/heart-of-the-lake-taking-flight.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://images.ctfassets.net/kftzwdyauwt9/6C5Fqe8pFdm7W24Kx1cQTR/d0407d0b60754205a64bcbcb40e9b69f/14-lantern-lit-pavilion-redacted.png": {
+  "url": "https://images.ctfassets.net/kftzwdyauwt9/6C5Fqe8pFdm7W24Kx1cQTR/d0407d0b60754205a64bcbcb40e9b69f/14-lantern-lit-pavilion-redacted.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://www.sentv.co.kr/data/sentv/image/2026/10/27/sentv20261027000092.jpg": {
+  "url": "https://www.sentv.co.kr/data/sentv/image/2026/10/27/sentv20261027000092.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://cphoto.asiae.co.kr/listimglink/1/2026102817370778111_1793176627.png": {
+  "url": "https://cphoto.asiae.co.kr/listimglink/1/2026102817370778111_1793176627.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:VNAMBTNTxpo": {
+  "url": "https://www.youtube.com/watch?v=VNAMBTNTxpo",
+  "ok": true,
+  "platform": "youtube",
+  "id": "VNAMBTNTxpo",
+  "title": "테미스, 버려진 AI",
+  "author": "노진아",
+  "thumbnail": "https://i.ytimg.com/vi/VNAMBTNTxpo/hqdefault.jpg"
+ },
+ "img:https://jinahroh2.mycafe24.com/wp-content/uploads/2021/09/1630799512750-0.jpg": {
+  "url": "https://jinahroh2.mycafe24.com/wp-content/uploads/2021/09/1630799512750-0.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:eC7PfMj0erg": {
+  "url": "https://www.youtube.com/watch?v=eC7PfMj0erg",
+  "ok": true,
+  "platform": "youtube",
+  "id": "eC7PfMj0erg",
+  "title": "나의기계엄마2",
+  "author": "노진아",
+  "thumbnail": "https://i.ytimg.com/vi/eC7PfMj0erg/hqdefault.jpg"
+ },
+ "img:https://jinahroh2.mycafe24.com/wp-content/uploads/2019/05/KakaoTalk_20200318_212758555-scaled-1.jpg": {
+  "url": "https://jinahroh2.mycafe24.com/wp-content/uploads/2019/05/KakaoTalk_20200318_212758555-scaled-1.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:TuctsxbQ9LQ": {
+  "url": "https://www.youtube.com/watch?v=TuctsxbQ9LQ",
+  "ok": true,
+  "platform": "youtube",
+  "id": "TuctsxbQ9LQ",
+  "title": "진화하는신 가이아/ 2017 (백남준아트센터 소장)",
+  "author": "노진아",
+  "thumbnail": "https://i.ytimg.com/vi/TuctsxbQ9LQ/hqdefault.jpg"
+ },
+ "video:vimeo:1035428441": {
+  "url": "https://vimeo.com/1035428441",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "1035428441",
+  "embeddable": true,
+  "title": "Morphosis / Sofian Audry &amp; Rosalie D. Gagné / 2024",
+  "thumbnail": "https://i.vimeocdn.com/video/1956941920-30e0ae96fbad90d7d3448a1dd336f8e4b404de26b90d856054b0c7e0c52783ff-d?f=webp&region=us"
+ },
+ "img:https://arxiv.org/html/2609.13352v1/images/01-Morphoses.jpg": {
+  "url": "https://arxiv.org/html/2609.13352v1/images/01-Morphoses.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://arxiv.org/html/2609.13352v1/images/2025-04-07-MAJ-Gagne032.jpg": {
+  "url": "https://arxiv.org/html/2609.13352v1/images/2025-04-07-MAJ-Gagne032.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2609.13352": {
+  "arxiv": "2609.13352",
+  "ok": true,
+  "type": "arxiv",
+  "error": "HTTPError: HTTP Error 429: Unknown Error",
+  "unverified": true
+ },
+ "video:vimeo:194200199": {
+  "url": "https://vimeo.com/194200199",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "194200199",
+  "embeddable": true,
+  "title": "Open Ended Ensemble (Competitive Coevolution)",
+  "thumbnail": "https://i.vimeocdn.com/video/606099226-a895aacbf51014100a337dd3550f970802a055cab196728f1879c36e6fdb2929-d?f=webp&region=us"
+ },
+ "img:https://arxiv.org/html/2609.13352v1/images/oee-wide.png": {
+  "url": "https://arxiv.org/html/2609.13352v1/images/oee-wide.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2609.13352v1/images/oee-detail.png": {
+  "url": "https://arxiv.org/html/2609.13352v1/images/oee-detail.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:vimeo:758502989": {
+  "url": "https://vimeo.com/758502989",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "758502989",
+  "embeddable": true,
+  "title": "Vessels",
+  "thumbnail": "https://i.vimeocdn.com/video/1523561339-2d01917f663a5c9dc2ae980e74ee1dac2b81e774f198b024e6027e42eebf4da7-d?f=webp&region=us"
+ },
+ "img:https://arxiv.org/html/2609.13352v1/images/Vessels-hires-2.jpg": {
+  "url": "https://arxiv.org/html/2609.13352v1/images/Vessels-hires-2.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://arxiv.org/html/2612.43010v1/figures/first_page.png": {
+  "url": "https://arxiv.org/html/2612.43010v1/figures/first_page.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.43010": {
+  "arxiv": "2612.43010",
+  "ok": true,
+  "type": "arxiv",
+  "error": "HTTPError: HTTP Error 429: Unknown Error",
+  "unverified": true
+ },
+ "img:https://arxiv.org/html/2612.43079v1/flowchart.png": {
+  "url": "https://arxiv.org/html/2612.43079v1/flowchart.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.43079": {
+  "arxiv": "2612.43079",
+  "ok": true,
+  "type": "arxiv",
+  "error": "HTTPError: HTTP Error 429: Unknown Error",
+  "unverified": true
+ },
+ "arxiv:2612.43528": {
+  "arxiv": "2612.43528",
+  "ok": true,
+  "type": "arxiv",
+  "error": "HTTPError: HTTP Error 429: Unknown Error",
+  "unverified": true
+ },
+ "doi:10.1177/20539517261513234": {
+  "doi": "10.1177/20539517261513234",
+  "ok": true,
+  "type": "doi",
+  "title": "Machines listening to machines: Voice biometrics and the relocation of trust in the age of synthetic media",
+  "year": 2026,
+  "venue": "Big Data &amp; Society",
+  "url": "https://doi.org/10.1177/20539517261513234"
+ },
+ "img:https://arxiv.org/html/2612.42800v2/FRT_Workflow_v6.png": {
+  "url": "https://arxiv.org/html/2612.42800v2/FRT_Workflow_v6.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2612.42800v2/study_interface_review_v3.png": {
+  "url": "https://arxiv.org/html/2612.42800v2/study_interface_review_v3.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.42800": {
+  "arxiv": "2612.42800",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Independent but Not Uncoupled: Human Oversight of AI-Ranked Facial Recognition Candidate Lists",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.42800"
+ },
+ "arxiv:2612.45740": {
+  "arxiv": "2612.45740",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Neo-Vitalist Intuitions About AI Consciousness",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.45740"
+ },
+ "ytmax:VNAMBTNTxpo": {
+  "url": "https://i.ytimg.com/vi/VNAMBTNTxpo/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:eC7PfMj0erg": {
+  "url": "https://i.ytimg.com/vi/eC7PfMj0erg/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:TuctsxbQ9LQ": {
+  "url": "https://i.ytimg.com/vi/TuctsxbQ9LQ/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

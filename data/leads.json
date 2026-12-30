@@ -951,6 +951,86 @@
   "batch": "latest-2026-12i"
  },
  {
+  "name": "Jin, Lowy, Chang et al. — \"The Robot Was Listening to Me\" (ACM THRI, Dec 2026)",
+  "why": "Young adults with intellectual and developmental disabilities guide an LLM robot dog as its teachers; strong relational angle, only the abstract was read and no image found.",
+  "link": "https://doi.org/10.1145/3874551",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12j"
+ },
+ {
+  "name": "Yanki Margalit et al. — Language Models Mishear Their Own Accents (arXiv 2612.40636)",
+  "why": "Models describe their own writing style badly and pick up the habits of other models; good for machine self-knowledge.",
+  "link": "https://arxiv.org/abs/2612.40636",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12j"
+ },
+ {
+  "name": "Altoe & Leite — Who Is \"You\"? What Context Interventions Reveal About Language Model Self-Reports (arXiv 2612.46129)",
+  "why": "Tests whether a model's self-reports are about itself; not read in full.",
+  "link": "https://arxiv.org/abs/2612.46129",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12j"
+ },
+ {
+  "name": "Yan Gong et al. — Giving LLM Agents a Body (arXiv 2612.43096)",
+  "why": "A command-line coding agent operates a humanoid through short commands and gets a receipt after each motion; mostly engineering, check for video.",
+  "link": "https://arxiv.org/abs/2612.43096",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12j"
+ },
+ {
+  "name": "Michael F. Xu, Bilge Mutlu et al. — Breaking into Robotics (arXiv 2612.44303)",
+  "why": "Seven months with the Reachy Mini owner community and the upkeep that keeps their robots alive.",
+  "link": "https://arxiv.org/abs/2612.44303",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12j"
+ },
+ {
+  "name": "Jeong Hyeryeon — From Śūnyatā; Kwon Hyewon — The Evolutionary Algorithm of Coral Scientist R (ACT Festival 2026, Gwangju)",
+  "why": "ACC commissions: a machine driven by visitors' breath and a soft-robotic coral work; find project pages and images.",
+  "link": "http://www.gjtnews.com/news/articleView.html?idxno=433375",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12j"
+ },
+ {
+  "name": "Vali Fugulin — TRACES: The Grief Processor (ACT Festival 2026)",
+  "why": "VR documentary for four people on mourning; check whether the machine is its subject.",
+  "link": "https://m.sedaily.com/article/20099106",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12j"
+ },
+ {
+  "name": "Lucia Rebolino — Mean Prognosticator; Maya Man — Forever & Always, Everything, Yours (Plus Ultra, Dataland, Los Angeles, to 15 Mar 2027)",
+  "why": "Twelve-screen work on what AI weather models miss, and a karaoke without a singer in which the model grunts along; one press source so far.",
+  "link": "https://www.theartnewspaper.com/2026/12/10/dataland-artists-in-residence-exhibition-plus-ultra-artificial-intelligence",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12j"
+ },
+ {
+  "name": "Rachel Lee Hovnanian — Miles (2026)",
+  "why": "Artist takes an AI humanoid to Miami Art Week events as her companion; only press features found.",
+  "link": "https://www.wlrn.org/arts-culture/2026-12-08/miami-art-week-doubled-down-on-ai-but-artists-have-mixed-feelings",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12j"
+ },
+ {
+  "name": "Sber & Boris Eifman Dance Academy — robot ballet (Nov 2026)",
+  "why": "Ballet students with humanoids at a company conference; corporate showcase, check for independent reviews.",
+  "link": "https://www.uzdaily.uz/en/sber-unveils-ballet-show-featuring-students-and-humanoid-robots/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12j"
+ },
+ {
   "name": "Sondra Perry — netherrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr 1.0.3 (2016)",
   "why": "Video juxtaposing the Windows 'blue screen of death', police violence and an avatar of the artist (The Kitchen, Resident Evil, 2016).",
   "link": "https://en.wikipedia.org/wiki/Sondra_Perry",

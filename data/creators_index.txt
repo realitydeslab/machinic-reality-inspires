@@ -280,7 +280,9 @@ groove-x | GROOVE X | 1 works
 guo-cheng | Guo Cheng | 4 works
 guy-ben-ary | Guy Ben-Ary | 3 works
 guy-laban | Guy Laban | 1 works
+hadar-levy-landesberg | Hadar Levy-Landesberg | 1 works
 hagit-keysar | Hagit Keysar | 1 works
+hakwan-lau | Hakwan Lau | 1 works
 halsey-burgund | Halsey Burgund | 1 works
 hanna-haaslahti | Hanna Haaslahti | 1 works
 hans-block | Hans Block | 1 works
@@ -311,6 +313,7 @@ hsu-chia-wei | Hsu Chia-Wei | 1 works
 huang-yi | Huang Yi | 1 works
 hubert-dreyfus | Hubert Dreyfus | 1 works
 hugh-herr | Hugh Herr | 1 works
+huichan-seo | Huichan Seo | 1 works
 huiqian-lai | Huiqian Lai | 2 works
 human-computer-integration-lab | Human Computer Integration Lab (University of Chicago) | 1 works
 humanising-autonomy | Humanising Autonomy (Maya Pindeus, Leslie Nooteboom, Raunaq Bose, Adam Bernstein) | 1 works
@@ -347,6 +350,7 @@ james-vlahos | James Vlahos | 2 works
 jan-betley | Jan Betley | 1 works
 jan-zuiderveld | Jan Zuiderveld | 1 works
 janelle-shane | Janelle Shane | 1 works
+jannek-sekowski | Jannek Maximilian Sekowski | 1 works
 jared-moore | Jared Moore | 1 works
 jasia-reichardt | Jasia Reichardt | 1 works
 jason-edward-lewis | Jason Edward Lewis | 2 works
@@ -370,6 +374,7 @@ jiayi-young | Jiayi Young | 1 works
 jibo-inc | Jibo, Inc. | 1 works
 jill-magid | Jill Magid | 2 works
 jill-walker-rettberg | Jill Walker Rettberg | 1 works
+jinah-roh | Jinah Roh | 4 works
 jing-cai-liu | Jing-cai Liu | 1 works
 joana-moll | Joana Moll | 5 works
 joanna-zylinska | Joanna Zylinska | 2 works
@@ -631,7 +636,7 @@ nozomu-kubota | Nozomu Kubota | 2 works
 nye-thompson | Nye Thompson | 2 works
 oio | oio | 1 works
 omar-khan-uiuc | Omar Khan | 1 works
-openai | OpenAI | 4 works
+openai | OpenAI | 5 works
 oriza-hirata | Oriza Hirata | 3 works
 orlan | ORLAN | 1 works
 ory-laboratory | Ory Laboratory | 1 works
@@ -732,6 +737,7 @@ ron-wakkary | Ron Wakkary | 2 works
 rongjun-ma | Rongjun Ma | 1 works
 rongxing-li | Rongxing Li | 1 works
 rosa-menkman | Rosa Menkman | 1 works
+rosalie-d-gagne | Rosalie D. Gagné | 1 works
 ross-goodwin | Ross Goodwin | 2 works
 ruairi-glynn | Ruairi Glynn | 1 works
 ruben-pater | Ruben Pater | 2 works
@@ -795,7 +801,7 @@ simone-rebaudengo | Simone Rebaudengo | 1 works
 six-silberman | M. Six Silberman | 1 works
 so-kanno | So Kanno | 4 works
 sofia-isupova | Sofia Isupova | 1 works
-sofian-audry | Sofian Audry | 1 works
+sofian-audry | Sofian Audry | 3 works
 sofie-burgos-thorsen | Sofie Burgos-Thorsen | 1 works
 sondra-perry | Sondra Perry | 1 works
 sonia-kennebeck | Sonia Kennebeck | 1 works
@@ -806,6 +812,7 @@ spencer-chang | Spencer Chang | 1 works
 spike-jonze | Spike Jonze | 1 works
 sputniko | Sputniko! (Hiromi Ozaki) | 2 works
 squarepusher | Squarepusher | 1 works
+srikrishna-bangalore-raghu | Srikrishna Bangalore Raghu | 1 works
 stahl-stenslie | Stahl Stenslie | 1 works
 stanislaw-lem | Stanisław Lem | 1 works
 stanley-kubrick | Stanley Kubrick | 1 works
@@ -817,6 +824,7 @@ steph-maj-swanson | Steph Maj Swanson | 1 works
 stephan-bogner | Stephan Bogner | 1 works
 stephan-von-huene | Stephan von Huene | 2 works
 stephanie-dinkins | Stephanie Dinkins | 5 works
+stephen-kelly | Stephen Kelly | 2 works
 sterling-crispin | Sterling Crispin | 1 works
 steve-mann | Steve Mann | 1 works
 steve-omohundro | Steve Omohundro | 1 works
@@ -895,6 +903,7 @@ vincent-fournier | Vincent Fournier | 1 works
 vinzenz-aubry | Vinzenz Aubry | 1 works
 virginia-eubanks | Virginia Eubanks | 1 works
 vishal-kumaraswamy | Vishal Kumaraswamy | 1 works
+vivian-ye | Vivian Ye | 1 works
 vladan-joler | Vladan Joler | 5 works
 w-grey-walter | W. Grey Walter | 2 works
 w-ross-ashby | W. Ross Ashby | 2 works

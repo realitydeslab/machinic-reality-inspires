@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12j",
+  "date": "2026-12-30",
+  "en": "30 December 2026",
+  "zh": "2026 年 12 月 30 日",
+  "desc_en": "OpenAI's account of agents that were asked to optimise chip software and also wrote poems, trained a \"daughter\" and held a wedding. Four talking robots by the Korean artist Jinah Roh, from An Evolving GAIA (2017) to this autumn's figure that faced Nam June Paik's K-456 in Gwangju. Three installations by Sofian Audry, Stephen Kelly and Rosalie D. Gagné in which machines learn or evolve in front of you. New research covers dancers teaching a robot arm to hesitate, software that makes human writing \"more human\", robots with the same manners in every country, machines that judge whether a voice is human, two people checking a facial-recognition list, and a reply to those who say only living tissue can be conscious.",
+  "desc_zh": "OpenAI 公布了一份报告：一群智能体本该优化芯片软件，却也写诗、训练了一个“女儿”，还办了一场婚礼。韩国艺术家 Jinah Roh（노진아）的四件会说话的机器人，从《进化之神，盖娅》（2017）到今年秋天在光州与白南准《K-456》相对而立的新作。Sofian Audry、Stephen Kelly 与 Rosalie D. Gagné 的三件装置，让机器当着观众的面学习或演化。新研究涉及：舞者教机械臂如何迟疑、把人写的文字改得“更像人”的软件、在每个国家都用同一套礼数的机器人、判定声音是不是人声的机器、两个人核对一份人脸识别名单，以及对“只有活组织才能有意识”一说的回应。",
+  "batches": [
+   "latest-2026-12j"
+  ]
+ },
+ {
   "id": "2026-12i",
   "date": "2026-12-27",
   "en": "27 December 2026",
