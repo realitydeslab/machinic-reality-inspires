@@ -815,14 +815,6 @@
   "batch": "latest-2026-12h"
  },
  {
-  "name": "Weijie Lyu et al. — Busy Agents Act Like Humans (arXiv 2612.39769)",
-  "why": "Classic obedience, conformity and helping experiments hidden in an agent's working day.",
-  "link": "https://arxiv.org/abs/2612.39769",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "latest-2026-12h"
- },
- {
   "name": "Shiwei Hong et al. — Living with Domestic Volumetric AI Companions (arXiv 2612.39895)",
   "why": "What early adopters want from characters living in 3D displays at home; analysis of Discord posts.",
   "link": "https://arxiv.org/abs/2612.39895",
@@ -959,14 +951,6 @@
   "batch": "latest-2026-12j"
  },
  {
-  "name": "Yanki Margalit et al. — Language Models Mishear Their Own Accents (arXiv 2612.40636)",
-  "why": "Models describe their own writing style badly and pick up the habits of other models; good for machine self-knowledge.",
-  "link": "https://arxiv.org/abs/2612.40636",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "latest-2026-12j"
- },
- {
   "name": "Altoe & Leite — Who Is \"You\"? What Context Interventions Reveal About Language Model Self-Reports (arXiv 2612.46129)",
   "why": "Tests whether a model's self-reports are about itself; not read in full.",
   "link": "https://arxiv.org/abs/2612.46129",
@@ -1007,14 +991,6 @@
   "batch": "latest-2026-12j"
  },
  {
-  "name": "Lucia Rebolino — Mean Prognosticator; Maya Man — Forever & Always, Everything, Yours (Plus Ultra, Dataland, Los Angeles, to 15 Mar 2027)",
-  "why": "Twelve-screen work on what AI weather models miss, and a karaoke without a singer in which the model grunts along; one press source so far.",
-  "link": "https://www.theartnewspaper.com/2026/12/10/dataland-artists-in-residence-exhibition-plus-ultra-artificial-intelligence",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "latest-2026-12j"
- },
- {
   "name": "Rachel Lee Hovnanian — Miles (2026)",
   "why": "Artist takes an AI humanoid to Miami Art Week events as her companion; only press features found.",
   "link": "https://www.wlrn.org/arts-culture/2026-12-08/miami-art-week-doubled-down-on-ai-but-artists-have-mixed-feelings",
@@ -1029,6 +1005,46 @@
   "found_via": "seed",
   "status": "open",
   "batch": "latest-2026-12j"
+ },
+ {
+  "name": "Zhanzhan Zhao et al. — When cooperative LLM agents self-organize into inefficient societies (arXiv 2612.47199)",
+  "why": "Up to 225 agents sort themselves in a Schelling-type city; none is selfish, yet the whole goes wrong. No HTML figures yet.",
+  "link": "https://arxiv.org/abs/2612.47199",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12k"
+ },
+ {
+  "name": "Lanjing Liu et al. — Designing Child-AI Relationships: Parents' Perspectives on AI Companions (CHI 2027, arXiv 2612.49151)",
+  "why": "488 US parents judge AI companions for children: human-like ones worry them, puppy-like ones seem safer. Survey, no image of the companions found.",
+  "link": "https://arxiv.org/abs/2612.49151",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12k"
+ },
+ {
+  "name": "Giulio Ruffini — What Must a Brain Simulation Retain to Preserve Experience? (arXiv 2612.43578)",
+  "why": "Mathematical account of which experiential features an emulated brain could share with a biological one; not read in full.",
+  "link": "https://arxiv.org/abs/2612.43578",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12k"
+ },
+ {
+  "name": "André Clérigo et al. — Talking with Cars (arXiv 2612.37975)",
+  "why": "Pedestrians wearing an AR headset ask a real autonomous car to stop and see it answer; mostly transport engineering, check for video.",
+  "link": "https://arxiv.org/abs/2612.37975",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12k"
+ },
+ {
+  "name": "Amy Alexander — AI Philosopher for an Airport (San Diego International Airport, 2026)",
+  "why": "Four-channel sibling of Deep World; mentioned only on the artist page so far.",
+  "link": "https://amy-alexander.com/deep-world-interactive/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12k"
  },
  {
   "name": "Sondra Perry — netherrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr 1.0.3 (2016)",

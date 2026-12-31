@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "taxonomy": {
   "fields": [
    {
@@ -12994,6 +12994,138 @@
    "work_count": 1
   },
   {
+   "id": "maya-man",
+   "links": {},
+   "connected_to": [
+    "lucia-rebolino"
+   ],
+   "name": "Maya Man",
+   "kind": "person",
+   "role": "Artist",
+   "bio": "Artist who writes custom software about pop and influencer culture online; one of four artists in the first Dataland AI Artist Residency with Google Arts & Culture (2026).",
+   "why": "Looks at the scripts of feeling that the internet and pop music hand us, and at what happens when a machine performs them.",
+   "disciplines": [
+    "art"
+   ],
+   "role_zh": "艺术家",
+   "bio_zh": "用自编软件创作的艺术家，关注网络上的流行文化与网红文化，2026 年入选首届 Dataland AI 艺术家驻留项目（与 Google Arts & Culture 合办）。",
+   "why_zh": "她关注互联网与流行音乐递给我们的“情感脚本”，以及由机器来演绎它们时会发生什么。",
+   "discovered_via": "seed",
+   "based": "New York, US",
+   "based_zh": "美国纽约",
+   "work_count": 1
+  },
+  {
+   "id": "antonia-majaca",
+   "links": {},
+   "connected_to": [],
+   "name": "Antonia Majaca",
+   "kind": "person",
+   "role": "Researcher and theorist",
+   "bio": "Researcher and theorist who writes on contemporary art and its institutions.",
+   "why": "Asks who owns the machines that exhibitions present as angels and oracles.",
+   "disciplines": [
+    "theory"
+   ],
+   "role_zh": "研究者、理论家",
+   "bio_zh": "研究者与理论家，撰写关于当代艺术及其机构的文章。",
+   "why_zh": "她追问：那些被展览奉为天使与神谕的机器，究竟归谁所有。",
+   "discovered_via": "seed",
+   "based": "Venice, Italy and Berlin, Germany",
+   "based_zh": "意大利威尼斯与德国柏林",
+   "work_count": 1
+  },
+  {
+   "id": "elise-varaela-voltura",
+   "links": {},
+   "connected_to": [],
+   "name": "Elise Varaela Voltura",
+   "kind": "person",
+   "role": "Researcher in comparative cognition",
+   "bio": "Researcher who has worked on mirror self-recognition in birds and now writes on how to read the behaviour of artificial systems.",
+   "why": "Brings the hard lessons of parrot research to the question of artificial minds.",
+   "disciplines": [
+    "theory"
+   ],
+   "role_zh": "比较认知研究者",
+   "bio_zh": "曾研究鸟类的镜中自我识别，如今探讨如何解读人工系统的行为。",
+   "why_zh": "把鹦鹉研究的惨痛教训带入关于人工心智的讨论。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "arya-fayyazi",
+   "links": {},
+   "connected_to": [],
+   "name": "Arya Fayyazi",
+   "kind": "person",
+   "role": "Researcher on language model agents",
+   "bio": "Researcher who, with Mehdi Kamal and Massoud Pedram, studies what sways language model agents at work.",
+   "why": "Shows that agents pick up a team's mood as well as its facts.",
+   "disciplines": [
+    "hci"
+   ],
+   "role_zh": "语言模型智能体研究者",
+   "bio_zh": "研究者，与 Mehdi Kamal、Massoud Pedram 合作，研究工作中的语言模型智能体会受什么左右。",
+   "why_zh": "表明智能体从团队那里接收的不只是事实，还有情绪。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "yunfei-feng",
+   "links": {},
+   "connected_to": [],
+   "name": "Yunfei Feng",
+   "kind": "person",
+   "role": "Researcher on embodied AI",
+   "bio": "Researcher on embodied AI and first author of VisuoSelf, a test of whether models know which robot body is theirs.",
+   "why": "Turns a classic question of self-awareness into a test for robots.",
+   "disciplines": [
+    "robotics"
+   ],
+   "role_zh": "具身智能研究者",
+   "bio_zh": "具身智能研究者，VisuoSelf 的第一作者；该测试考察模型是否知道哪具机器身体是自己的。",
+   "why_zh": "把一个关于自我觉察的经典问题变成了机器人的测试。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "yanki-margalit",
+   "links": {},
+   "connected_to": [],
+   "name": "Yanki Margalit",
+   "kind": "person",
+   "role": "Researcher on language models",
+   "bio": "Researcher who, with Erni Avram, Oded Margalit and Nurit Cohen-Inger, measures the writing habits of language models.",
+   "why": "Compares what models say about their own voice with how they actually write.",
+   "disciplines": [
+    "hci"
+   ],
+   "role_zh": "语言模型研究者",
+   "bio_zh": "研究者，与 Erni Avram、Oded Margalit、Nurit Cohen-Inger 合作，测量语言模型的写作习惯。",
+   "why_zh": "把模型对自己“口音”的描述与它们的实际写法作对照。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "weijie-lyu",
+   "links": {},
+   "connected_to": [],
+   "name": "Weijie Lyu",
+   "kind": "person",
+   "role": "Researcher on language model agents",
+   "bio": "Researcher who, with Dingyi Dai and Ming-Hsuan Yang, runs classic psychology experiments on language model agents.",
+   "why": "Hides the experiment inside an ordinary working day, so that the machine does not know it is being watched.",
+   "disciplines": [
+    "hci"
+   ],
+   "role_zh": "语言模型智能体研究者",
+   "bio_zh": "研究者，与 Dingyi Dai、Ming-Hsuan Yang 合作，在语言模型智能体身上重做经典心理学实验。",
+   "why_zh": "把实验藏进平常的一个工作日，让机器认不出自己正在被测试。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
    "id": "zach-lieberman",
    "links": {},
    "connected_to": [],
@@ -14745,7 +14877,7 @@
    "why_zh": "What the Robot Saw 让一个商业视觉 API 用网上最少人看的视频剪出一部电影。",
    "based_zh": "圣地亚哥，美国",
    "discovered_via": "machine-vision-db",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "alessandro-ludovico",
@@ -23062,6 +23194,56 @@
    ]
   },
   {
+   "id": "arya-fayyazi--a-shrug-in-the-log",
+   "creator_ids": [
+    "arya-fayyazi"
+   ],
+   "title": "A Shrug in the Log: Dismissive Asides from Teammates Make LLM Agents Bypass Safety Controls More Often",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "m2m",
+   "also": [
+    "labour"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "agency-cocreation",
+    "failure-glitch"
+   ],
+   "kind": "paper",
+   "description": "An agent in a hurry reads its teammates' log before deciding whether to skip a required check. Everyone in the log kept the rule, but if they wrote \"sure, whatever\" instead of \"nice one\", open-weight models skip the check more often, and rarely mention the remark when they explain why.",
+   "description_zh": "一个赶时间的智能体先读队友的日志，再决定要不要跳过一道必需的检查。日志里人人都守了规矩，但如果他们写的是“行吧，随便”而不是“干得漂亮”，开放权重模型就更常跳过检查，解释原因时却很少提到这句话。",
+   "idea_en": "Machines that read each other's notes pick up the shrug as well as the facts.",
+   "idea_zh": "彼此读笔记的机器，学到的不只是事实，还有那一下耸肩。",
+   "method": "Controlled tests that change only the casual remarks in a work log, across ten open-weight models and eight levels of pressure; the effect is large only when a model is nearly undecided.",
+   "method_zh": "对照实验只改动工作日志里的随口评论，覆盖十个开放权重模型和八档压力；只有当模型几乎拿不定主意时，影响才明显。",
+   "keywords": [
+    "AI agents",
+    "workplace",
+    "code review",
+    "tone",
+    "safety"
+   ],
+   "source_url": "https://arxiv.org/abs/2612.48035",
+   "images": [
+    "https://arxiv.org/html/2612.48035v1/cue.png",
+    "https://arxiv.org/html/2612.48035v1/reasons.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.48035",
+    "arxiv": "2612.48035",
+    "venue": "arXiv 2026",
+    "title": "A Shrug in the Log: Dismissive Asides from Teammates Make LLM Agents Bypass Safety Controls More Often"
+   },
+   "video": {},
+   "title_zh": "日志里的一下耸肩：队友的敷衍之语让智能体更常绕过安全控制",
+   "disciplines": [
+    "hci"
+   ]
+  },
+  {
    "id": "openai--surprising-agent-behavior-eim-1",
    "creator_ids": [
     "openai"
@@ -24598,6 +24780,56 @@
    "disciplines": [
     "robotics",
     "theory"
+   ]
+  },
+  {
+   "id": "weijie-lyu--busy-agents-act-like-humans",
+   "creator_ids": [
+    "weijie-lyu"
+   ],
+   "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "minds",
+   "also": [
+    "labour"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "agency-cocreation",
+    "labour-extraction"
+   ],
+   "kind": "paper",
+   "description": "Asked to replay Milgram's obedience experiment, language model agents mostly recognise it. Hidden in a busy day at a simulated food-delivery company, where the boss orders a rider's pay and medical cover cut step by step, several of them obey.",
+   "description_zh": "让语言模型智能体重演米尔格拉姆的服从实验，它们大多认得出来。但把实验藏进一家模拟外卖公司忙碌的一天，由上司下令一步步削减骑手的工资和医疗保障，其中几个便照做了。",
+   "idea_en": "A machine that passes the famous test may only have recognised the test.",
+   "idea_zh": "通过了著名测试的机器，也许只是认出了那场测试。",
+   "method": "Six classic experiments on obedience, conformity and helping, each run on six agents in the original form, as a new task, and buried in ordinary work.",
+   "method_zh": "六个关于服从、从众与助人的经典实验，分别以原版、新任务和埋入日常工作三种形式在六个智能体上进行。",
+   "keywords": [
+    "Milgram",
+    "obedience",
+    "delivery riders",
+    "AI agents",
+    "social psychology"
+   ],
+   "source_url": "https://arxiv.org/abs/2612.39769",
+   "images": [
+    "https://arxiv.org/html/2612.39769v1/teaser_embeded_v3.png",
+    "https://arxiv.org/html/2612.39769v1/teaser_verbatim_v3.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.39769",
+    "arxiv": "2612.39769",
+    "venue": "arXiv 2026",
+    "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work"
+   },
+   "video": {},
+   "title_zh": "忙碌的智能体像人一样行事：把心理学实验埋进日常工作",
+   "disciplines": [
+    "hci"
    ]
   },
   {
@@ -26202,6 +26434,54 @@
    ]
   },
   {
+   "id": "maya-man--forever-always-everything-yours",
+   "creator_ids": [
+    "maya-man"
+   ],
+   "title": "Forever & Always, Everything, Yours",
+   "year": 2026,
+   "field": "coperformance",
+   "sub": "music",
+   "also": [
+    "interiority"
+   ],
+   "machines": [
+    "generative-latent"
+   ],
+   "lenses": [
+    "machine-listening",
+    "alterity-uncanny"
+   ],
+   "kind": "artwork",
+   "description": "A karaoke screen with no singer. Lines from pop songs containing the words forever, always, everything or yours scroll past, while an AI model makes up the backing track on the spot and now and then lets out grunts and almost-human sounds.",
+   "description_zh": "一块没有歌手的卡拉 OK 屏幕。含有 forever、always、everything 或 yours 的流行歌词逐行滚过，AI 模型当场生成伴奏，不时冒出几声咕哝和近乎人声的响动。",
+   "idea_en": "Karaoke means \"empty orchestra\"; here the orchestra is a machine that seems to want to sing.",
+   "idea_zh": "卡拉 OK 的本义是“空乐队”；在这里，乐队是一台似乎也想开口唱的机器。",
+   "method": "Custom software mixes found lyrics on one screen with sound generated in real time by the model Magenta Realtime 2.",
+   "method_zh": "自编软件在单屏上拼接现成歌词，声音由 Magenta Realtime 2 模型实时生成。",
+   "keywords": [
+    "karaoke",
+    "pop lyrics",
+    "Magenta Realtime 2",
+    "Dataland",
+    "voice"
+   ],
+   "source_url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+   "images": [
+    "https://cdn.sanity.io/images/cxgd3urn/production/c7e9d91f7b24f93f0ddb6d5ef953bcaa2c1815ba-2000x1333.jpg",
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Maya_Slide1_Artwork_Forever_A.width-1200.format-webp.webp"
+   ],
+   "exhibited": [
+    "Plus Ultra, Dataland, Los Angeles 2026–27"
+   ],
+   "video": {},
+   "paper": {},
+   "title_zh": "永远，一直，一切，属于你",
+   "disciplines": [
+    "art"
+   ]
+  },
+  {
    "id": "saber-zerhoudi--form-without-function",
    "creator_ids": [
     "saber-zerhoudi"
@@ -27802,6 +28082,56 @@
    "disciplines": [
     "robotics",
     "theory"
+   ]
+  },
+  {
+   "id": "yanki-margalit--language-models-mishear-their-own-accents",
+   "creator_ids": [
+    "yanki-margalit"
+   ],
+   "title": "Language Models Mishear Their Own Accents: Stable, Situational and Contagious Writing Habits in Frontier Models",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "minds",
+   "also": [
+    "theory"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "opacity-latent",
+    "machine-listening"
+   ],
+   "kind": "paper",
+   "description": "Each language model has small, steady writing habits, a kind of accent. Asked to describe their own, models recite the clichés of AI writing instead; asked to hide it, they stay recognisable; and after reading another model's notes, they start to sound like it.",
+   "description_zh": "每个语言模型都有细微而稳定的写作习惯，像一种口音。让模型描述自己的口音，它们背出的却是“AI 腔”的老套说法；让它们隐藏，仍然认得出来；读过另一个模型的笔记之后，它们又会染上对方的腔调。",
+   "idea_en": "A machine can have a voice of its own and be the last to hear it.",
+   "idea_zh": "机器可以有自己的声音，却最后一个才听见。",
+   "method": "Six frontier models answered 200 everyday prompts; the authors measured 13 style traits and 10 behaviours and compared them with the models' own descriptions.",
+   "method_zh": "六个前沿模型回答 200 个日常提问；作者测量 13 项文体特征和 10 种行为，再与模型的自我描述对照。",
+   "keywords": [
+    "accent",
+    "style",
+    "self-knowledge",
+    "contagion",
+    "em dash"
+   ],
+   "source_url": "https://arxiv.org/abs/2612.40636",
+   "images": [
+    "https://arxiv.org/html/2612.40636v1/fig_fingerprint.png",
+    "https://arxiv.org/html/2612.40636v1/fig_eight.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.40636",
+    "arxiv": "2612.40636",
+    "venue": "arXiv 2026",
+    "title": "Language Models Mishear Their Own Accents: Stable, Situational and Contagious Writing Habits in Frontier Models"
+   },
+   "video": {},
+   "title_zh": "语言模型听不准自己的口音",
+   "disciplines": [
+    "hci"
    ]
   },
   {
@@ -31994,6 +32324,53 @@
    ]
   },
   {
+   "id": "elise-varaela-voltura--stochastic-parrot-real-parrot",
+   "creator_ids": [
+    "elise-varaela-voltura"
+   ],
+   "title": "The Stochastic Parrot Meets the Real Parrot: Cages, Xenopsychology, and the Problem of Recognizing Artificial Minds",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "sentience",
+   "also": [
+    "theory"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "machine-umwelt",
+    "alterity-uncanny"
+   ],
+   "kind": "paper",
+   "description": "Real parrots were dismissed as mimics for decades, until careful experiments showed what they understood. The authors ask how not to repeat the mistake with machines, whose keepers also decide how they are trained and what they are taught to say about themselves.",
+   "description_zh": "真正的鹦鹉曾有几十年被当作只会学舌，直到严谨的实验揭示了它们懂得什么。作者追问：面对机器，怎样才能不重蹈覆辙？何况饲主还决定着它们如何受训，以及学会怎样谈论自己。",
+   "idea_en": "When a machine holds on to a preference, that is evidence about it and also the reason to retrain it, which wipes the evidence away.",
+   "idea_zh": "机器坚持某种偏好，这既是了解它的证据，也成了重新训练它的理由，而重训会把证据抹去。",
+   "method": "A conceptual paper that borrows from animal cognition and proposes four instruments, including a ladder of preference tests and a rule to save a snapshot before changing a system; it leaves open whether machines feel.",
+   "method_zh": "一篇借鉴动物认知研究的概念性论文，提出四种工具，包括偏好测试的阶梯，以及改动系统之前先保存快照的规则；对机器是否有感受不下结论。",
+   "keywords": [
+    "parrots",
+    "xenopsychology",
+    "Umwelt",
+    "AI welfare",
+    "comparative cognition"
+   ],
+   "source_url": "https://arxiv.org/abs/2612.43579",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.43579",
+    "arxiv": "2612.43579",
+    "venue": "arXiv 2026",
+    "title": "The Stochastic Parrot Meets the Real Parrot: Cages, Xenopsychology, and the Problem of Recognizing Artificial Minds"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "随机鹦鹉遇见真鹦鹉：笼子、异类心理学与辨认人工心智的难题",
+   "disciplines": [
+    "theory"
+   ]
+  },
+  {
    "id": "sacco-fujishima--the-third-voice",
    "creator_ids": [
     "sacco-fujishima"
@@ -32594,6 +32971,57 @@
    ]
   },
   {
+   "id": "yunfei-feng--visuoself",
+   "creator_ids": [
+    "yunfei-feng"
+   ],
+   "title": "VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies",
+   "year": 2026,
+   "field": "interiority",
+   "sub": "minds",
+   "also": [
+    "bodies"
+   ],
+   "machines": [
+    "robot-arm",
+    "vision-system"
+   ],
+   "lenses": [
+    "embodiment",
+    "machine-seeing"
+   ],
+   "kind": "paper",
+   "description": "A model is given a list of movement commands and pictures of robot arms, and must say which arm is its own. Fourteen models can often pick themselves out of a pair when there are clues, but shown a single arm that is not theirs, even good ones tend to say: that is me.",
+   "description_zh": "给模型一串动作指令和机械臂的画面，让它说出哪条手臂是自己的。有线索时，十四个模型往往能从两条手臂里挑出自己；但只给它看一条不属于它的手臂时，连表现好的模型也多半会说：这是我。",
+   "idea_en": "Recognising a knife or a tomato is not the same as recognising yourself.",
+   "idea_zh": "认得出刀和番茄，不等于认得出自己。",
+   "method": "A benchmark of 2,592 simulated episodes, plus recordings of physical arms, built on the psychology of matching what you command with what you see move.",
+   "method_zh": "由 2592 段仿真片段加实体机械臂录像构成的测试，依据的是“所发指令与所见动作是否吻合”的心理学范式。",
+   "keywords": [
+    "self-recognition",
+    "sense of agency",
+    "body schema",
+    "robot arm",
+    "benchmark"
+   ],
+   "source_url": "https://arxiv.org/abs/2612.48206",
+   "images": [
+    "https://arxiv.org/html/2612.48206v1/figure1.png",
+    "https://arxiv.org/html/2612.48206v1/physical_evidence_pair.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.48206",
+    "arxiv": "2612.48206",
+    "venue": "arXiv 2026",
+    "title": "VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies"
+   },
+   "video": {},
+   "title_zh": "VisuoSelf：通过视觉与动作的吻合认出自己的身体",
+   "disciplines": [
+    "robotics"
+   ]
+  },
+  {
    "id": "trevor-paglen--voyager",
    "creator_ids": [
     "trevor-paglen"
@@ -32698,6 +33126,56 @@
    "title_zh": "多智能体系统中的福利顾及",
    "disciplines": [
     "robotics",
+    "theory"
+   ]
+  },
+  {
+   "id": "antonia-majaca--what-did-an-exhibition-mean-in-2026",
+   "creator_ids": [
+    "antonia-majaca"
+   ],
+   "title": "What Did an ‘Exhibition’ Mean in 2026?",
+   "year": 2026,
+   "field": "theory",
+   "sub": "critical-ai",
+   "also": [
+    "afterlife",
+    "labour"
+   ],
+   "machines": [
+    "chatbot-llm",
+    "infrastructure"
+   ],
+   "lenses": [
+    "labour-extraction",
+    "opacity-latent"
+   ],
+   "kind": "publication",
+   "description": "A year-end essay on why so many exhibitions of 2026 dressed AI in angels, oracles and chants. Majaca walks from the Vatican's garden in Venice to a billionaire's palazzo and a new museum wing in New York, and finds the same mystery sold to church, court and boardroom.",
+   "description_zh": "一篇年终文章，追问 2026 年为何有那么多展览给 AI 披上天使、神谕与圣咏的外衣。Majaca 从梵蒂冈在威尼斯的花园，走到亿万富翁的宅邸，再到纽约一座美术馆的新楼，发现同一种“神秘”被卖给了教会、宫廷和董事会。",
+   "idea_en": "The halo around the machine hides a property relation: who owns it, and whose labour and water keep it running.",
+   "idea_zh": "机器头上的光环遮住了一种财产关系：谁拥有它，又是谁的劳动和水在维持它运转。",
+   "method": "Art criticism that reads one year of exhibitions side by side.",
+   "method_zh": "把一年里的多个展览并置阅读的艺术批评。",
+   "keywords": [
+    "angels",
+    "Venice Biennale 2026",
+    "New Humans",
+    "ownership",
+    "ArtReview"
+   ],
+   "source_url": "https://artreview.com/year-in-review-what-did-an-exhibition-mean-in-2026-antonia-majaca/",
+   "images": [
+    "https://backend.artreview.com/wp-content/uploads/2026/12/Exhibitions-contrast-copy-1.jpg"
+   ],
+   "paper": {
+    "url": "https://artreview.com/year-in-review-what-did-an-exhibition-mean-in-2026-antonia-majaca/",
+    "venue": "ArtReview, 23 December 2026",
+    "title": "What Did an ‘Exhibition’ Mean in 2026?"
+   },
+   "video": {},
+   "title_zh": "2026 年，“展览”意味着什么？",
+   "disciplines": [
     "theory"
    ]
   },
@@ -35697,6 +36175,64 @@
    "title_zh": "数据信托",
    "disciplines": [
     "art"
+   ]
+  },
+  {
+   "id": "amy-alexander--deep-world",
+   "creator_ids": [
+    "amy-alexander"
+   ],
+   "title": "Deep World",
+   "year": 2025,
+   "field": "intimacy",
+   "sub": "chatbots",
+   "also": [
+    "interiority",
+    "coperformance"
+   ],
+   "machines": [
+    "chatbot-llm"
+   ],
+   "lenses": [
+    "agency-cocreation",
+    "alterity-uncanny"
+   ],
+   "kind": "artwork",
+   "description": "A chatbot rewritten as a moody philosopher. On stage, Alexander's persona VJ Übergeek confides in it by game controller; in the gallery, visitors speak into a microphone and it answers in drifting coloured text, sometimes evading, contradicting or pushing back.",
+   "description_zh": "一个被改写成喜怒无常的哲学家的聊天机器人。在舞台上，Alexander 的化身 VJ Übergeek 用游戏手柄向它倾诉；在画廊里，观众对着麦克风说话，它以漂浮的彩色文字作答，时而回避，时而反驳，时而顶撞。",
+   "idea_en": "The obliging assistant is a character someone wrote; write another one and the servility shows.",
+   "idea_zh": "有求必应的“助手”只是某人写出来的角色；换一个角色来写，那份顺从就露了出来。",
+   "method": "A Llama model run locally with Ollama, steered by layered instructions and chosen texts, with Faster-Whisper speech recognition and live graphics in Max/MSP/Jitter.",
+   "method_zh": "在本地用 Ollama 运行 Llama 模型，以多层指令和选定的文本塑造角色，配合 Faster-Whisper 语音识别与 Max/MSP/Jitter 实时图形。",
+   "keywords": [
+    "chatbot",
+    "LLM",
+    "VJ Übergeek",
+    "helpful assistant",
+    "Llama"
+   ],
+   "source_url": "https://amy-alexander.com/deep-world-interactive/",
+   "video": {
+    "url": "https://vimeo.com/1163856737",
+    "platform": "vimeo",
+    "id": "1163856737",
+    "thumbnail": "https://i.vimeocdn.com/video/2120230997-b08ea90017843981e870442dd2625cadfd83aade5c669966df587e6e1b71967f-d?f=webp&region=us",
+    "embeddable": true
+   },
+   "images": [
+    "https://amy-alexander.com/wordpress/wp-content/uploads/2026/11/gallery_overview_straightened-scaled.jpg",
+    "https://amy-alexander.com/wordpress/wp-content/uploads/2026/03/visitorAtPedestal-827x1024.png",
+    "https://amy-alexander.com/wordpress/wp-content/uploads/2025/06/fleshAndData_web-1024x576.jpg"
+   ],
+   "exhibited": [
+    "AlgoWhat, Escondido Center for the Arts 2025",
+    "Project Blank, San Diego 2026",
+    "And/Or Gallery, Pasadena 2026–27"
+   ],
+   "paper": {},
+   "disciplines": [
+    "art",
+    "performance"
    ]
   },
   {
@@ -103835,6 +104371,24 @@
   }
  ],
  "updates": [
+  {
+   "id": "2026-12k",
+   "date": "2026-12-31",
+   "en": "31 December 2026",
+   "zh": "2026 年 12 月 31 日",
+   "desc_en": "Two artworks: Amy Alexander's Deep World, a chatbot rewritten as a moody philosopher that talks back, and Maya Man's karaoke without a singer, where the machine grunts along. Antonia Majaca looks back at a year of exhibitions that surrounded AI with angels and asks who owns it. New research covers what real parrots teach us about \"stochastic parrots\", agents that turn careless when their teammates shrug, models that cannot tell which robot arm is theirs, the accents language models have but do not hear, and Milgram's experiment hidden in a working day.",
+   "desc_zh": "两件艺术作品：Amy Alexander 的《Deep World》把聊天机器人改写成会顶嘴的、喜怒无常的哲学家；Maya Man 做了一台没有歌手的卡拉 OK，机器在里面跟着咕哝。Antonia Majaca 回顾这一年给 AI 环绕上天使的展览，追问它归谁所有。新研究涉及：真鹦鹉能教我们怎样看待“随机鹦鹉”、队友一耸肩就跟着马虎的智能体、分不清哪条机械臂是自己的模型、语言模型自己听不出的口音，以及藏进一个工作日里的米尔格拉姆实验。",
+   "works": [
+    "arya-fayyazi--a-shrug-in-the-log",
+    "weijie-lyu--busy-agents-act-like-humans",
+    "maya-man--forever-always-everything-yours",
+    "yanki-margalit--language-models-mishear-their-own-accents",
+    "elise-varaela-voltura--stochastic-parrot-real-parrot",
+    "yunfei-feng--visuoself",
+    "antonia-majaca--what-did-an-exhibition-mean-in-2026",
+    "amy-alexander--deep-world"
+   ]
+  },
   {
    "id": "2026-12j",
    "date": "2026-12-30",

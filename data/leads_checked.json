@@ -1878,6 +1878,43 @@
   "note": "Project page read and photo verified 2026-12-22."
  },
  {
+  "name": "Weijie Lyu et al. — Busy Agents Act Like Humans (arXiv 2612.39769)",
+  "why": "Classic obedience, conformity and helping experiments hidden in an agent's working day.",
+  "link": "https://arxiv.org/abs/2612.39769",
+  "found_via": "seed",
+  "status": "covered",
+  "batch": "latest-2026-12h",
+  "work_ids": [
+   "weijie-lyu--busy-agents-act-like-humans"
+  ],
+  "note": "Paper read and figures verified 2026-12-31."
+ },
+ {
+  "name": "Yanki Margalit et al. — Language Models Mishear Their Own Accents (arXiv 2612.40636)",
+  "why": "Models describe their own writing style badly and pick up the habits of other models; good for machine self-knowledge.",
+  "link": "https://arxiv.org/abs/2612.40636",
+  "found_via": "seed",
+  "status": "covered",
+  "batch": "latest-2026-12j",
+  "work_ids": [
+   "yanki-margalit--language-models-mishear-their-own-accents"
+  ],
+  "note": "Paper read and figures verified 2026-12-31."
+ },
+ {
+  "name": "Lucia Rebolino — Mean Prognosticator; Maya Man — Forever & Always, Everything, Yours (Plus Ultra, Dataland, Los Angeles, to 15 Mar 2027)",
+  "why": "Twelve-screen work on what AI weather models miss, and a karaoke without a singer in which the model grunts along; one press source so far.",
+  "link": "https://www.theartnewspaper.com/2026/12/10/dataland-artists-in-residence-exhibition-plus-ultra-artificial-intelligence",
+  "found_via": "seed",
+  "status": "covered",
+  "batch": "latest-2026-12j",
+  "work_ids": [
+   "maya-man--forever-always-everything-yours",
+   "lucia-rebolino--mean-prognosticator"
+  ],
+  "note": "Mean Prognosticator was already in (latest-2026-12); Maya Man added 2026-12-31."
+ },
+ {
   "name": "Tomás Laurenzo — Memoirs of the Blind (2018)",
   "why": "Installation that captures and shows visitors only when the face detector sees their eyes closed; in the machine-vision database; laurenzo.net/projects/memoirs-of-the-blind/.",
   "link": "https://laurenzo.net/projects/memoirs-of-the-blind/",

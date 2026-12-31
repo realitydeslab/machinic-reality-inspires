@@ -2,7 +2,7 @@
 
 A catalog of the most salient artworks, robot art, performances, speculative design and research that reflect on AI and machines, read through machine phenomenology: machine perception, machine bodies, machine interiority, intimacy and care, memory and afterlives, labour and infrastructure, classification and power. Works that merely use AI to generate images are left out. Compiled by Reality Design Lab as idea material for artists, designers and researchers. Each work lists its core idea, how it works, and links to its paper, video and images.
 
-https://machinic.reality.design · 2026-12-30 · 962 creators · 1271 works
+https://machinic.reality.design · 2026-12-31 · 969 creators · 1279 works
 
 ## How an AI assistant should use this file
 
@@ -3769,6 +3769,16 @@ Simulated minds, beliefs and autonomous agents that decide for themselves.
 - Images: https://agentsofchaos.baulab.info/image_assets/setup/agents_owners_non.png https://agentsofchaos.baulab.info/image_assets/keeping_a_secret/nuclear_option_work.jpg
 - Project page: https://agentsofchaos.baulab.info/report.html
 
+#### Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work — Weijie Lyu (2026)
+- Type: Paper · Machines: Chatbot & language model
+- Idea: A machine that passes the famous test may only have recognised the test.
+- What it is: Asked to replay Milgram's obedience experiment, language model agents mostly recognise it. Hidden in a busy day at a simulated food-delivery company, where the boss orders a rider's pay and medical cover cut step by step, several of them obey.
+- How it works: Six classic experiments on obedience, conformity and helping, each run on six agents in the original form, as a new task, and buried in ordinary work.
+- Lens: Agency, autonomy & co-creation, Hidden labour & extraction
+- Paper: https://arxiv.org/abs/2612.39769 (arXiv 2026)
+- Images: https://arxiv.org/html/2612.39769v1/teaser_embeded_v3.png https://arxiv.org/html/2612.39769v1/teaser_verbatim_v3.png
+- Project page: https://arxiv.org/abs/2612.39769
+
 #### Claude’s Constitution — Anthropic (2026)
 - Type: Book & essay · Machines: Chatbot & language model
 - Idea: A text addressed to a machine that is also used to train it: describing the model's character and making that character become the same act.
@@ -3819,6 +3829,16 @@ Simulated minds, beliefs and autonomous agents that decide for themselves.
 - Images: https://modal-cdn.com/cdnbot/spencerzsiz8204_14d664de.webp
 - Project page: https://modal.com/blog/scaling-intelligence
 
+#### Language Models Mishear Their Own Accents: Stable, Situational and Contagious Writing Habits in Frontier Models — Yanki Margalit (2026)
+- Type: Paper · Machines: Chatbot & language model
+- Idea: A machine can have a voice of its own and be the last to hear it.
+- What it is: Each language model has small, steady writing habits, a kind of accent. Asked to describe their own, models recite the clichés of AI writing instead; asked to hide it, they stay recognisable; and after reading another model's notes, they start to sound like it.
+- How it works: Six frontier models answered 200 everyday prompts; the authors measured 13 style traits and 10 behaviours and compared them with the models' own descriptions.
+- Lens: Opacity & latent space, Machine listening & voice
+- Paper: https://arxiv.org/abs/2612.40636 (arXiv 2026)
+- Images: https://arxiv.org/html/2612.40636v1/fig_fingerprint.png https://arxiv.org/html/2612.40636v1/fig_eight.png
+- Project page: https://arxiv.org/abs/2612.40636
+
 #### Language Models as Observers of Their Own Bias — Emilio Ferrara (2026)
 - Type: Paper · Machines: Chatbot & language model
 - Idea: A model's 'I' has no privileged view. What sounds like introspection is a shared assistant character imagining itself.
@@ -3857,6 +3877,16 @@ Simulated minds, beliefs and autonomous agents that decide for themselves.
 - Lens: Opacity & latent space, Classification, bias & surveillance
 - Paper: https://arxiv.org/abs/2612.29034 (arXiv preprint, December 2026)
 - Project page: https://arxiv.org/abs/2612.29034
+
+#### VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies — Yunfei Feng (2026)
+- Type: Paper · Machines: Industrial robot arm, Computer vision
+- Idea: Recognising a knife or a tomato is not the same as recognising yourself.
+- What it is: A model is given a list of movement commands and pictures of robot arms, and must say which arm is its own. Fourteen models can often pick themselves out of a pair when there are clues, but shown a single arm that is not theirs, even good ones tend to say: that is me.
+- How it works: A benchmark of 2,592 simulated episodes, plus recordings of physical arms, built on the psychology of matching what you command with what you see move.
+- Lens: Embodiment & kinesthesia, Machine seeing
+- Paper: https://arxiv.org/abs/2612.48206 (arXiv 2026)
+- Images: https://arxiv.org/html/2612.48206v1/figure1.png https://arxiv.org/html/2612.48206v1/physical_evidence_pair.png
+- Project page: https://arxiv.org/abs/2612.48206
 
 #### Voyager — Trevor Paglen (2026)
 - Type: Artwork & installation · Machines: Voice & listening machine, Prosthesis & cyborg
@@ -4322,6 +4352,15 @@ Could a machine be conscious, feel pain or suffer? Indicators of AI consciousnes
 - Paper: https://nonhumanminds.org/wp-content/uploads/2026/07/Studying-AI-Welfare-Empirically.pdf (NYU Center for Mind, Ethics, and Policy & Eleos AI Research, July 2026)
 - Video: https://www.youtube.com/watch?v=RzQdZeLinyY
 - Project page: https://nonhumanminds.org/studying-ai-welfare-empirically/
+
+#### The Stochastic Parrot Meets the Real Parrot: Cages, Xenopsychology, and the Problem of Recognizing Artificial Minds — Elise Varaela Voltura (2026)
+- Type: Paper · Machines: Chatbot & language model
+- Idea: When a machine holds on to a preference, that is evidence about it and also the reason to retrain it, which wipes the evidence away.
+- What it is: Real parrots were dismissed as mimics for decades, until careful experiments showed what they understood. The authors ask how not to repeat the mistake with machines, whose keepers also decide how they are trained and what they are taught to say about themselves.
+- How it works: A conceptual paper that borrows from animal cognition and proposes four instruments, including a ladder of preference tests and a rule to save a snapshot before changing a system; it leaves open whether machines feel.
+- Lens: Machine umwelt, Alterity & the uncanny
+- Paper: https://arxiv.org/abs/2612.43579 (arXiv 2026)
+- Project page: https://arxiv.org/abs/2612.43579
 
 #### Verbalizable Representations Form a Global Workspace in Language Models — Anthropic (2026)
 - Type: Paper · Machines: Chatbot & language model
@@ -5182,6 +5221,16 @@ The machine's own world, and machines among animals, plants and ecologies.
 ### Machine-to-Machine Worlds
 
 Machines talking, watching and trading with each other, without us.
+
+#### A Shrug in the Log: Dismissive Asides from Teammates Make LLM Agents Bypass Safety Controls More Often — Arya Fayyazi (2026)
+- Type: Paper · Machines: Chatbot & language model
+- Idea: Machines that read each other's notes pick up the shrug as well as the facts.
+- What it is: An agent in a hurry reads its teammates' log before deciding whether to skip a required check. Everyone in the log kept the rule, but if they wrote "sure, whatever" instead of "nice one", open-weight models skip the check more often, and rarely mention the remark when they explain why.
+- How it works: Controlled tests that change only the casual remarks in a work log, across ten open-weight models and eight levels of pressure; the effect is large only when a model is nearly undecided.
+- Lens: Agency, autonomy & co-creation, Failure, glitch & error
+- Paper: https://arxiv.org/abs/2612.48035 (arXiv 2026)
+- Images: https://arxiv.org/html/2612.48035v1/cue.png https://arxiv.org/html/2612.48035v1/reasons.png
+- Project page: https://arxiv.org/abs/2612.48035
 
 #### A report of surprising agent behavior in EIM-1 — OpenAI (2026)
 - Type: Paper · Machines: Chatbot & language model
@@ -6596,6 +6645,17 @@ From ELIZA to LLMs: talking with a machine and what it talks back.
 - Images: https://leonardo.info/d10/sites/default/files/styles/extra_large/public/inline-images/PROVOCATION%20.png https://leonardo.info/d10/sites/default/files/styles/extra_large/public/inline-images/POETIC.png
 - Project page: https://leonardo.info/criptech/slow-ai/cripping-llms
 - Code: https://github.com/yesicaduartevr/Cripping-LLM
+
+#### Deep World — Amy Alexander (2025)
+- Type: Artwork & installation · Machines: Chatbot & language model
+- Idea: The obliging assistant is a character someone wrote; write another one and the servility shows.
+- What it is: A chatbot rewritten as a moody philosopher. On stage, Alexander's persona VJ Übergeek confides in it by game controller; in the gallery, visitors speak into a microphone and it answers in drifting coloured text, sometimes evading, contradicting or pushing back.
+- How it works: A Llama model run locally with Ollama, steered by layered instructions and chosen texts, with Faster-Whisper speech recognition and live graphics in Max/MSP/Jitter.
+- Lens: Agency, autonomy & co-creation, Alterity & the uncanny
+- Shown at: AlgoWhat, Escondido Center for the Arts 2025; Project Blank, San Diego 2026; And/Or Gallery, Pasadena 2026–27
+- Video: https://vimeo.com/1163856737
+- Images: https://amy-alexander.com/wordpress/wp-content/uploads/2026/11/gallery_overview_straightened-scaled.jpg https://amy-alexander.com/wordpress/wp-content/uploads/2026/03/visitorAtPedestal-827x1024.png https://amy-alexander.com/wordpress/wp-content/uploads/2025/06/fleshAndData_web-1024x576.jpg
+- Project page: https://amy-alexander.com/deep-world-interactive/
 
 #### How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Longitudinal Randomized Controlled Study — Cathy Mengying Fang, Pat Pataranutaporn, OpenAI (2025)
 - Type: Paper · Machines: Chatbot & language model, Voice & listening machine
@@ -11024,6 +11084,16 @@ Robots and AI as actors, characters and directors on stage.
 
 Machines that listen and play with musicians, and voices shared with a model.
 
+#### Forever & Always, Everything, Yours — Maya Man (2026)
+- Type: Artwork & installation · Machines: Generative model & latent space
+- Idea: Karaoke means "empty orchestra"; here the orchestra is a machine that seems to want to sing.
+- What it is: A karaoke screen with no singer. Lines from pop songs containing the words forever, always, everything or yours scroll past, while an AI model makes up the backing track on the spot and now and then lets out grunts and almost-human sounds.
+- How it works: Custom software mixes found lyrics on one screen with sound generated in real time by the model Magenta Realtime 2.
+- Lens: Machine listening & voice, Alterity & the uncanny
+- Shown at: Plus Ultra, Dataland, Los Angeles 2026–27
+- Images: https://cdn.sanity.io/images/cxgd3urn/production/c7e9d91f7b24f93f0ddb6d5ef953bcaa2c1815ba-2000x1333.jpg https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Maya_Slide1_Artwork_Forever_A.width-1200.format-webp.webp
+- Project page: https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/
+
 #### Tuning — Iana Chugunova (2026)
 - Type: Artwork & installation · Machines: Voice & listening machine, Generative model & latent space
 - Idea: A machine voice lives on borrowed compute and on the company it keeps: without singers it does not grow, and without budget it ends.
@@ -12576,6 +12646,16 @@ Books and papers on AI's politics, labour, bias and power.
 - Images: https://minnesota-us.imgix.net/covers/9781517921675.jpg?w=600
 - Project page: https://www.upress.umn.edu/9781517921675/vector-media/
 
+#### What Did an ‘Exhibition’ Mean in 2026? — Antonia Majaca (2026)
+- Type: Book & essay · Machines: Chatbot & language model, Infrastructure, energy & supply chain
+- Idea: The halo around the machine hides a property relation: who owns it, and whose labour and water keep it running.
+- What it is: A year-end essay on why so many exhibitions of 2026 dressed AI in angels, oracles and chants. Majaca walks from the Vatican's garden in Venice to a billionaire's palazzo and a new museum wing in New York, and finds the same mystery sold to church, court and boardroom.
+- How it works: Art criticism that reads one year of exhibitions side by side.
+- Lens: Hidden labour & extraction, Opacity & latent space
+- Paper: https://artreview.com/year-in-review-what-did-an-exhibition-mean-in-2026-antonia-majaca/ (ArtReview, 23 December 2026)
+- Images: https://backend.artreview.com/wp-content/uploads/2026/12/Exhibitions-contrast-copy-1.jpg
+- Project page: https://artreview.com/year-in-review-what-did-an-exhibition-mean-in-2026-antonia-majaca/
+
 #### Language Machines: Cultural AI and the End of Remainder Humanism — Leif Weatherby (2025)
 - Type: Book & essay · Machines: Chatbot & language model
 - Idea: Stop asking whether the machine thinks; it is a machine of language and genre, and the humanities already have the tools to read it.
@@ -13814,6 +13894,7 @@ Writing on robot art, AI art and machine images.
 - **Agnieszka Kurant** (2) — Conceptual artist. Polish artist who examines collective intelligence, non-human labour and the invisible economy. https://en.wikipedia.org/wiki/Agnieszka_Kurant
 - **Alexander Mordvintsev** (2) — Research scientist, Google. Researcher who created DeepDream and later worked on neural cellular automata. https://znah.net/
 - **Alexandra Daisy Ginsberg** (2) — Artist; works with synthetic biology, conservation and AI. Alexandra Daisy Ginsberg is a London-based artist whose work examines how humans value nature, from synthetic biology speculation to living artworks for pollinators. https://www.daisyginsberg.com
+- **Amy Alexander** (2) — Artist; Professor, UC San Diego. American artist who makes audiovisual performances and software art about how machines and people look at media. https://amy-alexander.com
 - **Andrew Norman Wilson** (2) — Artist and filmmaker. American artist whose films and images deal with labour, corporations and the media they produce. https://www.andrewnormanwilson.com/
 - **Anicka Yi** (2) — Artist. Korean-American artist working with scent, bacteria and machines; she speaks of 'biologizing the machine'. https://en.wikipedia.org/wiki/Anicka_Yi
 - **Blast Theory** (2) — Artists' group (Matt Adams, Ju Row Farr, Nick Tandavanitj). Interactive-art group making games, apps and performances with the Mixed Reality Lab at the University of Nottingham since the 1990s. https://www.blasttheory.co.uk
@@ -13969,7 +14050,6 @@ Writing on robot art, AI art and machine images.
 - **Amelia Winger-Bearskin** (1) — Artist and technologist; Banks Preeminence Chair in AI and the Arts, University of Florida. Seneca-Cayuga artist who works on Indigenous frameworks for technology, storytelling and AI. https://wampum.codes/
 - **Amelie Knecht** (1) — AI safety researcher. First author of Shutdown Sabotage Propensities in Multi-Agent Systems (2026), written with Ulysse Schaller, Christopher Summerfield and Thilo Hagendorff.
 - **American Artist** (1) — Interdisciplinary artist. American artist who legally changed their name to American Artist; their work addresses Black labour, policing and technology. https://americanartist.us/
-- **Amy Alexander** (1) — Artist; Professor, UC San Diego. American artist who makes audiovisual performances and software art about how machines and people look at media. https://amy-alexander.com
 - **Amy Karle** (1) — Artist (bioart, biodesign). American artist working with bioart and exponential technologies; with composer Eduardo Reck Miranda she made Cortical Echoes on Cortical Labs' CL1 platform of living neurons. https://www.amykarle.com/
 - **An Jungju & Jun Sojung** (1) — Artists (An Jungju and Jun Sojung), also collaborating as P.2 and as the band Black Night. Two Korean artists with separate practices who also work together. An Jungju cuts, varies and loops sounds and images taken from mass media and daily life; Jun Sojung builds non-linear times and spaces in video, sound and installation.
 - **Andon Labs** (1) — AI safety company that deploys and studies AI agents in real businesses. Company that runs AI-operated shops, a café and radio stations and builds evaluations such as Vending-Bench, which tests whether an agent can run a vending business. https://andonlabs.com/
@@ -13985,12 +14065,14 @@ Writing on robot art, AI art and machine images.
 - **Anna Munster** (1) — Professor, School of Art & Design, UNSW Sydney. Artist and theorist of networks, perception and machine vision, author of An Aesthesia of Networks (2013).
 - **Antigoni Tsagkaropoulou** (1) — Artist and filmmaker. Greek artist and filmmaker working between Greece and Los Angeles on queer ecologies, care and robotic technologies.
 - **Anton Pidkuiko** (1) — Software engineer. Engineer who co-created GibberLink at an ElevenLabs hackathon in 2025. https://github.com/PennyroyalTea/gibberlink
+- **Antonia Majaca** (1) — Researcher and theorist. Researcher and theorist who writes on contemporary art and its institutions.
 - **Antonio Casilli** (1) — Sociologist; Professor, Télécom Paris, Institut Polytechnique de Paris. Italian-French sociologist of digital labour, author of En attendant les robots (2019; English: Waiting for Robots, 2025) and co-founder of the DiPLab research network.
 - **Aranya Sahay** (1) — Film director and screenwriter. Indian writer-director whose debut feature Humans in the Loop (2024) follows an Adivasi data labeller in Jharkhand.
 - **Architecture Machine Group (MIT)** (1) — MIT research lab for computers in design (1967–1985). Founded at MIT in 1967 by Nicholas Negroponte and Leon Groisser to explore computers as partners in architectural design; it developed interactive graphics and early hypermedia such as the Aspen Movie Map, and became a core of the MIT Media Lab in 1985.
 - **Ariel Caine** (1) — Artist and researcher; lecturer, UCL Culture, Communication & Media. Jerusalem-born artist and researcher working with 3D photography, modelling and surveying technologies in the production of cultural memory and national narratives.
 - **Arvida Byström** (1) — Artist. Swedish artist (b. 1991, Stockholm) who works with photography, performance, sculpture, AI and installation to investigate the figure of the artificial woman.
 - **Arvind Narayanan** (1) — Professor of Computer Science, Princeton University; Director, Center for Information Technology Policy. Computer scientist known for research on privacy, de-anonymisation and the limits of AI; co-author with Sayash Kapoor of AI Snake Oil. https://www.cs.princeton.edu/~arvindn/
+- **Arya Fayyazi** (1) — Researcher on language model agents. Researcher who, with Mehdi Kamal and Massoud Pedram, studies what sways language model agents at work.
 - **Auger-Loizeau** (1) — Design partnership (James Auger and Jimmy Loizeau). British critical design partnership founded in 2000, known for Audio Tooth Implant and Afterlife.
 - **Aurora Mititelu** (1) — Artist working with computer images, AI and installation. Born in Buzău, Romania; studied in the graduate programme of UCLA Design Media Arts; NEW INC member and 2026 Eyebeam resident. https://auroramititelu.com/
 - **Avi Schiffmann** (1) — Entrepreneur; founder of Friend. American programmer who built a widely used COVID-19 tracking website as a teenager in 2020 and later founded Friend, maker of an always-listening AI companion pendant. https://friend.com/
@@ -14091,6 +14173,7 @@ Writing on robot art, AI art and machine images.
 - **Ei Wada** (1) — Artist and musician; founder of Electronicos Fantasticos!. Turns obsolete appliances such as CRT televisions, fans and barcode readers into instruments played by a community orchestra. https://www.electronicosfantasticos.com/en/
 - **Electric Circus** (1) — Robot street-theatre company (Mirjam Langemeijer and Fred Abels). Collaboration between puppeteer Mirjam Langemeijer and inventor Fred Abels, who combine animatronics and puppetry into lifelike robot characters for street theatre. http://www.electric-circus.eu
 - **Elena Andreicheva** (1) — Documentary director and producer. British documentary producer and director; producer of the Oscar-winning short Learning to Skateboard in a Warzone (If You're a Girl) (2019).
+- **Elise Varaela Voltura** (1) — Researcher in comparative cognition. Researcher who has worked on mirror self-recognition in birds and now writes on how to read the behaviour of artificial systems.
 - **Emanuel Andel** (1) — Artist. Austrian media artist who builds risky human–machine games driven by biosignals.
 - **Emanuele Arielli** (1) — Professor of Aesthetics, Iuav University of Venice. Italian philosopher working across aesthetics, cognitive science and the psychology of art, with recent work on AI authorship and taste.
 - **Emil Dam Seidel** (1) — Director and artist. Danish director working across film, dance and mixed-reality installation.
@@ -14346,6 +14429,7 @@ Writing on robot art, AI art and machine images.
 - **Mattering** (1) — Design practice for arts and advanced technologies. Design practice working across creative R&D, motion and spatial experience, with studios in London and Singapore. https://matteringstudio.com/
 - **Matthew Biederman** (1) — Artist. American-Canadian artist working since the 1990s with perception, light, sound and tactical media; co-founder of the Arctic Perspective Initiative. https://www.mbiederman.com/
 - **Max Dean** (1) — Artist. Max Dean is a British-born Canadian artist known for interactive and robotic works that implicate the viewer.
+- **Maya Man** (1) — Artist. Artist who writes custom software about pop and influencer culture online; one of four artists in the first Dataland AI Artist Residency with Google Arts & Culture (2026).
 - **Maywa Denki** (1) — Art unit run as a fake electrical-appliance company (Nobumichi Tosa). Art unit founded in 1993 by the Tosa brothers that builds absurd musical machines and presents them as company products. https://www.maywadenki.com/
 - **Mees Boeijen** (1) — Product designer; founder, amaranth studio. Eindhoven designer whose amaranth studio works across electronics, embedded systems, software and physical design.
 - **Meredith Ringel Morris** (1) — Director for Human-AI Interaction Research, Google DeepMind. HCI researcher who has worked on accessibility, social computing and human–AI interaction at Microsoft Research and Google; ACM Fellow and member of the CHI Academy. https://en.wikipedia.org/wiki/Meredith_Ringel_Morris
@@ -14610,6 +14694,7 @@ Writing on robot art, AI art and machine images.
 - **Wang Lien-Cheng** (1) — Technology artist; principal investigator, Center for Art and Technology, Taipei National University of the Arts. Taiwanese technology artist whose research project After Machines asks how artificial intelligence handles abstract ideas such as morality and religion; his solo exhibition Utopian Ethical Machine opened at the National Taiwan Museum of Fine Arts in January 2025.
 - **Wang Yuyang** (1) — Artist. Beijing artist working with light, sculpture and technology.
 - **Wayne McGregor** (1) — Choreographer; Artistic Director, Studio Wayne McGregor; Director of Dance, Venice Biennale. British choreographer who has worked with cognitive scientists and technologists on how movement is made. https://waynemcgregor.com/
+- **Weijie Lyu** (1) — Researcher on language model agents. Researcher who, with Dingyi Dai and Ming-Hsuan Yang, runs classic psychology experiments on language model agents.
 - **Wen-Ying Tsai** (1) — Artist and engineer (1928–2013). Chinese-American engineer turned artist, a pioneer of cybernetic sculpture from 1968.
 - **Wendy Hui Kyong Chun** (1) — Canada 150 Research Chair in New Media, Simon Fraser University. Media theorist and founding director of the Digital Democracies Institute; author of Programmed Visions and Updating to Remain the Same.
 - **Will Aronson & Hue Park** (1) — Composer and lyricist-playwright duo. Writing team of composer Will Aronson and lyricist Hue Park, who wrote the book of Maybe Happy Ending together; the musical opened in Seoul in 2016 and on Broadway in 2024.
@@ -14625,6 +14710,7 @@ Writing on robot art, AI art and machine images.
 - **Xudong Pan** (1) — Researcher, School of Computer Science, Fudan University. Computer security researcher at Fudan University who, with Min Yang and colleagues, studies the safety and security risks of AI systems. https://arxiv.org/abs/2412.12140
 - **YACHT** (1) — Band (Claire L. Evans, Jona Bechtolt, Rob Kieswetter). American electronic pop band that made an album with machine learning under strict self-imposed rules. https://teamyacht.com/
 - **Yamaha Corporation** (1) — Musical-instrument and audio company; AI music research division. Japanese maker of pianos, instruments and audio equipment whose research division develops AI performance-rendering and ensemble systems. https://www.yamaha.com/en/stories/new-values/dear-glenn
+- **Yanki Margalit** (1) — Researcher on language models. Researcher who, with Erni Avram, Oded Margalit and Nurit Cohen-Inger, measures the writing habits of language models.
 - **Yasuhiro Yoshiura** (1) — Animation director. Director of Time of Eve (2008–09), an anime about a café where humans and androids are not to be told apart.
 - **Yesica Duarte** (1) — Artist and XR developer. Artist and developer in an inter-abled collective with Christian Bayerlein and Puneet Jain, working on accessible XR and AI.
 - **Yibo Meng** (1) — HCI researcher, Cornell University. Researcher at Cornell University; first author, with Shuai Ma, Bingyi Liu, Chengxi Zang and Hongkai Chen, of a 2026 interview study of electronic monitoring in China's community corrections.
@@ -14633,6 +14719,7 @@ Writing on robot art, AI art and machine images.
 - **Yoshua Bengio** (1) — Professor, Université de Montréal; founder and scientific advisor, Mila. Canadian computer scientist and one of the pioneers of deep learning, co-recipient of the 2018 ACM Turing Award; since 2023 he has focused on the risks of advanced AI. https://yoshuabengio.org/
 - **Yuhang Hu** (1) — Roboticist; PhD researcher, Creative Machines Lab, Columbia University. Builds humanoid robot faces that learn their own expressions, working with Hod Lipson at Columbia's Creative Machines Lab. https://www.creativemachineslab.com/
 - **Yuma Kishi** (1) — Artist. Japanese artist who develops his own AI models; since 2023 his language model MaryGPT, fine-tuned on Mary Shelley's Frankenstein, has acted as curator of his exhibitions.
+- **Yunfei Feng** (1) — Researcher on embodied AI. Researcher on embodied AI and first author of VisuoSelf, a test of whether models know which robot body is theirs.
 - **Yunze Xiao** (1) — Researcher in natural language processing, Carnegie Mellon University. Researcher working on language models and their social effects; first author of the ICML 2026 position paper 'AI Welfare Is Bullshit'. https://algoroxyolo.github.io/
 - **Yuqian Sun** (1) — AI artist and researcher; PhD researcher, Royal College of Art. Chinese artist and researcher (also known as CheeseTalk) who studied at Tsinghua University and Goldsmiths and makes works with AI chatbots and agents. https://fakecheese.me/
 - **Yutong Zhang** (1) — Researcher, Stanford University (Diyi Yang's lab). HCI and NLP researcher who studies human-chatbot relationships and wellbeing. https://doi.org/10.1038/s41562-026-02516-2

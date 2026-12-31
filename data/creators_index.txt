@@ -35,7 +35,7 @@ ameera-kawash | Ameera Kawash | 1 works
 amelia-winger-bearskin | Amelia Winger-Bearskin | 1 works
 amelie-knecht | Amelie Knecht | 1 works
 american-artist | American Artist | 1 works
-amy-alexander | Amy Alexander | 1 works
+amy-alexander | Amy Alexander | 2 works
 amy-karle | Amy Karle | 1 works
 an-jungju-jun-sojung | An Jungju & Jun Sojung | 1 works
 andon-labs | Andon Labs | 1 works
@@ -56,6 +56,7 @@ annie-dorsen | Annie Dorsen | 3 works
 anthropic | Anthropic | 23 works
 antigoni-tsagkaropoulou | Antigoni Tsagkaropoulou | 1 works
 anton-pidkuiko | Anton Pidkuiko | 1 works
+antonia-majaca | Antonia Majaca | 1 works
 antonio-casilli | Antonio Casilli | 1 works
 apollo-research | Apollo Research | 3 works
 aranya-sahay | Aranya Sahay | 1 works
@@ -64,6 +65,7 @@ ariel-caine | Ariel Caine | 1 works
 arthur-ganson | Arthur Ganson | 3 works
 arvida-bystrom | Arvida Byström | 1 works
 arvind-narayanan | Arvind Narayanan | 1 works
+arya-fayyazi | Arya Fayyazi | 1 works
 atm-mizanur-rahman | ATM Mizanur Rahman | 1 works
 atsushi-masumori | Atsushi Masumori | 3 works
 auger-loizeau | Auger-Loizeau | 1 works
@@ -207,6 +209,7 @@ eleos-ai-research | Eleos AI Research | 3 works
 elevenplay | ELEVENPLAY | 2 works
 elisa-giaccardi | Elisa Giaccardi | 3 works
 elisa-giardina-papa | Elisa Giardina Papa | 2 works
+elise-varaela-voltura | Elise Varaela Voltura | 1 works
 emanuel-andel | Emanuel Andel | 1 works
 emanuele-arielli | Emanuele Arielli | 1 works
 emil-dam-seidel | Emil Dam Seidel | 1 works
@@ -555,6 +558,7 @@ mattering | Mattering | 1 works
 matthew-biederman | Matthew Biederman | 1 works
 max-dean | Max Dean | 1 works
 max-dovey | Max Dovey | 2 works
+maya-man | Maya Man | 1 works
 maywa-denki | Maywa Denki | 1 works
 mbc | MBC (Munhwa Broadcasting Corporation) | 1 works
 mediengruppe-bitnik | !Mediengruppe Bitnik | 3 works
@@ -913,6 +917,7 @@ waltz-binaire | Waltz Binaire | 1 works
 wang-lien-cheng | Wang Lien-Cheng | 1 works
 wang-yuyang | Wang Yuyang | 1 works
 wayne-mcgregor | Wayne McGregor | 1 works
+weijie-lyu | Weijie Lyu | 1 works
 wen-ying-tsai | Wen-Ying Tsai | 1 works
 wendy-hui-kyong-chun | Wendy Hui Kyong Chun | 1 works
 wesley-goatley | Wesley Goatley | 4 works
@@ -932,6 +937,7 @@ xu-zheng | Xu Zheng | 1 works
 xudong-pan | Xudong Pan | 1 works
 yacht | YACHT | 1 works
 yamaha | Yamaha Corporation | 1 works
+yanki-margalit | Yanki Margalit | 1 works
 yasuhiro-yoshiura | Yasuhiro Yoshiura | 1 works
 yeon-sang-ho | Yeon Sang-ho | 2 works
 yesica-duarte | Yesica Duarte | 1 works
@@ -943,6 +949,7 @@ yuan-goang-ming | Yuan Goang-Ming | 2 works
 yuhang-hu | Yuhang Hu | 1 works
 yuk-hui | Yuk Hui | 6 works
 yuma-kishi | Yuma Kishi | 1 works
+yunfei-feng | Yunfei Feng | 1 works
 yunze-xiao | Yunze Xiao | 1 works
 yuqian-sun | Yuqian Sun | 1 works
 yutong-zhang | Yutong Zhang | 1 works

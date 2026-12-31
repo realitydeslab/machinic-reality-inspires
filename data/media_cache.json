@@ -24720,5 +24720,135 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "video:vimeo:1163856737": {
+  "url": "https://vimeo.com/1163856737",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "1163856737",
+  "embeddable": true,
+  "title": "Deep World Interaction Demo",
+  "thumbnail": "https://i.vimeocdn.com/video/2120230997-b08ea90017843981e870442dd2625cadfd83aade5c669966df587e6e1b71967f-d?f=webp&region=us"
+ },
+ "img:https://amy-alexander.com/wordpress/wp-content/uploads/2026/11/gallery_overview_straightened-scaled.jpg": {
+  "url": "https://amy-alexander.com/wordpress/wp-content/uploads/2026/11/gallery_overview_straightened-scaled.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://amy-alexander.com/wordpress/wp-content/uploads/2026/03/visitorAtPedestal-827x1024.png": {
+  "url": "https://amy-alexander.com/wordpress/wp-content/uploads/2026/03/visitorAtPedestal-827x1024.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://amy-alexander.com/wordpress/wp-content/uploads/2025/06/fleshAndData_web-1024x576.jpg": {
+  "url": "https://amy-alexander.com/wordpress/wp-content/uploads/2025/06/fleshAndData_web-1024x576.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://cdn.sanity.io/images/cxgd3urn/production/c7e9d91f7b24f93f0ddb6d5ef953bcaa2c1815ba-2000x1333.jpg": {
+  "url": "https://cdn.sanity.io/images/cxgd3urn/production/c7e9d91f7b24f93f0ddb6d5ef953bcaa2c1815ba-2000x1333.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Maya_Slide1_Artwork_Forever_A.width-1200.format-webp.webp": {
+  "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Maya_Slide1_Artwork_Forever_A.width-1200.format-webp.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "application/octet-stream"
+ },
+ "img:https://backend.artreview.com/wp-content/uploads/2026/12/Exhibitions-contrast-copy-1.jpg": {
+  "url": "https://backend.artreview.com/wp-content/uploads/2026/12/Exhibitions-contrast-copy-1.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.43579": {
+  "arxiv": "2612.43579",
+  "ok": true,
+  "type": "arxiv",
+  "title": "The Stochastic Parrot Meets the Real Parrot: Cages, Xenopsychology, and the Problem of Recognizing Artificial Minds",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.43579"
+ },
+ "img:https://arxiv.org/html/2612.48035v1/cue.png": {
+  "url": "https://arxiv.org/html/2612.48035v1/cue.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2612.48035v1/reasons.png": {
+  "url": "https://arxiv.org/html/2612.48035v1/reasons.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.48035": {
+  "arxiv": "2612.48035",
+  "ok": true,
+  "type": "arxiv",
+  "title": "A Shrug in the Log: Dismissive Asides from Teammates Make LLM Agents Bypass Safety Controls More Often",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.48035"
+ },
+ "img:https://arxiv.org/html/2612.48206v1/figure1.png": {
+  "url": "https://arxiv.org/html/2612.48206v1/figure1.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2612.48206v1/physical_evidence_pair.png": {
+  "url": "https://arxiv.org/html/2612.48206v1/physical_evidence_pair.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.48206": {
+  "arxiv": "2612.48206",
+  "ok": true,
+  "type": "arxiv",
+  "error": "HTTPError: HTTP Error 429: Unknown Error",
+  "unverified": true
+ },
+ "img:https://arxiv.org/html/2612.40636v1/fig_fingerprint.png": {
+  "url": "https://arxiv.org/html/2612.40636v1/fig_fingerprint.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2612.40636v1/fig_eight.png": {
+  "url": "https://arxiv.org/html/2612.40636v1/fig_eight.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.40636": {
+  "arxiv": "2612.40636",
+  "ok": true,
+  "type": "arxiv",
+  "error": "HTTPError: HTTP Error 429: Unknown Error",
+  "unverified": true
+ },
+ "img:https://arxiv.org/html/2612.39769v1/teaser_embeded_v3.png": {
+  "url": "https://arxiv.org/html/2612.39769v1/teaser_embeded_v3.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2612.39769v1/teaser_verbatim_v3.png": {
+  "url": "https://arxiv.org/html/2612.39769v1/teaser_verbatim_v3.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.39769": {
+  "arxiv": "2612.39769",
+  "ok": true,
+  "type": "arxiv",
+  "error": "HTTPError: HTTP Error 429: Unknown Error",
+  "unverified": true
  }
 }

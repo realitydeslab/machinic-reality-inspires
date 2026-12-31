@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12k",
+  "date": "2026-12-31",
+  "en": "31 December 2026",
+  "zh": "2026 年 12 月 31 日",
+  "desc_en": "Two artworks: Amy Alexander's Deep World, a chatbot rewritten as a moody philosopher that talks back, and Maya Man's karaoke without a singer, where the machine grunts along. Antonia Majaca looks back at a year of exhibitions that surrounded AI with angels and asks who owns it. New research covers what real parrots teach us about \"stochastic parrots\", agents that turn careless when their teammates shrug, models that cannot tell which robot arm is theirs, the accents language models have but do not hear, and Milgram's experiment hidden in a working day.",
+  "desc_zh": "两件艺术作品：Amy Alexander 的《Deep World》把聊天机器人改写成会顶嘴的、喜怒无常的哲学家；Maya Man 做了一台没有歌手的卡拉 OK，机器在里面跟着咕哝。Antonia Majaca 回顾这一年给 AI 环绕上天使的展览，追问它归谁所有。新研究涉及：真鹦鹉能教我们怎样看待“随机鹦鹉”、队友一耸肩就跟着马虎的智能体、分不清哪条机械臂是自己的模型、语言模型自己听不出的口音，以及藏进一个工作日里的米尔格拉姆实验。",
+  "batches": [
+   "latest-2026-12k"
+  ]
+ },
+ {
   "id": "2026-12j",
   "date": "2026-12-30",
   "en": "30 December 2026",
